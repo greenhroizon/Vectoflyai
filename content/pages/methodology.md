@@ -1,0 +1,64 @@
+---
+title: How we rank AI models
+seo: How Vectofly Ranks AI Models: Methodology
+description: The sources, the arithmetic and the limits behind the Vectofly consensus score.
+updated: 2026-12-23
+---
+## The short version
+
+We take results from five independent boards. For every pair of models, we look at the boards they share and count who scored higher. A model's consensus score is the average share of those matchups that it wins.
+
+A score of 80 means the model came out ahead in about four matchups out of five.
+
+## The five boards
+
+| Board | Run by | What it adds |
+|---|---|---|
+| Intelligence Index | Artificial Analysis | One lab, one set of hard tests, broad model coverage |
+| Epoch Capabilities Index | Epoch AI | A single scale built from many outside benchmarks |
+| Arena Text | Arena | What people prefer in conversation |
+| Arena WebDev | Arena | What people prefer when models build web apps |
+| Arena Agent | Arena | Performance on longer jobs with tools |
+
+Each one is described in [Benchmarks explained](/benchmarks).
+
+## Why we do not average the scores
+
+The Intelligence Index runs from roughly 15 to 65 for current models. Arena WebDev runs from about 1,700 to 1,940. Any formula that adds those together needs a conversion rate, and the choice of rate quietly decides the winner.
+
+Counting wins avoids that problem. We only ask which of two models did better on the same test, which each board is built to answer.
+
+## A worked example
+
+Take [Gemini 4 Neon](/models/gemini-4-neon) and [Claude Opus 5.5](/models/claude-opus-5-5). They share all five boards.
+
+| Board | Gemini 4 Neon | Claude Opus 5.5 | Winner |
+|---|---:|---:|---|
+| Intelligence Index | 59 | 55 | Neon |
+| Epoch Capabilities Index | 171 | 168 | Neon |
+| Arena Text | 1,514 | 1,503 | Neon |
+| Arena WebDev | 1,761 | 1,820 | Opus 5.5 |
+| Arena Agent | 1,331 | 1,361 | Opus 5.5 |
+
+Neon wins three of five, so it earns 0.6 from this matchup and Opus 5.5 earns 0.4. We repeat that for every rival and take the average.
+
+## Provisional models
+
+A model needs results from at least two boards to receive a rank. With only one, we show its score, mark it P and list it after the ranked models. New releases often start this way.
+
+## Where a model has several settings
+
+Many models can be run at different reasoning levels. We use the highest-scoring setting a board has published for each model, because that is what the boards themselves headline. Higher settings cost more and take longer, which is why we also show cost per task.
+
+## What this method cannot do
+
+- **It ignores the size of a win.** Beating a rival by one point counts the same as beating it by fifty.
+- **Boards test different groups of models.** We only see complete Arena results for the strongest entries, so models that appear there face tougher opposition.
+- **Three of the five boards come from one organisation.** Arena's boards measure different things, but they share a platform and an audience.
+- **It inherits every flaw in the sources**, including leaked test questions and noisy votes.
+
+Use the score to build a shortlist. Then test two or three models on your own work, as described in [our guide](/research/how-to-choose-an-ai-model).
+
+## How we keep data current
+
+We review the scores every 3 days. The first day goes on collecting new results, the second on checking them against their sources, and the third on comparing models and publishing. The date is shown next to the table, and changes go in the [update log](/updates). Prices and new releases refresh automatically from OpenRouter's public catalogue. Prices never affect the consensus score.

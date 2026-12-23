@@ -1,0 +1,12 @@
+{
+  "name": "vectofly",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node lib/serve.mjs",
+    "check": "node build.mjs && node lib/check.mjs"
+  }
+}

@@ -1,1 +1,55 @@
-# Vectoflyai
+# Vectofly website
+
+AI model rankings and research. Static HTML built by one Node script, plus one small Vercel function for live prices. There are no packages to install.
+
+## Put it online with Vercel
+
+1. Unzip the folder and upload its contents to a new GitHub repository.
+2. In Vercel, choose **Add New > Project** and import the repository.
+3. Leave every setting as it is. `vercel.json` already sets the build command and output folder. Press **Deploy**.
+4. Under **Settings > Domains**, add `vectofly.com`. If the domain is attached to another Vercel project, move it from there.
+
+Or from a terminal inside this folder: `npx vercel --prod`
+
+If you serve the site at `www.vectofly.com`, change `url` in `site.config.json` to match, so canonical links and the sitemap agree.
+
+## Preview on your computer
+
+Needs Node 20 or newer. Run `npm run dev`, then open http://localhost:3000
+
+## After it is live
+
+1. **Google Search Console:** add the site and submit `https://vectofly.com/sitemap.xml`. If you verify with a tag, paste its code into `googleSiteVerification` in `site.config.json`.
+2. **Email:** make sure `contact@vectofly.com` receives mail before you apply for ads.
+3. **AdSense:** put your publisher ID in `adsense.client` in `site.config.json`, in the form `ca-pub-1234567890123456`, and redeploy. This adds the AdSense code to every page and creates `ads.txt`. To place fixed ad units, add their slot IDs under `slots`.
+4. **Consent message:** in AdSense, open **Privacy & messaging** and publish the European regulations message. Google requires it for personalised ads in the EEA, UK and Switzerland.
+5. **Analytics (optional):** add your ID to `googleAnalyticsId`. For European visitors, set up consent for analytics cookies too.
+
+## Update the rankings (every 3 days)
+
+The site tells visitors that the rankings are reviewed every 3 days, so keep to that schedule:
+
+1. **Scores:** edit `data/models.json`. Each model is one block. `aa` is the Artificial Analysis index, `eci` is Epoch, and `text`, `web` and `agent` are Arena boards. Use `null` for a missing number. A model gets its own page when it has a `note`.
+2. **Date:** change `dataDate` in `site.config.json`.
+3. **Update log:** add an entry at the top of `data/updates.json` that says what changed. If nothing moved, say so.
+4. **Home page:** edit `data/site.json` if the answer, picks or FAQs need to change.
+5. Redeploy. Ranks, charts, model pages, the next due date and the sitemap are recalculated.
+
+If a review is missed, the mark changes by itself to say that the update is overdue. To use a different schedule, change `updateEveryDays` and the text under `cycle` in `data/site.json`.
+
+Prices and the "Newly released models" list refresh by themselves through `/api/live`.
+
+## Add an article
+
+Copy any file in `content/posts`, change the text and the lines at the top, and redeploy. The page, schema, feed and sitemap update themselves. The author name comes from `author` in `site.config.json`.
+
+Images, named after the page address:
+
+- `static/thumbs/<page-address>.webp` at 1200 x 675, and `static/thumbs/<page-address>-640.webp` at 640 x 360
+- `static/og/<page-address>.png` at 1200 x 630, for social sharing
+
+Without them, the default images are used. The drawings for the first 25 articles are in `tools/thumbs.mjs`.
+
+## Check before you publish
+
+`npm run check` builds the site and tests every internal link, title, description and block of structured data.

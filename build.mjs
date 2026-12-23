@@ -1,0 +1,57 @@
+import fs from 'node:fs'; import path from 'node:path';
+import { rank, BOARDS } from './lib/rank.mjs';
+import { md, front, esc, inline } from './lib/md.mjs';
+import { frontier, bars } from './lib/charts.mjs';
+import { home, leaderboard, modelsIndex, modelPage, compare, calculator, researchIndex, topicPage, article, plain, faqPage, contact, sitemapPage, notFound, updatesPage, teamPage } from './lib/pages.mjs';
+
+const cfg = JSON.parse(fs.readFileSync('site.config.json', 'utf8'));
+const raw = JSON.parse(fs.readFileSync('data/models.json', 'utf8'));
+const extra = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
+const models = rank(raw);
+for (const m of models) m.page = !!m.note;
+const codes = {
+  bars,
+  frontier: () => `<figure class="wide">${frontier(models, { id: 'ar' })}<figcaption>Each triangle is a model. The shaded coast is the best score available at each price.</figcaption></figure>`,
+};
+const topics = extra.topics;
+const read = (d) => fs.readdirSync(d).filter((f) => f.endsWith('.md')).map((f) => {
+  const { meta, body } = front(fs.readFileSync(path.join(d, f), 'utf8')); const { html, toc } = md(body, codes);
+  return { slug: f.replace(/^\d+-/, '').replace(/\.md$/, ''), ...meta, body, html, toc, words: body.replace(/\{\{.*?\}\}/g, '').split(/\s+/).length };
+});
+const posts = read('content/posts').sort((a, b) => b.date.localeCompare(a.date) || (+a.order || 0) - (+b.order || 0));
+for (const p of posts) { p.minutes = Math.max(2, Math.round(p.words / 220)); p.topicInfo = topics.find((t) => t.slug === p.topic); if (!p.topicInfo) throw new Error(p.slug + ': unknown topic ' + p.topic); p.thumb = fs.existsSync(`static/thumbs/${p.slug}.webp`) ? p.slug : 'default'; p.og = fs.existsSync(`static/og/${p.slug}.png`) ? `/og/${p.slug}.png` : '/og/default.png'; }
+const pages = read('content/pages');
+const updates = JSON.parse(fs.readFileSync('data/updates.json', 'utf8'));
+if (updates[0].date !== cfg.dataDate) console.warn(`Note: dataDate is ${cfg.dataDate} but the newest entry in data/updates.json is ${updates[0].date}.`);
+const ctx = { updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
+
+fs.rmSync('dist', { recursive: true, force: true }); fs.cpSync('static', 'dist', { recursive: true });
+const urls = [];
+const put = (url, html, { index = true, lastmod = cfg.dataDate, priority = '0.6', image } = {}) => {
+  const f = path.join('dist', url === '/' ? 'index.html' : url + '.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html);
+  if (index) urls.push({ url, lastmod, priority, image });
+};
+put('/', home(ctx), { priority: '1.0' });
+put('/leaderboard', leaderboard(ctx), { priority: '0.9' });
+put('/models', modelsIndex(ctx), { priority: '0.8' });
+for (const m of models) if (m.page) put('/models/' + m.slug, modelPage(ctx, m));
+put('/compare', compare(ctx), { priority: '0.7' });
+put('/cost-calculator', calculator(ctx), { priority: '0.7' });
+put('/research', researchIndex(ctx), { priority: '0.8' });
+for (const t of topics) put('/research/topics/' + t.slug, topicPage(ctx, t), { priority: '0.5' });
+for (const p of posts) put('/research/' + p.slug, article(ctx, p), { lastmod: p.updated || p.date, priority: '0.7', image: `/thumbs/${p.thumb}.webp` });
+for (const p of pages) put('/' + p.slug, plain(ctx, p), { lastmod: p.updated || cfg.dataDate, priority: p.legal ? '0.3' : '0.6' });
+put('/faq', faqPage(ctx)); put('/contact', contact(ctx), { priority: '0.4' });
+put('/updates', updatesPage(ctx), { priority: '0.6' }); put('/team', teamPage(ctx), { priority: '0.4' });
+put('/site-map', sitemapPage(ctx), { priority: '0.3' });
+put('/404', notFound(ctx), { index: false });
+
+const U = (u) => cfg.url + (u === '/' ? '/' : u), w = (f, s) => fs.writeFileSync('dist/' + f, s);
+w('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => `<url><loc>${U(u.url)}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority>${u.image ? `<image:image><image:loc>${cfg.url + u.image}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`);
+w('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nSitemap: ${cfg.url}/sitemap.xml\n`);
+w('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Vectofly Research</title><link>${cfg.url}/research</link><description>${esc(extra.researchDescription)}</description><language>en</language><atom:link href="${cfg.url}/feed.xml" rel="self" type="application/rss+xml"/>${posts.map((p) => `<item><title>${esc(p.title)}</title><link>${U('/research/' + p.slug)}</link><guid>${U('/research/' + p.slug)}</guid><pubDate>${new Date(p.date + 'T06:00:00Z').toUTCString()}</pubDate><description>${esc(p.description)}</description><enclosure url="${cfg.url}/thumbs/${p.thumb}.webp" type="image/webp" length="${fs.statSync(`static/thumbs/${p.thumb}.webp`).size}"/></item>`).join('')}</channel></rss>\n`);
+w('llms.txt', `# Vectofly\n\n> ${extra.siteDescription}\n\n## Main pages\n- [Leaderboard](${U('/leaderboard')})\n- [How we rank](${U('/methodology')})\n- [Benchmarks explained](${U('/benchmarks')})\n\n## Research\n${posts.map((p) => `- [${p.title}](${U('/research/' + p.slug)}): ${p.description}`).join('\n')}\n`);
+fs.mkdirSync('dist/data', { recursive: true });
+w('data/models.json', JSON.stringify({ updated: cfg.dataDate, models: models.map(({ note, met, prev, ...m }) => m) }));
+if (cfg.adsense.client) w('ads.txt', `google.com, ${cfg.adsense.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
+console.log(`Built ${urls.length + 1} pages: ${posts.length} articles, ${models.filter((m) => m.page).length} model pages`);

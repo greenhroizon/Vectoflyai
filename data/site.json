@@ -1,0 +1,304 @@
+{
+ "siteDescription": "Compare 40 AI models by independent benchmark scores, API price and real cost per task. Clear rankings, sourced research and free tools from Vectofly.",
+ "researchDescription": "Original analysis of AI model rankings, prices and recent research papers, with every number traced to its source.",
+ "heroAnswer": "**[GPT-6.3 Astra](/models/gpt-6-3-astra) ranks first** across the boards we follow. **[Claude Opus 5.6](/models/claude-opus-5-6)**, released on 21 December, has the highest Intelligence Index score at 65 but only one result so far. For value, look at [Gemini Helium](/models/gemini-helium) and [GPT-6.2 Sol](/models/gpt-6-2-sol).",
+ "topics": [
+  {
+   "slug": "rankings",
+   "name": "Rankings",
+   "description": "What the leaderboards say this month, where they disagree and why."
+  },
+  {
+   "slug": "cost-and-speed",
+   "name": "Cost and speed",
+   "description": "What AI models really cost to run, how long they take and which ones give the most for the money."
+  },
+  {
+   "slug": "evaluation-science",
+   "name": "Evaluation science",
+   "description": "Research on how AI models are tested, and how those tests can mislead."
+  },
+  {
+   "slug": "agents-and-safety",
+   "name": "Agents and safety",
+   "description": "Research on AI agents, prompt injection, reward hacking and models that behave differently under test."
+  },
+  {
+   "slug": "guides",
+   "name": "Guides",
+   "description": "Practical help with choosing, testing and running AI models."
+  }
+ ],
+ "boards": {
+  "aa": {
+   "anchor": "intelligence-index",
+   "what": "A blend of demanding knowledge, reasoning and work tasks, run by one independent lab"
+  },
+  "eci": {
+   "anchor": "epoch-capabilities-index",
+   "what": "General capability, estimated by linking results from many benchmarks"
+  },
+  "text": {
+   "anchor": "arena-text",
+   "what": "Which answer people prefer in blind, side-by-side chats"
+  },
+  "web": {
+   "anchor": "arena-webdev",
+   "what": "Which web app people prefer when two models build the same request"
+  },
+  "agent": {
+   "anchor": "arena-agent",
+   "what": "How well models carry out longer jobs with tools"
+  }
+ },
+ "picks": [
+  {
+   "need": "Highest score, whatever the cost",
+   "slug": "claude-opus-5-6",
+   "why": "65 on the Intelligence Index, three points clear of the next model. The result is new, so confirm it on your own tasks."
+  },
+  {
+   "need": "Building websites and apps",
+   "slug": "gpt-6-3-astra",
+   "why": "1,939 on Arena WebDev, 119 points above second place. No other board has a gap that large at the top."
+  },
+  {
+   "need": "Long jobs with tools",
+   "slug": "claude-fable-5-2",
+   "why": "First on Arena's agent index at 1,433. Budget carefully: it also had the highest cost per task we track, at $32.63."
+  },
+  {
+   "need": "Strong results on a budget",
+   "slug": "gpt-6-2-sol",
+   "why": "54 on the Intelligence Index for $1.14 per task. The next model up in score cost more than three times as much."
+  },
+  {
+   "need": "Quick answers at high quality",
+   "slug": "gemini-helium",
+   "why": "55 on the Intelligence Index with a first answer in about 26 seconds, the fastest of any model scoring above 50."
+  },
+  {
+   "need": "Running a model yourself",
+   "slug": "minimax-m4",
+   "why": "43 on the Intelligence Index with downloadable weights, level with [Kimi K3.1 Pro](/models/kimi-k3-1-pro) and cheaper per task through an API."
+  }
+ ],
+ "newest": [
+  {
+   "name": "GPT-6.2 Cyber",
+   "date": "2026-12-21",
+   "in": 40,
+   "out": 200,
+   "ctx": 1050000
+  },
+  {
+   "name": "Claude Opus 5.6",
+   "date": "2026-12-21",
+   "in": 4,
+   "out": 20,
+   "ctx": 1000000
+  },
+  {
+   "name": "Claude Sonnet 5.6",
+   "date": "2026-12-21",
+   "in": 2,
+   "out": 10,
+   "ctx": 1000000
+  },
+  {
+   "name": "Muse Glimmer 1.5",
+   "date": "2026-12-18",
+   "in": 0.3,
+   "out": 1.2,
+   "ctx": 1048576
+  },
+  {
+   "name": "Gemini Helium",
+   "date": "2026-12-18",
+   "in": 1.5,
+   "out": 7.5,
+   "ctx": 1048576
+  },
+  {
+   "name": "Mistral 5 Flash",
+   "date": "2026-12-17",
+   "in": 0.084,
+   "out": 0.24,
+   "ctx": 1048576
+  },
+  {
+   "name": "Mistral 5 Nano",
+   "date": "2026-12-17",
+   "in": 0.042,
+   "out": 0.12,
+   "ctx": 1048576
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1214",
+   "date": "2026-12-14",
+   "in": 0.019,
+   "out": 0.13,
+   "ctx": 1048576
+  }
+ ],
+ "homeProse": [
+  {
+   "h": "Why one leaderboard is not enough",
+   "p": [
+    "In the same week of December, ranking sites named different winners. Claude Opus 5.6 led one, GPT-Ada led another, and a third called it a tie between two more models. None of them made a mistake. They measured different things.",
+    "A model can be excellent at exams and dull in conversation, or quick to please and poor at long jobs. That is why we show each board separately and then summarise them with a [simple head-to-head score](/methodology). Our article on [why rankings disagree](/research/why-ai-leaderboards-disagree) covers the December split in detail."
+   ]
+  },
+  {
+   "h": "What a model really costs",
+   "p": [
+    "Token prices are easy to compare and easy to misread. Claude Sonnet 5.6 and GPT-6.2 Sol both list at $2 in and $10 out per million tokens. In the same test, one cost $7.89 per task and the other $1.14, because they used very different amounts of text to get there.",
+    "We list cost per task next to token price wherever an independent lab has measured it. The [cost calculator](/cost-calculator) turns both into a monthly estimate."
+   ]
+  },
+  {
+   "h": "Where our numbers come from",
+   "p": [
+    "Vectofly does not run its own benchmarks. We read published results from [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models), [Epoch AI](https://epoch.ai/benchmarks) and [Arena](https://arena.ai/leaderboard), check the date on each, and link back so you can verify them.",
+    "No developer pays for a place in our rankings. If a number looks wrong, [tell us](/contact) and we will fix it."
+   ]
+  }
+ ],
+ "homeFaq": [
+  [
+   "What is the best AI model right now?",
+   "On the evidence we had on 23 December 2026, GPT-6.3 Astra ranks first across several boards, while Claude Opus 5.6 holds the highest single score on the Artificial Analysis Intelligence Index. The best one for you depends on the task, your budget and how long you can wait."
+  ],
+  [
+   "What is the best AI model for coding?",
+   "GPT-6.3 Astra leads Arena WebDev, where people compare web apps built by two models. Claude Opus 5.5 and Claude Fable 5.2 come next. For work inside an existing codebase, run a short test on your own repository before you decide."
+  ],
+  [
+   "Which AI model is the best value?",
+   "GPT-6.2 Sol and Gemini Helium stand out. Sol scored 54 on the Intelligence Index for $1.14 per task, and Helium scored 55 for $3.80 with a much faster first answer."
+  ],
+  [
+   "What is the best open-weight AI model?",
+   "Among models listed with downloadable weights, Kimi K3.1 Pro, Kimi K3.2 Flash and MiniMax M4 share the top Intelligence Index score of 43. Kimi K3.2 Flash also ranks fifth on Arena WebDev."
+  ],
+  [
+   "How often is Vectofly updated?",
+   "We review the rankings every 3 days. That time goes on collecting new results, checking them against the original source and comparing the models. The [update log](/updates) shows the last update. Prices refresh more often."
+  ],
+  [
+   "Does Vectofly test the models itself?",
+   "No. We collect and explain results published by independent organisations, and we link to every source. That keeps us out of the business of grading our own tests."
+  ]
+ ],
+ "calcFaq": [
+  [
+   "What is a token?",
+   "A token is a small piece of text, often part of a word. In English, 1,000 tokens is roughly 750 words. Other languages and code can use more tokens for the same amount of text."
+  ],
+  [
+   "Why do output tokens cost more than input tokens?",
+   "The model reads input in one pass but has to generate output one piece at a time, which ties up hardware for longer. In our data, output is usually about five times the price of input."
+  ],
+  [
+   "Will my real bill match this estimate?",
+   "Treat it as a starting point. Hidden reasoning tokens, retries and long conversation history push costs up, while caching and batch discounts bring them down."
+  ]
+ ],
+ "faq": [
+  {
+   "h": "Rankings",
+   "items": [
+    [
+     "How does Vectofly rank AI models?",
+     "We compare every pair of models on the boards they share. A win counts as one, a tie as a half. The consensus score is the average share of those matchups a model wins, on a scale from 0 to 100. The [methodology page](/methodology) has a worked example."
+    ],
+    [
+     "What does provisional mean?",
+     "Only one of our five boards has measured the model. Its score can change a lot as new results arrive, so we do not give it a rank number yet."
+    ],
+    [
+     "Why is a model with a higher benchmark score ranked lower?",
+     "Because rank depends on every board, not just one. A model can lead one test and trail on others."
+    ],
+    [
+     "Can a company pay to rank higher?",
+     "No. We do not sell positions, scores or reviews. If we ever publish sponsored content, we will label it clearly and keep it away from the rankings."
+    ],
+    [
+     "How often are the rankings updated?",
+     "Every 3 days. We use that time to collect new results, check them against their sources and compare the models before any rank changes. The [update log](/updates) shows each update."
+    ]
+   ]
+  },
+  {
+   "h": "Scores and benchmarks",
+   "items": [
+    [
+     "What is the Artificial Analysis Intelligence Index?",
+     "It is a combined score from one independent lab that runs a fixed set of demanding tests on each model. Higher is better. Compare scores only within the same version of the index."
+    ],
+    [
+     "What does an Arena score mean?",
+     "Arena shows people two anonymous answers and asks which is better. The score works like a chess rating: a bigger gap means a more likely win. It measures preference, not correctness."
+    ],
+    [
+     "How big a gap matters?",
+     "As a rule of thumb, treat gaps of two or three points on the Intelligence Index, or ten to fifteen on an Arena board, as close to a tie unless the source publishes a tighter margin."
+    ],
+    [
+     "Can benchmarks be gamed?",
+     "Yes. Test questions can leak into training data, and models can find shortcuts that satisfy a grader. Our articles on [contamination](/research/benchmark-contamination-what-we-know) and [reward hacking](/research/reward-hacking-and-leaderboards) explain both."
+    ]
+   ]
+  },
+  {
+   "h": "Prices and access",
+   "items": [
+    [
+     "Where do the prices come from?",
+     "From the public OpenRouter catalogue and published price tables. Providers can charge different amounts for the same model, so check before you commit."
+    ],
+    [
+     "What is the difference between open weights and open source?",
+     "Open weights means you can download the trained model. Open source normally means you also get the code and enough information to study or rebuild it, under a licence that permits reuse. Many open-weight models fall short of that."
+    ],
+    [
+     "Why do some models have no price?",
+     "We could not confirm a public price when we last checked. We would rather leave a gap than guess."
+    ]
+   ]
+  },
+  {
+   "h": "This site",
+   "items": [
+    [
+     "Who runs Vectofly?",
+     "A small team that follows AI model releases closely. You can reach us at [contact@vectofly.com](mailto:contact@vectofly.com)."
+    ],
+    [
+     "Can I quote or reuse your work?",
+     "You can quote short passages with a link to the page. For the underlying scores, credit the organisation that measured them and follow its terms. See our [terms of use](/terms)."
+    ],
+    [
+     "How do I report a mistake?",
+     "Email us with the page address and the correct source. We fix confirmed errors and note significant changes on the page."
+    ]
+   ]
+  }
+ ],
+ "cycleIntro": "A new score can be wrong, incomplete or measured in an unusual way. We take the time to check before a rank changes.",
+ "cycle": [
+  {
+   "day": "Day 1: collect",
+   "text": "Our tools and team gather new results from the boards we follow, along with new model releases and version changes."
+  },
+  {
+   "day": "Day 2: check",
+   "text": "We compare each number with its original source, look for changed test versions and set aside anything we cannot confirm."
+  },
+  {
+   "day": "Day 3: compare and publish",
+   "text": "We work out how each model does against its rivals, update the ranks and write down what changed."
+  }
+ ]
+}

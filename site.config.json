@@ -1,0 +1,11 @@
+{
+  "name": "Vectofly",
+  "url": "https://vectofly.com",
+  "email": "contact@vectofly.com",
+  "dataDate": "2026-12-23",
+  "updateEveryDays": 3,
+  "author": "Vectofly Team",
+  "adsense": { "client": "", "slots": { "article": "", "leaderboard": "" } },
+  "googleAnalyticsId": "",
+  "googleSiteVerification": ""
+}
