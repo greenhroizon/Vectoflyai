@@ -1,0 +1,84 @@
+(function () {
+  var d = document, $ = function (s) { return d.querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
+  var menu = $('.menu'), nav = $('#nav');
+  menu.addEventListener('click', function () { var o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu'; });
+  $('.theme').addEventListener('click', function () {
+    var r = d.documentElement, dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    r.dataset.theme = dark ? 'light' : 'dark'; try { localStorage.setItem('theme', r.dataset.theme); } catch (e) {}
+  });
+  $$('.stamp').forEach(function (e) {
+    var days = Math.floor((Date.now() - Date.parse(e.dataset.due)) / 864e5);
+    if (days >= 1) e.querySelector('.next').textContent = 'The next update is overdue and still being checked.';
+    else if (days === 0) e.querySelector('.next').textContent = 'The next one is due today.';
+  });
+  var key = function (s) { return String(s).toLowerCase().replace(/[^a-z0-9]/g, ''); };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var usd = function (v) { return v == null ? '–' : '$' + (v < 1 ? String(+v.toFixed(3)).replace(/^0\.(\d)$/, (_, d) => '0.' + d + '0') : v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 })); };
+  var ctx = function (v) { return v == null ? '–' : v >= 1e6 ? Math.round(v / 1e5) / 10 + 'M' : Math.round(v / 1000) + 'k'; };
+  var date = function (s) { return new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+  var live = null, needData = $('#cmp') || $('#calc');
+  var getLive = ($('#newest') || $('.board') || $('.facts') || needData) ? fetch('/api/live').then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return null; }) : Promise.resolve(null);
+
+  // Leaderboard: sort and filter
+  var t = $('#full');
+  if (t) {
+    var body = t.tBodies[0], rows = $$('tr', body), q = $('#q'), lab = $('#lab'), op = $('#open'), ev = $('#ev');
+    var filter = function () {
+      var n = 0, s = q.value.trim().toLowerCase();
+      rows.forEach(function (r) { var ok = (!s || r.cells[1].textContent.toLowerCase().indexOf(s) > -1) && (!lab.value || r.dataset.lab === lab.value) && (!op.value || r.dataset.open === op.value) && +r.dataset.boards >= +ev.value; r.hidden = !ok; if (ok) n++; });
+      $('#count').textContent = 'Showing ' + n + (n === 1 ? ' model' : ' models'); $('#empty').hidden = n > 0;
+    };
+    [q, lab, op, ev].forEach(function (e) { e.addEventListener('input', filter); });
+    var val = function (r, i) { var s = r.cells[i].textContent.trim(); if (i === 1) return s.toLowerCase(); if (s === '–') return null; var n = parseFloat(s.replace(/[$,]/g, '')); return /M$/.test(s) ? n * 1000 : n; };
+    $$('thead button', t).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var th = b.parentNode, i = th.cellIndex, low = /^(name|in|out|task|mins)$/.test(th.dataset.k), cur = th.getAttribute('aria-sort'), asc = cur ? cur === 'descending' : low;
+        $$('th', t.tHead).forEach(function (h) { h.removeAttribute('aria-sort'); }); th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+        rows.sort(function (x, y) { var a = val(x, i), c = val(y, i); if (a === null) return c === null ? 0 : 1; if (c === null) return -1; return (a < c ? -1 : a > c ? 1 : 0) * (asc ? 1 : -1); }).forEach(function (r) { body.appendChild(r); });
+      });
+    });
+  }
+
+  // Live prices and releases
+  getLive.then(function (l) {
+    if (!l || !l.prices) return; live = l;
+    $$('.board tbody tr').forEach(function (r) { var p = l.prices[key(r.querySelector('a') ? r.querySelector('a').textContent : r.cells[1].firstChild.textContent)]; if (p) { r.querySelector('[data-p=in]').textContent = usd(p.in); r.querySelector('[data-p=out]').textContent = usd(p.out); } });
+    $$('[data-live]').forEach(function (e) { var p = l.prices[e.dataset.key]; if (p) e.textContent = usd(p[e.dataset.live]); });
+    var note = $('#livenote'); if (note) note.textContent = 'Prices are US dollars per million tokens, updated from OpenRouter on ' + date(l.updated) + ' where the model is listed there.';
+    var nw = $('#newest');
+    if (nw && l.newest && l.newest.length) {
+      nw.tBodies[0].innerHTML = l.newest.slice(0, 10).map(function (m) { return '<tr><th scope="row">' + esc(m.name.replace(/^[^:]+:\s*/, '')) + '</th><td>' + date(m.date) + '</td><td class="n">' + usd(m.in) + '</td><td class="n">' + usd(m.out) + '</td><td class="n">' + ctx(m.ctx) + '</td></tr>'; }).join('');
+      $('#newnote').textContent = 'The latest arrivals in OpenRouter’s public catalogue, checked on ' + date(l.updated) + '.';
+    }
+  });
+
+  if (!needData) return;
+  Promise.all([fetch('/data/models.json').then(function (r) { return r.json(); }), getLive]).then(function (a) {
+    var M = a[0].models, l = a[1], by = {};
+    M.forEach(function (m) { var p = l && l.prices && l.prices[key(m.name)]; if (p) { m.in = p.in; m.out = p.out; } by[m.slug] = m; });
+    var name = function (m) { return m.page ? '<a href="/models/' + m.slug + '">' + esc(m.name) + '</a>' : esc(m.name); };
+    if ($('#cmp')) {
+      var f = $('#cmpf'), u = new URLSearchParams(location.search);
+      ['a', 'b', 'c'].forEach(function (k) { if (by[u.get(k)]) f[k].value = u.get(k); });
+      var R = [['Developer', 'lab'], ['Consensus score', 'score', 1], ['Boards measured', 'boards', 1], ['Intelligence Index', 'aa', 1], ['Epoch Capabilities Index', 'eci', 1], ['Arena Text', 'text', 1], ['Arena WebDev', 'web', 1], ['Arena Agent', 'agent', 1], ['Input price per million tokens', 'in', -1, usd], ['Output price per million tokens', 'out', -1, usd], ['Cost per task', 'task', -1, usd], ['Minutes per task', 'mins', -1], ['Seconds to first answer', 'first', -1], ['Context window', 'ctx', 1, ctx]];
+      var draw = function (push) {
+        var ms = ['a', 'b', 'c'].map(function (k) { return by[f[k].value]; }).filter(function (m, i, x) { return m && x.indexOf(m) === i; });
+        $('#cmp').innerHTML = '<div class="scroll" tabindex="0" role="region" aria-label="Comparison"><table class="data cmp"><thead><tr><th scope="col">Measure</th>' + ms.map(function (m) { return '<th scope="col" class="n">' + name(m) + '</th>'; }).join('') + '</tr></thead><tbody>' + R.map(function (r) {
+          var v = ms.map(function (m) { return r[1] === 'score' && !m.ranked ? 'Provisional' : m[r[1]]; }), nums = v.filter(function (x) { return typeof x === 'number'; }), best = r[2] && nums.length > 1 && r[1] !== 'boards' ? Math[r[2] > 0 ? 'max' : 'min'].apply(0, nums) : null;
+          if (best !== null && nums.every(function (x) { return x === best; })) best = null;
+          return '<tr><th scope="row">' + r[0] + '</th>' + v.map(function (x) { return '<td class="n' + (best !== null && x === best ? ' best' : '') + '">' + (x == null ? '–' : r[3] ? r[3](x) : typeof x === 'number' ? x.toLocaleString('en-US') : esc(x)) + '</td>'; }).join('') + '</tr>';
+        }).join('') + '</tbody></table></div><p class="after">Highlighted cells are the better result in each row. A dash means no result has been published on that board.</p>';
+        if (push) { var p = new URLSearchParams(); ['a', 'b', 'c'].forEach(function (k) { if (f[k].value) p.set(k, f[k].value); }); history.replaceState(null, '', '?' + p); }
+      };
+      f.addEventListener('input', function () { draw(true); }); draw();
+    }
+    if ($('#calc')) {
+      var c = $('#calcf'), run = function () {
+        var r = Math.max(0, +c.r.value || 0), i = Math.max(0, +c.i.value || 0), o = Math.max(0, +c.o.value || 0), min = +c.m.value;
+        var L = M.filter(function (m) { return m.in != null && m.out != null && (!min || (m.aa || 0) >= min); }).map(function (m) { return { m: m, v: r * (i * m.in + o * m.out) / 1e6 }; }).sort(function (x, y) { return x.v - y.v; }), mx = Math.max.apply(0, L.map(function (x) { return x.v; }).concat(0.0001));
+        $('#calc').innerHTML = '<div class="scroll" tabindex="0" role="region" aria-label="Estimated monthly cost"><table class="data"><thead><tr><th scope="col">Model</th><th scope="col" class="n">Intelligence Index</th><th scope="col" class="n">Monthly cost</th><th scope="col">Compared with the most expensive</th></tr></thead><tbody>' + L.map(function (x) { return '<tr><th scope="row">' + name(x.m) + '</th><td class="n">' + (x.m.aa || '–') + '</td><td class="n">' + usd(+x.v.toFixed(2)) + '</td><td class="wbar"><i style="width:' + Math.max(0.5, x.v / mx * 100) + '%"></i></td></tr>'; }).join('') + '</tbody></table></div>';
+      };
+      c.addEventListener('input', run); run();
+    }
+  }).catch(function () { (needData).innerHTML = '<p>The model data did not load. Check your connection and reload the page.</p>'; });
+})();
