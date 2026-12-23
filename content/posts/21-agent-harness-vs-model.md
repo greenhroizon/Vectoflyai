@@ -14,20 +14,19 @@ source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Used for the 
 faq: What is an agent harness? | It is the software around a model that lets it act: the instructions, the tools, the memory and the rules for when to stop. Claude Code, Codex and Gemini CLI are well-known examples.
 faq: Should I build my own harness? | Usually not at first. Start with a ready-made one, measure it on your own tasks, and simplify only if you use a top-tier model and find that the extra rules get in the way.
 ---
-When a coding agent tops a leaderboard, the headline names a model. The score belongs to two things: the model, and the software that gives it tools, instructions and memory. That software is called a harness, and it can move the result by several points.
+When an AI agent tops a leaderboard, the headline names a model. That's only half of what did the work. The other half is the software wrapped around it, the thing that hands it tools, tells it how to behave, remembers what's happened so far and decides when to stop. People in the trade call this the harness.
 
-A December paper with Microsoft among its affiliations makes the point in an unexpected way. Its authors took most of the harness away, and the score went up.
+If you've used Claude Code, Codex or Gemini CLI, you've used one. They're large, careful pieces of engineering, built by the same companies that make the models. You'd expect them to bring out the best in their own products.
 
-## The 200-word harness
+In December, a group of researchers from several universities and Microsoft reported that something much simpler did better.
 
-The system is called Freehand. The authors describe the recipe as giving the model a shell, its own memory and a meter, then leaving the rest to it. In practice that means:
+## Two hundred words
 
-- a prompt of about 200 words, with no step-by-step rules
-- one tool, a command line, where the model sets its own time limits
-- a transcript file that the model can edit to manage its own memory
-- one status line showing tokens, cost and time used
+Their system is called Freehand. The idea, as they put it, is to give the model a shell, its own memory and a meter, and let it work out the rest.
 
-They ran it on five benchmarks against the harnesses that model makers ship themselves.
+The instructions run to about 200 words and contain no step-by-step rules. There's one tool, a command line, and the model decides how long each command may run. Its memory is a file that it's free to edit, so it can throw away what it no longer needs. A single line at the bottom tells it how much time and money it has used. That's all.
+
+They tried it on five demanding benchmarks against the official harnesses.
 
 | Terminal-Bench 4 | Freehand | Maker's own harness |
 |---|---:|---:|
@@ -35,25 +34,29 @@ They ran it on five benchmarks against the harnesses that model makers ship them
 | GPT-6 Astra | 57.1% | 54.6% (Codex) |
 | Gemini 4 Carbon | 57.1% | 49.5% (Gemini CLI) |
 
-Across all 11 settings with leading models, Freehand was 5.1 percentage points ahead on average. It was also cheaper.
+Across all eleven combinations of leading model and test, Freehand came out 5.1 percentage points ahead on average. It also cost much less.
 
 {{bars Average cost per task across 11 settings | $ | Freehand=3.89, Makers' own harnesses=7.14}}
 
-> The best models did better work, for about 45% less money, once people stopped telling them how to work.
+So the models did better work for about 45% less money, once people stopped telling them how to go about it. That's an uncomfortable result if you've spent the last year writing detailed instructions.
 
-## Then the result flips
+## Then they tried smaller models
 
-The same experiment with smaller models went the other way. With GPT-6 Sol, Claude Sonnet 5.5 and DeepSeek V4.1 Flash, the makers' own harnesses beat Freehand by 5.1 to 6.7 points on Terminal-Bench 4.
+If the story ended there, the advice would be easy: throw out your rules. It doesn't end there.
 
-That is the most useful finding in the paper. Detailed instructions act like stabilisers on a bicycle. They help a rider who needs them and slow down one who does not. The authors say they have not mapped where the crossover lies, so you will have to find it for your own model.
+The researchers repeated the experiment with models a step or two down, including GPT-6 Sol, Claude Sonnet 5.5 and DeepSeek V4.1 Flash. This time the official harnesses won, by between 5.1 and 6.7 points on Terminal-Bench 4.
 
-Their tests also show that simple is not automatically better. A different bare-bones harness, with a fixed 30-second limit on each command, scored 53.7%. Freehand's advantage seems to come from what it hands over to the model, not from being short.
+For us this is the best thing in the paper. The same scaffolding that slows down a strong model holds up a weaker one. You see something similar in any workplace. A new starter is grateful for the checklist. Hand the same checklist to someone with twenty years' experience, insist they follow it line by line, and you'll get slower work and a bad atmosphere.
 
-## This is not a one-off
+Where's the crossover? The authors say plainly that they haven't mapped it. You'll need to find it for the model you use, and it'll move with every release.
 
-Another 2026 paper reports the same model, Claude Opus 4.6, scoring 70.1 on Terminal-Bench 2.1 in one harness and 63.8 in another. That is a gap of 6.3 points with no change to the model at all.
+They also show that being short isn't enough by itself. Another bare-bones harness, which gave each command a fixed 30-second limit, managed only 53.7% on Terminal-Bench 4. Removing Freehand's own prompt and tools made it both worse and dearer. What seems to help is handing over the *decisions*, along with enough information to make them.
 
-Compare that with the gaps people argue about. On the Vals AI board for Terminal-Bench 4.1, dated 22 December, second and third place are one point apart.
+## The gap is bigger than the ones we argue about
+
+Other research points the same way. A paper on training terminal agents notes that Claude Opus 4.6 scored 70.1 on Terminal-Bench 2.1 inside one harness and 63.8 inside another. That's a difference of 6.3 points with the model left untouched.
+
+Now set that beside a current ranking. Vals AI runs Terminal-Bench 4.1 with every model in the same simple harness. This was the top of its board on 22 December.
 
 | Rank | Model, all in the same harness | Score |
 |---:|---|---:|
@@ -61,25 +64,42 @@ Compare that with the gaps people argue about. On the Vals AI board for Terminal
 | 2 | [Claude Opus 5.6](/models/claude-opus-5-6) | 67.17% |
 | 3 | [Claude Fable 5.2](/models/claude-fable-5-2) | 66.16% |
 
-Vals runs every model in one shared harness, which makes this a fair comparison of models. Other boards let each entry bring its own harness. That makes them a fair comparison of complete products. Both are worth reading, as long as you know which one you are looking at.
+Second and third place are one point apart. People will choose a supplier on the strength of a gap like that, when a change of harness could easily move either of them by several times as much.
+
+That's no criticism of Vals. Keeping the harness fixed is the right way to compare models, because it leaves only one thing changing. Other boards let every entrant bring its own software, which tells you about complete products. Both approaches are sound. The trouble starts when a number from one is quoted next to a number from the other.
+
+For example, another December listing had the best Terminal-Bench 4.1 entries at 71.2% for something called Copilot Fusion, 68.2% for GPT-6.3 Astra inside Codex, and 65.8% for Claude Code. Those are products. Vals has Astra at 71.72% in its plain harness. You could write a very confident and completely muddled article by mixing the two lists.
 
 ## How to read an agent score
 
-1. **Find the harness column.** If a board has none, treat the score as belonging to the whole product.
-2. **Compare like with like.** Two models in the same harness tells you about the models. One model in two harnesses tells you about the software.
-3. **Check the version.** Terminal-Bench 2.1, 4.0 and 4.1 are different tests, and their scores cannot be mixed.
-4. **Look at cost and time.** On Terminal-Bench-Science, GPT-6.3 Astra and GPT-6.2 Astra tied at 81.43%, but the older model cost $11.08 per test and the newer one $15.19.
+Look for a column that names the harness. If there isn't one, assume the score belongs to the whole package and don't use it to judge the model.
 
-## What to do with your own agent
+When you compare two entries, change one thing at a time. Two models in the same harness will tell you about the models. One model in two harnesses will tell you about the software. Two models in two harnesses won't tell you much about either.
 
-**If you use a top-tier model,** try deleting instructions. Remove one block of rules at a time, run your test tasks and see whether anything gets worse. Old rules often fix problems that newer models no longer have.
+Check the version of the test as well. Terminal-Bench 2.1, 4.0 and 4.1 share a name and are different exams. A 70 on one isn't a 70 on another.
 
-**If you use a smaller model,** keep the structure. Checklists, fixed steps and narrow tools appear to earn their place.
+And look at what it cost. On a science version of the same benchmark, GPT-6.3 Astra and its predecessor GPT-6.2 Astra tied for first with 81.43%. The older one did it for $11.08 a test and the newer for $15.19. If you'd looked only at the score, you wouldn't know there was a choice to make.
 
-**Whenever you change model,** test the harness again. A setup tuned for last year's model can hold this year's back.
+## If you run an agent of your own
 
-**Whichever you choose,** keep the limits that protect you. "Let the model decide everything" is a finding about benchmark tasks run in a sandbox. It is not a reason to give an agent your passwords. Freedom over *how* to work and freedom over *what it may touch* are separate decisions, and our article on [defences against prompt injection](/research/prompt-injection-defence-audit) explains why the second needs firm limits.
+With a top-tier model, try taking things away. Go through your instructions and ask when each rule was added and what it was for. A lot of them will be patches for a problem that an older model had. Remove one block at a time, run your usual test cases, and see whether anything breaks. If nothing does, leave it out.
 
-## The caution
+With a smaller or cheaper model, keep the structure. Fixed steps, narrow tools and worked examples seem to earn their place there. It might even be worth adding some.
 
-The authors ran their own system against rivals, so independent repeats would help. They also note that scores varied between rounds, sometimes by several points. The direction is believable, because it held across several models and tests. Treat the exact margins as provisional.
+Whenever you change model, test the harness again as though it were new. It's common to upgrade the model, keep everything else, find the results disappointing and blame the model. The old instructions may be what's holding it back.
+
+If you're choosing between ready-made tools, bring your own tasks. A benchmark can tell you that one is five points better on average. It can't tell you which one gets on with your codebase.
+
+## Freedom to work, and freedom to touch things
+
+There's a phrase in this research that could cause trouble if it's lifted out of context, which is the idea of letting the model decide everything else.
+
+In the study, the agents were working in a sealed test environment. The worst they could do was fail. Your systems aren't like that. Letting an agent choose *how* to tackle a job is one decision. Letting it choose what it's allowed to reach is a separate one, and nothing in this paper argues for that.
+
+So by all means cut the instructions about method. Keep the limits on access exactly as tight as they were. An agent that's free to plan its own work still doesn't need your payment details, and [the state of current defences](/research/prompt-injection-defence-audit) should make anyone cautious about handing them over.
+
+## How sure should we be?
+
+The authors built Freehand and ran the comparisons themselves, so we'd like to see someone else repeat them. Scores also moved about between rounds, sometimes by several points. A result that holds across eleven settings and five benchmarks is unlikely to be a fluke, but "about five points" should be read as "a few points, probably".
+
+What we'd take from it is a question to ask the next time a new model disappoints you, or delights you. Was that the model, or the thing it was sitting in?

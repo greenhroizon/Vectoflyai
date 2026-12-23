@@ -16,7 +16,8 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 - **Email.** If you write to us, we receive your address and whatever you include in the message.
 - **Tool inputs.** Figures you enter in the cost calculator stay in your browser. Models you choose on the compare page appear in the page address, so they can be included in ordinary server logs.
 - **Display preference.** If you switch between light and dark themes, your choice is saved in your browser.
-- **Advertising and analytics data.** If advertising or analytics is active on the site, the companies described below may collect information through cookies and similar technologies.
+- **Advertising data.** We use Google AdSense. Google and its partners may collect information through cookies and similar technologies, as described below.
+- **Analytics data.** If we use analytics, Google Analytics may collect information about visits in the same way.
 
 ## Why we use it
 
@@ -30,7 +31,7 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 
 ## Advertising
 
-We may show ads through Google AdSense. If we do:
+We use Google AdSense to show ads. This means that:
 
 - Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this website or other websites.
 - Google's advertising cookies let Google and its partners serve ads to you based on your visits to this site and other sites on the internet.
@@ -47,7 +48,7 @@ We may use Google Analytics to see which pages are read and how visitors reach t
 
 - **Vercel**, which hosts the site
 - **Our email provider**, which stores messages you send us
-- **Google**, if advertising or analytics is active
+- **Google and its advertising partners**, for advertising, and for analytics if it is active
 - **Authorities**, where the law requires it
 
 Prices and new-release data come from OpenRouter through our own server, so OpenRouter does not receive your IP address from this site. We do not sell personal information for money. Some US state laws treat sharing data for personalised ads as a "sale" or "sharing", and you can opt out as described under Your rights.

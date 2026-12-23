@@ -16,7 +16,7 @@ Cookies are small files that a website saves in your browser. Similar tools, suc
 | Advertising cookies | Google and its partners | Show ads, limit how often you see them, measure results and prevent fraud | Set by Google |
 | Analytics cookies | Google Analytics | Count visits and see which pages are read | Set by Google |
 
-The `theme` entry is saved only after you use the theme button. Advertising and analytics cookies are used only when those services are active on the site and, where the law requires it, only with your consent.
+The `theme` entry is saved only after you use the theme button. We use Google AdSense, so advertising cookies may be set when you visit. Analytics cookies are used only if analytics is active. Where the law requires it, both are used only with your consent.
 
 ## Your choices
 

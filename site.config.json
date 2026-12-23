@@ -5,7 +5,7 @@
   "dataDate": "2026-12-23",
   "updateEveryDays": 3,
   "author": "Vectofly Team",
-  "adsense": { "client": "", "slots": { "article": "", "leaderboard": "" } },
+  "adsense": { "client": "ca-pub-7644045441600017", "slots": { "article": "", "leaderboard": "" } },
   "googleAnalyticsId": "",
   "googleSiteVerification": ""
 }

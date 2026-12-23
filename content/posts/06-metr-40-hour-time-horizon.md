@@ -13,55 +13,67 @@ source: N Globe: METR update on week-long tasks | https://nglobenews.com/en/arti
 faq: Does a 40-hour time horizon mean AI can do a week of my work? | No. It means a model is estimated to finish about half of a certain kind of task that takes skilled people around 40 hours. The tasks are mostly software, optimisation and machine learning, with clear goals.
 faq: How fast is the time horizon growing? | METR's November 2026 estimate is a doubling about every 3.6 months, with a 95% range from 2.1 to 4.9 months.
 ---
-On 20 November 2026 the research group METR published a figure that travelled fast: two public AI models can now complete tasks that take a skilled person about 40 hours, roughly half the time. Six months earlier, the best estimate was 16 hours.
+On 20 November the research group METR published its latest estimate of how much work an AI can do on its own, and one figure escaped into the wild almost at once. Two public models, it said, can now finish tasks that would take a skilled person about 40 hours, and succeed roughly half the time. A working week. Six months earlier the best estimate had been 16 hours.
 
-The number deserves attention. So does everything around it.
+You may have seen that number in a headline or a slide. You're much less likely to have seen the range that came with it, which for one of the two models runs from 13 hours to 2,645.
 
-## What a time horizon is
+We think both numbers are worth knowing, and that the second changes how you should use the first.
 
-METR takes a set of tasks and estimates how long each would take a skilled human. It then tests whether an AI agent can finish them. The 50% time horizon is the length at which the agent succeeds half the time.
+## What's being measured
 
-It measures the difficulty of a job, not how long the AI spends on it. A model with a 40-hour horizon may finish such a job in an afternoon, or fail in ten minutes.
+The phrase METR uses is "time horizon", and it's easy to misunderstand. It has nothing to do with how long the AI spends working. A model might get through a 40-hour job in an afternoon, or give up on it in ten minutes.
 
-## The headline and its range
+The 40 hours describes the *task*. METR collects jobs of different sizes, estimates how long each would take an experienced human, then sets AI agents loose on them. Models nearly always manage the short ones and nearly always fail the very long ones. Somewhere in between is a length at which they succeed about half the time, and that's the time horizon.
+
+It's a clever idea, because hours are something everybody understands. A score of 65 on an index means little to most people. "About a week's work" means something straight away. That's also why the figure travels so well without its caveats.
+
+## The range
 
 | Model | Estimate | 95% range |
 |---|---:|---:|
 | GPT-6 Astra | 40 hours | 13 to 2,645 hours |
 | Claude Opus 5.5 | 39 hours | 12 to 1,253 hours |
 
-Those ranges are enormous. The lower end is a long day and a half of work. The upper end is more than a year. With uncertainty that wide, the one-hour difference between the two models means nothing at all.
+These are 95% intervals, meaning METR's method puts the true value somewhere in that span with reasonable confidence. For GPT-6 Astra the low end is a day and a half of solid work, and the high end is well over a year.
 
-Part of the reason is probably simple. Very long tasks are scarce, so there is little evidence to pin down the top of the scale. Making such tasks is slow and costly. METR says it paid human testers $200 to $350 an hour, and that seven attempted baselines cost about $90,000.
+With uncertainty on that scale, the one-hour gap between the two models means precisely nothing. If somebody tells you Astra is ahead of Opus on this test, they've read the table without reading the third column.
 
-A narrower measurement gives a lower figure. On the subset of new tasks that can be checked automatically, the best public models reach about 27 hours.
+Part of the reason is probably that long tasks are scarce. If you want to know whether an AI can do a 200-hour job, somebody has to build one, and preferably pay a person to do it as a check. METR says it paid its human testers between $200 and $350 an hour, and that seven attempts at human baselines came to around $90,000. You can see why the top of the scale is thinly populated.
 
-> Trust the direction more than the number. The trend is well supported. Any single point on it is not.
+There's a more cautious figure in the same report that got far less attention. When METR looked only at its new tasks that can be checked automatically, the best public models reached about 27 hours. Still remarkable, but a third lower.
 
-## The trend
+## The trend is the better story
 
-Across its older and newer task sets combined, METR estimates that time horizons double about every 3.6 months, with a 95% range of 2.1 to 4.9 months. That is close to its earlier estimate of around 105 days, and much faster than the seven-month doubling it reported in March 2025.
+If the individual estimates are fuzzy, the direction isn't. Putting its older and newer tasks together, METR finds that time horizons have been doubling about every 3.6 months. The interval on that runs from about 2.1 to 4.9 months, so even the slow end is fast.
 
-On the newer checkable tasks alone, the estimate is 1.65 months. METR treats that figure with caution, and its range stretches from 0.8 to 4 months.
+In March 2025, the first time METR published this measure, the doubling time was closer to seven months. By its own later estimates, the pace has been in the region of three and a half months for some time.
 
-If the main trend simply continued, models would reach 200 hours, the longest task in the set, around July 2027. METR calls this a naive extrapolation. It is a ruler laid on a chart, not a forecast.
+On the new, automatically checked tasks alone, the estimate drops to 1.65 months. METR calls that noisy and we'd leave it alone until there's more data behind it.
 
-## The finding that matters more for business
+You can, if you like, lay a ruler along the main trend and see where it goes. METR does this and arrives at 200 hours, the longest task in its collection, in about July 2027. It also describes the exercise as naive, and we'd underline the word. Trends of this sort hold until they don't. What's fair to say is that nothing in the current data shows it slowing.
 
-METR also looked at what happens when tasks are expensive to create, which tends to mean they are richer and closer to real projects. The costlier group of tasks was 2.9 times as expensive as the other, and models' time horizons on it were 2.9 times shorter.
+## Tidy problems and messy ones
 
-Put simply, tidy test problems flatter AI. Messier work of the same length is harder.
+For anyone thinking about real work, the most useful part of the report is somewhere in the middle, and it's about what kinds of task models find hard.
 
-METR also tested judgement on conceptual and research questions. In one such test, models beat the usual level of agreement between experts when the experts had five minutes, but fell short when the experts had fifteen. We cover that in [Where AI still lags](/research/ai-judgement-gap).
+METR worked out how expensive each task had been to create, on the theory that costly tasks tend to be richer and closer to actual projects. It then compared the two groups. The expensive ones cost 2.9 times as much to make as the cheap ones. On those tasks, the models' time horizons were 2.9 times shorter.
 
-## What to take from it
+So a task that takes a person ten hours isn't simply a ten-hour task. If it's a self-contained puzzle with a clear finish line, an AI has a good chance. If it's ten hours of the sort of work you'd find in an office, with half-stated requirements and three people to keep happy, the chance falls away sharply. METR calculates that doubling a task's cost sets back the date at which models can manage it by about four and a half months.
 
-**If you plan projects**, assume agents will handle longer jobs next year than this year. Do not write "40 hours" into a business case.
+There's a similar lesson in the way the times were set. METR is candid that most of its durations are estimates by its own researchers, and that measured human runs directly inform only 9% of them. That's no scandal, given the expense, but it means there's judgement baked into the scale itself.
 
-**If you compare models**, leave these estimates out of it. The ranges overlap almost completely.
+## If you have to make a decision
 
-**If you manage risk**, notice the word "half". A 50% success rate is a research milestone and a poor production target. METR also reports horizons for higher success rates, and those are always much shorter.
+The figure most likely to mislead a business is "50%". A process that fails every other time is a research milestone. It isn't something you can hand to customers. METR also calculates horizons for an 80% success rate, and those have always been far shorter. If your work needs to be right nearly every time, assume the length of job you can safely delegate is a small fraction of the headline.
 
-**If you design work for agents**, copy the conditions under which they do well: a clear goal, a way to check the result automatically, and permission to stop.
+For planning, we'd take the trend seriously and leave the point estimates out. It's reasonable to assume that agents will cope with considerably longer jobs by the end of next year than they can today. It would be unwise to write "40 hours" into a business case, because in six months it'll be out of date and it wasn't firm to begin with.
 
-METR itself says that a lot of its task times are estimates by its own researchers, not measured human runs. Only 9% are directly informed by human baselines. It is candid about that, and anyone repeating the headline should be too.
+For choosing between models, set this measure aside altogether. The intervals overlap almost completely, and other boards will separate them better.
+
+And if you're designing work for an agent, borrow the conditions under which they do well. Give it a goal that can be checked by a machine. Break a sprawling project into pieces that each have a clear end. Make it easy for the agent to stop and ask. None of that is exotic, and it's more or less what you'd do for a new contractor.
+
+## Reading the next one
+
+METR reports regularly, so there'll be another figure along soon, and it'll probably be larger. When it arrives, three questions will tell you most of what you need. How wide is the interval? Does the number come from all the tasks or only the ones a computer can mark? And has the rate of doubling changed, or just the latest point?
+
+If the interval's still enormous and the doubling time's about the same, then the news is that a well-established trend continued for another few months. That's worth knowing, even if it makes a poorer headline than a working week.

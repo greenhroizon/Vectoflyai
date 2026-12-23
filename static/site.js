@@ -52,6 +52,23 @@
     }
   });
 
+  // Site search
+  var sq = $('#sq');
+  if (sq) fetch('/data/search.json').then(function (r) { return r.json(); }).then(function (all) {
+    var go = function () {
+      var words = sq.value.toLowerCase().split(/\s+/).filter(function (x) { return x.length > 1; });
+      if (!words.length) { $('#sr').innerHTML = ''; $('#sc').textContent = ''; return; }
+      var hits = all.map(function (x) {
+        var t = x.t.toLowerCase(), dd = x.d.toLowerCase(), b = x.b.toLowerCase(), s = 0;
+        for (var i = 0; i < words.length; i++) { var n = (t.indexOf(words[i]) > -1 ? 10 : 0) + (dd.indexOf(words[i]) > -1 ? 4 : 0) + (b.indexOf(words[i]) > -1 ? 1 : 0); if (!n) return null; s += n; }
+        return { x: x, s: s };
+      }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 20);
+      $('#sc').textContent = hits.length ? hits.length + (hits.length === 1 ? ' result' : ' results') : 'Nothing matches. Try one word, such as a model name or “cost”.';
+      $('#sr').innerHTML = hits.map(function (h) { return '<article class="hit2"><h2><a href="' + h.x.u + '">' + esc(h.x.t) + '</a></h2><p>' + esc(h.x.d) + '</p><p class="small">' + h.x.k + '</p></article>'; }).join('');
+    };
+    sq.value = new URLSearchParams(location.search).get('q') || ''; sq.addEventListener('input', go); go(); sq.focus();
+  }).catch(function () { $('#sc').textContent = 'Search did not load. Reload the page to try again.'; });
+
   if (!needData) return;
   Promise.all([fetch('/data/models.json').then(function (r) { return r.json(); }), getLive]).then(function (a) {
     var M = a[0].models, l = a[1], by = {};

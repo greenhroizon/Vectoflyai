@@ -16,7 +16,7 @@ source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of Arena
 faq: Which AI leaderboard should I trust? | Trust the one that measures something close to your own work, and check it against a second board built in a different way. Agreement between unlike boards is stronger evidence than any single rank.
 faq: Why did a ranking change overnight? | Usually because a new model was added, the test version changed or a missing result arrived. Look for a changelog and a version number before you read anything into the move.
 ---
-Ask seven sources for the best AI model of December 2026 and you get four different names.
+If you asked seven well-regarded sources to name the best AI model in the week before Christmas, you'd have come away with four names and a tie.
 
 | Source | First place | Method in one line |
 |---|---|---|
@@ -28,45 +28,66 @@ Ask seven sources for the best AI model of December 2026 and you get four differ
 | Arena WebDev | GPT-6.3 Astra | People vote on web apps |
 | Arena Agent | Claude Fable 5.2 | Longer jobs with tools |
 
-Nobody here made an arithmetic error. The differences come from four choices that every ranking has to make.
+It would be easy to conclude that the whole business is nonsense. It isn't, and the reasons for the split are more useful than any of the individual rankings. Each of these sites had to make the same handful of decisions, and they made them differently. Once you know what the decisions are, you can predict how a ranking will behave before you scroll to the top of it.
 
-## Choice one: which models are allowed in
+## Who gets to compete
 
-LLM Leaders puts GPT-Ada first because Epoch AI has published results for it. We found no public price for that model, and most other sites do not list it. AIHOT's copy had not yet added Opus 5.6, which was only two days old.
+The simplest difference is who was allowed on the list.
 
-A ranking can only sort the models it contains. Before you compare two lists, check that the same models appear on both.
+LLM Leaders put GPT-Ada first. Most of the others don't mention it. That's because Epoch AI has published results for a model by that name, and LLM Leaders draws on Epoch's data, while sites that only list models you can buy have nothing to list. We found no public price for it ourselves, which is why it carries a provisional mark on our own board.
 
-## Choice two: what counts as good
+Timing matters as well. Claude Opus 5.6 came out on 21 December. BenchLeader had it at number one the next day. AIHOT, when we looked, still had Claude Fable 5.2 at the top and Opus 5.5 in fourth, with no sign of the newer model among its leaders. Neither site was wrong. One was just quicker to the door.
 
-Arena asks people which answer they like. Artificial Analysis asks whether a hard task was completed. Those are both sensible, and they often point in different directions.
+So before comparing two rankings, check that they contain the same models. It sounds too obvious to say, and it explains a surprising share of the arguments you'll see online.
 
-In our data, [GPT-6.2 Sol](/models/gpt-6-2-sol) scores 54 on the Intelligence Index, yet it did not appear in the Arena Text top ten. Claude Opus 4.6, a much older model, did. People like how it writes, whatever the exam results say. We dig into this in [What Arena votes measure](/research/what-arena-votes-measure).
+## What they think "good" means
 
-## Choice three: how to handle gaps
+Arena asks members of the public which of two answers they prefer. Artificial Analysis gives models hard tasks and checks the results. You could defend either as the right way to measure quality, and they reward different things.
 
-New models have few results. A site can leave them out, estimate the missing scores or rank them on what exists. BenchLeader ranked Opus 5.6 within a day, at 90.5 for its highest setting and 88.2 for the next one down. By 22 December, the second figure had settled at 87.6 as more data arrived.
+Take [GPT-6.2 Sol](/models/gpt-6-2-sol). It scores 54 on the Intelligence Index, within a point of several flagships. It's nowhere in the Arena Text top ten. Claude Opus 4.6 is in that top ten, tied for eighth, although it's several generations old and has long since been overtaken on exams. People evidently like the way it writes.
 
-> A new model's first score is a forecast. Treat the first two weeks of any ranking as provisional.
+Which matters more to you depends on what you're doing. If your product is a chat window, the public's taste is close to the thing you're selling. If your product is a tax calculation, it's close to irrelevant. We've written separately about [what those votes do and don't capture](/research/what-arena-votes-measure).
 
-Vectofly's answer is to give no rank number until two boards have measured a model. That is a cautious choice, and it means we are sometimes late.
+## What they do about missing results
 
-## Choice four: whether to admit a tie
+Every new model arrives with gaps in its record, and a ranking has to do something about them.
 
-BenchLM gave GPT-6.3 Astra 95.2 and Claude Fable 5.2 93.2, then said they share first place because their 90% intervals overlap. Many sites would have printed 1 and 2 and left it there.
+One option is to leave the model out until it has enough results. Another is to estimate the missing ones from the results you do have. A third is to rank it immediately on whatever exists and correct it later. BenchLeader took something like the third route with Opus 5.6. Its changelog for 21 December has the model at 90.5 on its highest setting and 88.2 on the next one down. A day later the front page showed 87.6 for that second setting. Six-tenths of a point is a small correction, but it happened within 24 hours, and it's typical of how early scores drift as evidence comes in.
 
-Ties are common at the top. BenchLeader's leader had a margin of plus or minus five points and a lead of three. If a table shows ranks with no margins, small differences look firmer than they are.
+Our own approach is to hold back the rank number until two boards have measured a model. That costs us something. For a few days after any big release, our board looks behind the news. We'd still rather be late than have to walk back a headline.
 
-## What the boards do agree on
+## Whether they'll admit to a tie
 
-The disagreement is mostly about order. The same small group fills the top of nearly every list: GPT-6.3 Astra, Claude Fable 5.2, Claude Opus 5.6, [Gemini 4 Neon](/models/gemini-4-neon) and Gemini 4 Carbon.
+This is the decision we wish more sites would think about.
 
-The two capability indexes we track agree closely with each other. Across the 17 models that have both an Intelligence Index score and an Epoch score, the rank correlation is 0.97, where 1.0 would be identical order. That is a small sample, but the two teams use very different methods, so the match is reassuring.
+BenchLM scored GPT-6.3 Astra at 95.2 and Claude Fable 5.2 at 93.2. It could have printed those as first and second and nobody would have complained. Instead it pointed out that the 90% intervals around the two scores overlap, and said the models share the top spot.
 
-## A sensible way to use them
+BenchLeader does something similar by printing its margin of error. Its leader was three points ahead with a margin of five either way. Read carefully, that means the order of the top few could easily be different if the same tests were run again. Read quickly, it says there's a winner.
 
-1. Pick the board closest to your work and note its top five.
-2. Check that shortlist against one board that works differently.
-3. Ignore the order of any models separated by less than the published margin.
-4. Decide between them on cost, speed and your own test.
+Most tables give you only the second version. When you see a ranked list with no margins at all, you should assume there's a cloud of uncertainty around each position that somebody chose not to draw.
 
-That routine takes ten minutes and survives most weekly reshuffles.
+## The bit where they agree
+
+It would be a mistake to come away thinking the rankings contradict each other. The arguments are nearly all about the order within a small group. GPT-6.3 Astra, Claude Fable 5.2, Claude Opus 5.6, [Gemini 4 Neon](/models/gemini-4-neon) and Gemini 4 Carbon turn up near the top of almost every list that includes them. Nobody serious is putting a budget model in first place.
+
+We wanted to put a number on that, so we took the 17 models in our data that have both an Intelligence Index score and an Epoch Capabilities Index score, and compared the two orderings. The rank correlation came to 0.97, where 1.0 would mean the lists were identical. Seventeen models is a small sample, and the two indexes probably share some underlying tests. Even so, these are separate teams using quite different methods, and they've arrived at nearly the same list.
+
+The agreement falls apart when you bring in public voting. Among the seven models that have both an Intelligence Index score and an Arena Text score, the correlation is only 0.29. With so few models, and all of them strong, that figure is shaky. But it fits everything else we've seen. Capability tests agree with each other far more than they agree with popular taste.
+
+## A ten-minute method
+
+You don't need to read seven sites. Two are plenty if you pick them well.
+
+Start with whichever board is closest to your own work, and write down its top five. For a front-end developer that's Arena WebDev; for someone building automated workflows it's an agent board; for general analysis it's an index like the one from Artificial Analysis. Then look the same five up on a second board that works in a completely different way. Anything that holds up on both goes on your shortlist.
+
+Next, throw away the order. If two models are separated by less than the published margin, or by a couple of points where no margin is given, treat them as level. This is harder than it sounds, because a numbered list is a persuasive thing.
+
+What's left will usually be two or three names. Choose between them on price, speed, and what happens when you try them on your own material.
+
+## Why rankings jump around
+
+A last word on sudden changes, since they cause the most excitement. When a model you use drops three places overnight, it's rarely because the model got worse. Usually something else was added above it. Sometimes the test itself moved to a new version, which resets the scale. Occasionally a missing result finally arrived and dragged an average up or down.
+
+Good sites keep a changelog, and it's the first thing to check. If the site doesn't have one, wait a week. A real change in quality will still be there, and a quirk of the arithmetic usually won't.
+
+We keep [our own log](/updates) for that reason. It's the least glamorous page on this site, and if you use rankings to spend money, it might be the most useful.

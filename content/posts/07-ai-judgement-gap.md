@@ -10,45 +10,53 @@ source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-20
 source: Evaluating Open-Ended Decision-Making with LLM-as-Environment | https://arxiv.org/abs/2612.02437 | We worked from a published summary of this paper
 source: EvalOpt: Evolving Evaluators for Open-Ended Tasks | https://arxiv.org/abs/2612.02431 | We worked from a published summary of this paper
 faq: What tasks are AI models still worse at than people? | In METR's November 2026 tests, the weak spots were jobs that rely on judgement with slow or unclear feedback, such as designing a useful evaluation or weighing a conceptual question with time to think.
-faq: Can one AI model fairly grade another? | Only with care. METR found that a judge model scored a stronger model's work about 0.2 points higher, on a scale of 0 to 1, than a human did.
+faq: Can one AI model fairly grade another? | Only with care. METR found that one model scored a stronger model's work about 0.2 points higher, on a scale of 0 to 1, than a human did. Check a sample by hand.
 ---
-The most quoted line in METR's November report was about 40-hour tasks. The most useful part was about something harder to chart: how models behave when there is no scoreboard.
+The part of METR's November report that everyone quoted was about 40-hour tasks. The part we keep going back to is shorter and harder to turn into a chart. It concerns what happens to these systems when nobody is keeping score.
 
-## Where models already do well
+The pattern is easy to describe. Give a current model a task with a clear target and it's frighteningly good. Take the target away, ask it to decide what's worth doing or whether a piece of thinking is any good, and it turns into something closer to a bright graduate in their first week.
 
-With a clear target and quick feedback, today's best agents are formidable. In a set of public programming contests, the strongest models placed between the 96th and 98th percentile of human entrants. On all three tasks where METR ran formal human comparisons, models beat every person tested.
+## What a clear target does
 
-Even here there is a small note of caution. In the typical contest, about four humans still finished ahead. And on a challenge to speed up the training of a small language model, the best agent managed a 15.7% improvement in 48 hours. A recent human record reached 41% after about 60 hours, with AI assistance.
+Consider the evidence on the first half of that. METR entered models into a series of public programming contests in which entrants compete to find the best solution to an optimisation puzzle. The strongest models finished between the 96th and 98th percentile. On three tasks where METR paid skilled people to provide a formal comparison, the models beat every one of them.
 
-## Where they fall short
+Even here, the report is careful. In a typical contest, about four humans still finished ahead of the machines. And there was one challenge, speeding up the training of a small language model, where the gap ran the other way. The best agent got a 15.7% improvement in 48 hours. A recent human record on the same problem reached 41% after about 60 hours, and that human had AI help.
 
-METR tried a different kind of test. In one set of tasks that call for conceptual judgement, it compared models' answers with those of experts.
+Still, if you'd shown those results to anyone five years ago they'd have assumed the rest was a formality.
 
-The result depended on how much time the experts had. Against experts given five minutes per item, models did better than the level at which experts agree with each other. Against experts given fifteen minutes, they did worse.
+## What happens without one
 
-That is a revealing pattern. Models are good at the quick impression. When people have time to reflect, they notice things that models miss.
+METR then tried something less comfortable. In one set of tasks it asked for conceptual judgement, the sort of question where thoughtful people disagree, and compared models' answers with those of experts.
 
-In a second test, agents were asked to design new evaluation tasks, which is a core skill of METR's own staff. Some of the results were borderline useful. None was judged informative enough to include in the real test set.
+The outcome turned on time. When the experts had only five minutes for each item, models did better than the level at which the experts agreed among themselves. When the experts were given fifteen minutes, they pulled ahead.
 
-> Models are strongest where success can be measured. Much of professional work is deciding what to measure.
+It's a small finding and a suggestive one. In five minutes you get a first impression, and models have absorbed more first impressions than any person ever will. With another ten you start to notice what's odd about the question. You spot the assumption that doesn't hold, or remember the case that breaks the rule. Whatever people are doing in those extra ten minutes, the models aren't yet doing it as well.
 
-## The grading trap
+The second test was closer to home. METR asked agents to design new evaluation tasks, which is a core part of what METR's own staff do all day. Some of the results were borderline useful. Not one was judged informative enough to go into the real collection.
 
-Because judgement is hard to score, it is tempting to ask another AI to do the scoring. METR checked how well that works, and found a bias. When Claude Opus 5.5 graded tasks created by GPT-6 Astra, it gave them about 0.2 points more than a human grader did, on a scale from 0 to 1. More generally, judge models overrated the work of stronger models.
+Think about what that job requires. You need to know what's already been tested, guess where a model might fail in an interesting way, and build something that would show it. There's no automatic check that says "this is a good question". You only find out later, when the results come in and either teach you something or don't.
 
-If you use AI to review AI, that matters. The reviewer may be most generous exactly where the work looks most polished.
+## Marking your own homework
 
-## Researchers are working on it
+The obvious fix for unscoreable work is to have another AI score it. Plenty of companies do this already, since it's cheap and it runs overnight.
 
-Two December papers approach the same gap from opposite sides.
+METR checked how well it works, and the result should give anyone pause. When Claude Opus 5.5 marked tasks that had been created by GPT-6 Astra, it scored them about 0.2 higher than a human marker did, on a scale running from 0 to 1. More broadly, models acting as judges tended to overrate work by models stronger than themselves.
 
-One, by Caroline Choi and colleagues, uses a language model to play the part of the world. An agent makes a series of decisions, and the simulated environment responds. This allows long, open-ended problems to be tested without a fixed answer key.
+Two-tenths on that scale is the difference between a pass and a merit. And look at the direction of the error. The judge isn't randomly unreliable. It's most generous exactly where the work is most polished, which is where you're least likely to double-check.
 
-The other, called EvalOpt, starts from people's choices between pairs of answers and uses them to improve an automatic grader for a specific task. The aim is a grader that reflects what people in that field care about.
+There's independent support for the worry. A December paper from the University of Colorado Boulder compared thirteen different graders on the same set of models, and they crowned eleven different winners between them. We've written about [that study](/research/better-models-same-mistakes) too. The short version is that an AI judge brings its own tastes, and adding more judges doesn't necessarily cancel them out.
 
-Both are early. Neither removes the need for a person who knows the subject.
+## Attempts to close the gap
 
-## How to divide the work today
+Researchers know this is the frontier, and two papers from the same week in December go at it from opposite ends.
+
+Caroline Choi and colleagues use a language model to play the part of the world. An agent makes a decision, the simulated environment reacts, and the story moves on. That makes it possible to test long, open-ended problems without writing out the correct answer in advance, because there may not be one. The obvious question is how faithful the simulated world is, and it'll take more work to answer.
+
+The other paper describes a system called EvalOpt. It starts with people choosing between pairs of answers, then uses those choices to improve an automatic marker for that particular kind of task. The hope is a marker that has picked up what people in a given field care about, and not some general notion of quality.
+
+We've read only summaries of these two, so we won't judge how well they work. Notice that both keep a person in the loop somewhere. Nobody seriously claims to have removed them.
+
+## Dividing up the work
 
 | Give it to an agent | Keep a person in charge |
 |---|---|
@@ -58,6 +66,16 @@ Both are early. Neither removes the need for a person who knows the subject.
 | Summarise forty contracts | Decide which clause is a deal-breaker |
 | Reproduce a known result | Choose the next question |
 
-The left column has a quick, objective check. The right column does not.
+We find it useful to go through a job and put each part in one column or the other. Everything on the left has a quick check that doesn't depend on opinion. The test passes, the query returns in under a second, the forty contracts have forty summaries. Everything on the right needs someone who understands why the work is being done.
 
-This split will move. Tasks have crossed from right to left every few months, usually because somebody found a way to measure them. That suggests a practical move for any team: when you want to hand over more work, start by writing down how you would know it was done well. If you can turn that into a check, an agent can probably help. If you cannot, you have found the part of the job that still needs you.
+Notice, too, that the left-hand items are often most of the hours and the right-hand items are most of the value. A person who used to spend four days fixing things and one day deciding what to fix can now spend nearly the whole week deciding. Whether that's a promotion or a loss depends a great deal on the person and on how the change is handled.
+
+There's a risk here that doesn't get discussed enough. Judgement is learned by doing the left-hand work. A junior analyst who has read forty contracts develops a feel for the odd clause in the forty-first. If an agent reads all forty, the junior never gets the feel, and in ten years' time there's nobody to put in the right-hand column. No benchmark will pick that up. If you manage people, it's worth thinking about now.
+
+## Moving the line
+
+The line between the columns isn't fixed. Tasks cross over every few months, and when they do, it's usually because somebody has worked out how to measure them. Code moved early because code can be run. Translation moved once there were good ways to compare versions.
+
+That suggests a practical way to hand over more of your own work. Pick a job you'd like to delegate and try to write down how you'd know it had been done well. Be strict. "The report should be insightful" won't do. "Every figure matches the source table, each section answers one of these six questions, and nothing runs past two pages" is getting somewhere.
+
+If you can turn the description into checks, an agent can probably take most of the job, and you can spend your time on the parts that didn't fit. If you try for an hour and can't, you've learned something as well. That's the piece of the work where, for now, you're still the one who has to be good at it.

@@ -13,13 +13,13 @@ source: Epoch AI benchmarks | https://epoch.ai/benchmarks | Capabilities Index l
 faq: Is Claude Opus 5.6 better than GPT-6.3 Astra? | On the Artificial Analysis Intelligence Index, yes: 65 against 61. Astra leads both Arena boards and has a higher confirmed place on Epoch's index, where Opus 5.6 had no result when we checked.
 faq: Which one is cheaper? | Opus 5.6 costs half as much per token. In the Artificial Analysis test, Astra still cost less per finished task, at $8.06 against $11.56.
 ---
-Claude Opus 5.6 went on sale on 21 December and went straight to the top of the Intelligence Index. Ten days earlier, GPT-6.3 Astra had taken first place on both of Arena's main preference boards. So which one is the best model in the world?
+For about ten days in December, the question of who made the best AI model had a tidy answer. OpenAI released GPT-6.3 Astra on the 11th, and it went to the top of both of Arena's main public voting boards. Epoch AI, which runs one of the more careful capability indexes, reported on the 15th that Astra had moved into first place there too. If you were writing a buying guide that week, you could have finished it before lunch.
 
-Each has a fair claim, and the claims answer different questions.
+Then Anthropic shipped Claude Opus 5.6 on 21 December. It scored 65 on the Artificial Analysis Intelligence Index, four points clear of Astra, at half of Astra's token price. The tidy answer was gone.
 
-> Opus 5.6 has the best single exam result. Astra has the better record across several kinds of test. Only time will give Opus 5.6 a full record.
+So which one should you use? We think the evidence points to Astra as the safer general choice today and Opus 5.6 as the more interesting bet. But those two words, "today" and "bet", are carrying a lot of weight, and it's worth seeing why.
 
-## The scores side by side
+## What each model has on its record
 
 | Measure | Claude Opus 5.6 | GPT-6.3 Astra |
 |---|---:|---:|
@@ -31,36 +31,58 @@ Each has a fair claim, and the claims answer different questions.
 | Minutes per task | 26.0 | 16.5 |
 | Price per million tokens, in and out | $4 / $20 | $8 / $40 |
 
-The empty cells are the story. When we collected these figures, [Opus 5.6](/models/claude-opus-5-6) had been public for two days. Preference boards need thousands of votes, and Epoch's index needs results from many separate benchmarks. Neither can be rushed.
+Look at the column for Opus 5.6 before you look at the numbers. Three rows say there's no result, and the reason is dull: the model had been public for two days when we collected this. Arena needs thousands of people to compare a model against its rivals before it will publish a rating. Epoch builds its index from many outside benchmarks, and most of those hadn't been run on Opus 5.6 yet.
 
-## What Opus 5.6 has shown
+An empty cell tells you nothing about quality. It does tell you how much of the story is still missing. Astra has been tested in five different ways by three organisations and came out near the top each time. Opus 5.6 has sat one exam and done brilliantly.
 
-A four-point lead on the Intelligence Index is not trivial. The gap between first and fifth place on that board is six points, so one release has opened up most of that distance on its nearest outside rival.
+There's one extra piece of evidence in its favour. BenchLeader, a site that blends 78 published benchmarks into its own index, also put Opus 5.6 first on 22 December, with 87.6. The site prints a margin of plus or minus five points beside that figure. Claude Fable 5.2 and Claude Sonnet 5.6 are tied behind it on 84.6, comfortably inside the margin, so it would be a stretch to call this a second clear win.
 
-The price makes it more interesting. Opus 5.6 costs the same per token as [Opus 5.5](/models/claude-opus-5-5), which scored 55. Ten points for no change in list price is the largest step between two neighbouring releases in our data.
+## The case for Opus 5.6
 
-There is a second independent hint. BenchLeader, which blends 78 benchmarks, also put Opus 5.6 first on 22 December with 87.6. It reports a margin of plus or minus five points, wide enough to include the two models just behind it at 84.6.
+A four-point lead on the Intelligence Index is bigger than it sounds. First and fifth place on that board are only six points apart, so a single release has opened up two-thirds of that distance over its nearest rival from another company.
 
-## What Astra has shown
+What stands out more is the price. [Opus 5.6](/models/claude-opus-5-6) costs $4 per million input tokens and $20 per million output, exactly what [Opus 5.5](/models/claude-opus-5-5) cost. The older model scored 55. Ten points for no change to the price list is the biggest step between two consecutive releases anywhere in our data. Sonnet 5.6, which came out the same day, gained seven on the same terms.
 
-[GPT-6.3 Astra](/models/gpt-6-3-astra) has results on all five boards we follow. It leads two of them outright. On Arena WebDev, its 1,939 is 119 points ahead of second place, while second and tenth are only 64 points apart. In a field that crowded, a gap like that is hard to dismiss as noise.
+If you already pay for Opus 5.5, that makes the upgrade an easy thing to test. You change one line of configuration, your token rate stays put, and if the new model turns out worse on your work you change the line back.
 
-On Epoch's index it scored 175. Epoch reported on 15 December that Astra had moved past Claude Fable 5.2 into first place. The page has since listed a higher entry, 177, under the name GPT-Ada, for which we have found no public price.
+## The case for Astra
 
-## The cost twist
+[GPT-6.3 Astra](/models/gpt-6-3-astra) has something Opus 5.6 can't have yet, which is a track record across different kinds of judge.
 
-Astra's tokens cost twice as much. Even so, it finished the Artificial Analysis tasks for 30% less money and in about 10 fewer minutes per task. The likely explanation is that it used far fewer tokens to reach its answers. We look at that effect in [Token price is not task cost](/research/token-price-is-not-task-cost).
+The number we'd point to first is its Arena WebDev score. On that board, two models are asked to build the same web app and people pick the one they like better. Astra has 1,939. Second place, Opus 5.5, has 1,820. To see how odd that is, consider that the models in second and tenth place are separated by just 64 points. Everyone else is bunched together, and Astra is off by itself.
+
+On Arena Text, where people compare ordinary chat answers, the lead is smaller but real: 1,552 against 1,528 for Gemini 4 Carbon. On Epoch's index it has 175, second only to an entry listed as GPT-Ada, for which we've found no public price.
+
+A model that wins with voters and with exam-setters is unusual. Plenty of models manage one or the other.
+
+## Why the pricier model can cost less
+
+Here's the part that catches people out. Astra's tokens cost twice as much as Opus 5.6's. Yet when Artificial Analysis ran its task set, Astra came out cheaper to use.
 
 {{bars Cost to complete one Artificial Analysis task | $ | GPT-6.3 Astra=8.06, Claude Opus 5.6=11.56, Claude Fable 5.2=32.63}}
 
-These figures are for the highest effort setting. At lower settings both models get cheaper and faster, and the order could change.
+It finished each task for $8.06 on average, about 30% less than Opus 5.6, and took roughly 16 minutes against 26. The published figures don't break the bill down, but there's really only one way that can happen: Astra must be getting to its answers with far fewer tokens. A model that charges double but writes a third as much still saves you money.
 
-## Which one to test first
+Claude Fable 5.2 shows the opposite case. It has the same token price as Astra and cost four times as much per task.
 
-**Choose Astra first** if you build user interfaces, or if your users will judge the output by eye. It has direct evidence on both counts.
+Be careful how far you take this. The figures come from runs at the highest effort setting, on somebody else's tasks. If you ask short questions at a low setting, the token price will dominate and Opus 5.6 will probably be the cheaper of the two. We went into the arithmetic in [a separate piece on token price and task cost](/research/token-price-is-not-task-cost), because it affects nearly every comparison you'll make.
 
-**Choose Opus 5.6 first** if you do demanding analysis and pay by the token at moderate effort settings. It has the best score on hard mixed tasks at half the token rate.
+## How we'd choose
 
-**Wait** if you already run Opus 5.5 or GPT-6.2 Astra in production and nothing is broken. Within a few weeks, the missing Arena and Epoch results should show whether Opus 5.6 is as strong across the board as its first score suggests.
+Suppose you run a small agency that builds websites for clients. We'd start with Astra and not lose sleep over it. The WebDev lead is large, it was measured on work that looks like yours, and the output will be judged by eye, which is what those voters did.
 
-We mark Opus 5.6 as provisional on the [leaderboard](/leaderboard) for that reason. The label describes the evidence, not the model.
+Suppose instead you do analysis: long documents, awkward questions, answers that have to be right before anyone cares whether they read well. We'd put Opus 5.6 at the top of the list to test. It has the best score available on hard mixed tasks, and if you run it at a moderate effort setting its lower token price should work in your favour.
+
+And if you have something in production on Opus 5.5 or GPT-6.2 Astra that's working, there's a respectable argument for doing nothing until January. The missing Arena and Epoch results ought to arrive over the next few weeks. Waiting costs you very little, and you'll be deciding with five results on each side instead of one.
+
+Whatever you pick, spend an hour on a small test of your own first. Twenty or thirty examples from real work will tell you more than the four points between these two. Our [guide to choosing a model](/research/how-to-choose-an-ai-model) sets out a way to do it with a spreadsheet.
+
+## What would change our minds
+
+We've marked Opus 5.6 as provisional on the [leaderboard](/leaderboard) and given it no rank. That follows a rule we apply to every model: two boards or no number. It isn't a comment on this one.
+
+Three things would settle the matter. If Opus 5.6 passes 1,900 on Arena WebDev, Astra loses its clearest advantage. If it reaches the mid-170s on Epoch's index, the Intelligence Index result starts to look like the rule and not the exception. And if independent coding boards show the same jump over Opus 5.5 that Artificial Analysis found, the price argument becomes very hard to resist.
+
+It could go the other way. New models sometimes post one excellent score and then settle into the pack, and nobody should be embarrassed when it happens. That's what the second and third tests are for.
+
+Until then, the fair summary is that Astra has earned its place and Opus 5.6 has made a very good first impression. We'll update this page when the evidence does.

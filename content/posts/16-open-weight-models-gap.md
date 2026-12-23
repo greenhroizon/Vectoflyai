@@ -13,21 +13,23 @@ source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the W
 faq: Which open-weight model is best? | Kimi K3.1 Pro, Kimi K3.2 Flash and MiniMax M4 tie at 43 on the Intelligence Index. Kimi K3.2 Flash has the best Arena WebDev result of the three we could confirm.
 faq: Is running an open-weight model cheaper than using an API? | Only at steady, high volume. You pay for the hardware whether or not it is busy. For occasional use, an API that serves the same model is normally cheaper.
 ---
-Open-weight models can be downloaded and run on your own machines. Closed models can only be rented. The question that decides many projects is what you give up by choosing the first kind.
+"How far behind are the open models?" is a question we get to by one route or another every time a new one is released, and it has at least three honest answers. One says they're a long way back. One says a few months. The third says that for some jobs they aren't behind at all.
 
-There is no single answer, because the size of the gap depends on how you measure it.
+First, a word on terms. An open-weight model is one whose trained innards have been published, so you can download it and run it on your own machines. A closed model lives on its maker's servers and you rent access. Whether to insist on the first kind is one of the bigger decisions a team can make about AI, and people often make it on the strength of a single chart.
 
-## Ruler one: raw score
-
-Three models that we could confirm as self-hostable share the best open-weight result on the Intelligence Index.
+## Measured in points
 
 {{bars Intelligence Index, best closed and best open-weight models | - | Claude Opus 5.6 (closed)=65, GPT-6.3 Astra (closed)=61, Gemini 4 Neon (closed)=59, Kimi K3.1 Pro (open)=43, Kimi K3.2 Flash (open)=43, MiniMax M4 (open)=43}}
 
-A 22-point gap is large. [GPT-6.1 Terra](/models/gpt-6-1-terra), a budget closed model at $1 in and $5 out, scores 47. On this ruler, the best open-weight models sit just below the cheap end of the closed range.
+On the Intelligence Index, three models that we could confirm as downloadable are tied for the best result: [Kimi K3.1 Pro](/models/kimi-k3-1-pro), [Kimi K3.2 Flash](/models/kimi-k3-2-flash) and [MiniMax M4](/models/minimax-m4), all on 43. The best closed model has 65.
 
-## Ruler two: time
+That's a big difference. To give it some scale, [GPT-6.1 Terra](/models/gpt-6-1-terra), which OpenAI sells as a budget option at a dollar in and five dollars out, scores 47. So by this measure the finest models you can own outright sit slightly below the cheap end of what you can rent.
 
-Epoch's Capabilities Index lets us ask a different question. When did closed models score what the best open-weight model scores now?
+If you stopped here you'd conclude that choosing open weights means accepting second-rate results. Plenty of people do stop here.
+
+## Measured in months
+
+Epoch AI's index lets us ask the question another way. Instead of asking how many points separate the two camps today, ask when closed models had the score that the best open one has now.
 
 | Model | Type | Released | Epoch index |
 |---|---|---|---:|
@@ -37,19 +39,25 @@ Epoch's Capabilities Index lets us ask a different question. When did closed mod
 | GPT-5.6 Sol | Closed | July 2026 | 163 |
 | Claude Fable 5 | Closed | June 2026 | 164 |
 
-[Kimi K3.1 Pro](/models/kimi-k3-1-pro) arrived in October with a score that closed models had reached between about April and July. That is a delay of three to six months.
+Kimi K3.1 Pro came out in October with a score of 161. Claude Opus 4.8 had 160 in May. GPT-5.6 Terra had 161 in July. So the open model arrived somewhere between three and six months after closed ones reached the same level.
 
-> Measured in points, the gap looks like a canyon. Measured in months, it looks like a season.
+Put like that, the picture changes. If you were happy with what a leading closed model could do for you last summer, and a great many businesses were, you can now have something comparable on your own hardware.
 
-Both descriptions are true. The frontier is moving so quickly that a few months of delay turns into a lot of points.
+Both measurements are correct. The front of the field is moving so fast that a short delay turns into a wide gap in points. It's like being half a lap behind a very quick runner. You're far back and you're also only a minute or so away.
 
-## Ruler three: a specific job
+One caution about the months: we're reading them off a single index with a few models near the line, so "three to six" is about as precise as we'd care to be.
 
-Averages hide strengths. On Arena WebDev, [Kimi K3.2 Flash](/models/kimi-k3-2-flash) scored 1,776 and took fifth place, ahead of GPT-6 Astra, Gemini 4 Neon and Gemini 4 Carbon. If your work is building web pages, the penalty for choosing open weights could be close to nothing.
+## Measured by the job
 
-This is the ruler that matters most. You do not need the best model in general. You need one that is good enough at your task.
+Averages can hide a specialist. Arena's WebDev board asks two models to build the same small web app and has people choose the one they prefer. On the board dated 22 December, Kimi K3.2 Flash was in fifth place with 1,776. Below it were GPT-6 Astra, Gemini 4 Neon and Gemini 4 Carbon, all of them closed, and all of them well ahead of it on the Intelligence Index.
 
-## What you pay per task
+If you spend your days building web pages, then, the penalty for choosing open weights might be close to zero.
+
+This is the measurement that ought to carry the most weight in a real decision. Nobody needs a model that's good at everything. You need one that's good enough at what you do, and you can only find that out by trying it on what you do.
+
+## A surprise about cost
+
+Many people assume that open models are the economical choice. On the figures we have, that isn't a safe assumption.
 
 | Model | Cost per task | Minutes per task | Index score |
 |---|---:|---:|---:|
@@ -59,24 +67,36 @@ This is the ruler that matters most. You do not need the best model in general. 
 | GPT-6.1 Terra (closed) | $1.08 | 17.3 | 47 |
 | GPT-6.2 Sol (closed) | $1.14 | 11.5 | 54 |
 
-This result surprises people. Through an API, the efficient closed models are cheaper *and* better on this test. If your only reason to use open weights is price, the case is weaker than it used to be.
+These are average costs for finishing one of the Artificial Analysis tasks, using each model through an API. Look at the bottom two rows. The most efficient closed models came out cheaper per task than any of the open ones, finished sooner, and scored higher.
 
-## Good reasons to choose open weights anyway
+The likely reason is that they get to an answer with less writing, which [matters more than the price of each token](/research/token-price-is-not-task-cost). Whatever the cause, "we'll use open weights to save money" is a weaker argument than it was a year ago, at least if you're paying somebody else to host them.
 
-**Control of data.** Nothing leaves your building. For health, legal and government work, that can settle the matter.
+Hosting them yourself is a different sum. The hardware costs the same whether it's busy or idle, so it can work out very well if you keep it running day and night, and very badly if you use it for an hour each morning. Before you buy anything, work out how many hours a day it would be occupied. Then halve that, because everyone overestimates.
 
-**Stability.** A downloaded model does not change or get retired. A rented one can be withdrawn with a few months' notice.
+## Reasons that have nothing to do with scores
 
-**Customisation.** You can train it further on your own material.
+The strongest arguments for open weights don't appear on any leaderboard.
 
-**Independence.** You can switch hosting companies without switching models.
+The main one is control over data. If the model runs in your building, nothing leaves it. For a hospital, a law firm or a government department, that can end the discussion before anyone mentions points.
 
-## Two cautions
+Then there's stability. A model you've downloaded will behave next year just as it does today. A rented one can be changed or withdrawn on the provider's schedule, and if you've spent months tuning your work around its habits, that's a real cost. Anyone who has had to requalify a system because a supplier retired a version will need no persuading.
 
-**Read the licence.** "Open weights" does not mean "do as you like". Some licences limit commercial use, large user numbers or certain industries. In our tables, "Check licence" means we have not confirmed the terms.
+You can also adapt it. With the weights in hand, a team that has the skills can train the model further on its own material, whether that's insurance claims, case notes or a regional language that the big companies have neglected.
 
-**Count the whole cost.** The strongest open-weight models are large and need serious hardware, plus someone to keep it running. Smaller versions are easier to run, but they will not match the scores above.
+And you're not tied to a single seller. If one hosting company puts its prices up, another can run the same model for you, and you won't have to rewrite a thing.
 
-## Our reading
+## Two things to check first
 
-Choose open weights when you need control, and be glad that the quality is now good enough for a great deal of real work. Choose closed models when you need the highest score, or the lowest cost for a mid-level one. Many teams will use both: open weights for sensitive or routine jobs, and a closed model for the hard ones.
+Read the licence, all of it. "Open weights" describes how the file is distributed and says nothing about what you're allowed to do with it. Some licences restrict commercial use, some set limits on the number of users, and some rule out particular industries. Where our tables say "Check licence", it means we haven't confirmed the terms, and you should before building on it.
+
+Then be realistic about size. The models at the top of the open rankings are very large. They won't run on a laptop, and running them well takes serious machines and somebody who knows how to look after them. Smaller open models are much easier to live with, and they'll score well below the figures quoted here. When someone tells you that open models have caught up, ask which one they mean and what it's running on.
+
+## What we'd advise
+
+If you need control over your data, or stability, or the ability to adapt the model, choose open weights with a clear conscience. The quality is now good enough for a very large share of ordinary work, which wasn't true two years ago.
+
+If you need the best result available, or the lowest cost for a solid mid-level one, the closed models currently have the better of it.
+
+Lots of organisations will sensibly do both. They'll run an open model in-house for anything sensitive and for the high-volume routine work that keeps the hardware busy, and send the occasional hard problem to a rented one. If you build things so that the model can be swapped, you can move the line between the two whenever the numbers change.
+
+And they will change. If the pattern on Epoch's index holds, something you can download next summer will match the closed models topping the charts this Christmas. We'd plan on the gap in months staying roughly where it is, and we wouldn't bet much on the gap in points.

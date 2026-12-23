@@ -11,31 +11,37 @@ source: BenchLeader | https://www.benchleader.com/ | Output tokens per second, r
 faq: What is the fastest capable AI model? | Gemini Helium has the best mix in our data: 240 tokens per second, a first answer in about 26 seconds and 55 on the Intelligence Index.
 faq: Why does the same model feel slower on some days? | Shared services slow down when they are busy. Your location, the length of your prompt and the effort setting also change the wait.
 ---
-"Which model is fastest?" has three answers, because a model can be quick in three separate ways. Mixing them up is an easy way to buy the wrong one.
+Ask which AI model is the fastest and you'll get a confident answer from almost anyone. Ask what they mean by fast and the conversation slows down.
 
-## Speed one: how soon it starts
+There are three separate things people have in mind. One is how long you wait before anything happens. Another is how quickly the words come once they've started. The third is how soon the whole job is finished. A model can be excellent at one of these and poor at the others, and picking on the wrong one is an easy way to end up disappointed.
 
-This is the wait between sending a request and seeing the first words of the answer. For reasoning models it includes the hidden thinking.
+## The wait before the first word
+
+This is the pause between pressing Enter and seeing an answer begin. For models that reason, it includes all the thinking they do beforehand, which is why it can be surprisingly long.
 
 {{bars Seconds to first answer at the tested effort | seconds | Muse Ember 1.1=13, Muse Wonder=24, Gemini Helium=26, Gemini 4 Neon=58, GPT-6.2 Sol=95, Claude Opus 5.6=132, GPT-6.3 Astra=168, Claude Fable 5.2=244}}
 
-These come from high effort settings, so they are long. At a lower setting the same models can respond in a few seconds. Our article on [reasoning effort](/research/reasoning-effort-is-it-worth-it) shows how much difference it makes.
+Those are seconds, at the high effort settings used by Artificial Analysis. Nearly three minutes for GPT-6.3 Astra. Just over four for Claude Fable 5.2. If you put either of them behind a chat window at that setting, most people would assume it had crashed.
 
-**It matters most** for chat, search boxes, voice and anything else with a person waiting.
+In practice you wouldn't. Turning the effort down changes this figure more than anything else, and the same models can respond within a few seconds at a gentler setting. We've looked at [what you give up by doing that](/research/reasoning-effort-is-it-worth-it), and for simple requests it's often very little.
 
-## Speed two: how quickly it writes
+This is the number to care about whenever a person is sitting there waiting: chat, search, voice, anything with a blinking cursor.
 
-Once the answer starts, throughput takes over. It is measured in tokens per second.
+## The rate of writing
+
+Once the answer has started, a different figure takes over, usually given as tokens per second. A token is a short word or a piece of a longer one.
 
 {{bars Output speed in tokens | per second | Gemini Helium=240, Claude Sonnet 5.6=161, Claude Opus 5.6=130, Gemini 4 Neon=127, Claude Opus 5.5=119, Claude Fable 5.2=110, Gemini 4 Carbon=94, GPT-6.3 Astra=53}}
 
-A person reads at around five to seven tokens per second, so even the slowest model here writes about eight times faster than you can read. For chat, everything on this chart is fast enough.
+[Gemini Helium](/models/gemini-helium) is well out in front, at 240 tokens a second. GPT-6.3 Astra trails at 53.
 
-**It matters most** for long documents, large code changes, and jobs where another program is waiting for the full text.
+Before you write Astra off, consider how fast you read. An average adult gets through something like 250 words a minute, which works out at five or six tokens a second. Even the slowest model on this chart is writing at eight or nine times that speed. If a person is going to read the output as it appears, everything here is comfortably quick enough, and a higher number won't make any difference to them.
 
-## Speed three: how soon the job is done
+It does matter when nobody's reading along. If the model is producing a forty-page report, or converting a large codebase, or feeding its output into another program, the time adds up. At 53 tokens a second, 50,000 tokens takes about sixteen minutes. At 240, it's under four.
 
-This is the one most people care about, and the one least often quoted.
+## The time until it's done
+
+The third kind of speed is the one most people actually want, and it's the one you see quoted least.
 
 | Model | Minutes per task | Intelligence Index |
 |---|---:|---:|
@@ -46,17 +52,13 @@ This is the one most people care about, and the one least often quoted.
 | [Claude Opus 5.6](/models/claude-opus-5-6) | 26.0 | 65 |
 | [Claude Fable 5.2](/models/claude-fable-5-2) | 51.0 | 62 |
 
-Those first five are the time frontier: nothing in our data scores higher in less time. Fable 5.2 is there for contrast.
+These are average minutes to complete one of the tasks in the Artificial Analysis set, beginning to end. Apart from Fable, which we've added for contrast, nothing else in our data scores higher in less time than the models listed here.
 
-Now compare the charts. GPT-6.3 Astra is the slowest writer on the second one, at 53 tokens per second. On finished tasks it beats Opus 5.6, which writes more than twice as fast. The likely reason is that Astra writes less to get there.
+Now put this table beside the previous chart. GPT-6.3 Astra was the slowest writer of the eight. Yet it completes a task in 16.5 minutes, while Claude Opus 5.6, which writes more than twice as fast, takes 26. The likely explanation is that Astra gets there with fewer words. A slow talker who comes straight to the point can finish before a fast one who thinks out loud.
 
-> Writing speed is how fast a model talks. Task time is how soon it stops needing to.
+It works in the other direction too, and there's an extreme example in the data. Meta's Muse Glimmer 1.5 took an average of 308 minutes per task. That's over five hours. Its token price is low, at thirty cents in and $1.20 out, and nothing on the price list hints at how long you'd be waiting. If you'd chosen it on cost for an overnight job with a few tasks run one after another, you'd have come in the next morning to find most of them unfinished.
 
-## The extreme case
-
-Muse Glimmer 1.5 took 308 minutes per task in the same test, which is more than five hours. Its token price is low, at $0.30 in and $1.20 out, and nothing in the price list hints at that figure. If you had chosen it for an evening batch job on price alone, you would have found out the next morning.
-
-## Which speed to optimise
+## Matching the number to the job
 
 | You are building | Look first at |
 |---|---|
@@ -66,20 +68,32 @@ Muse Glimmer 1.5 took 308 minutes per task in the same test, which is more than 
 | A coding agent | Minutes per task |
 | An overnight batch | Cost per task, then minutes |
 
-## Making a slow model feel faster
+It's worth being honest with yourself about which of these you're building. A lot of teams optimise for the first word because it's what they notice when they try the system themselves. Then they deploy it on a job that runs unattended at two in the morning, where nobody will ever see the first word.
 
-**Stream the answer.** Show words as they arrive. People tolerate a wait far better once something is happening.
+The reverse happens as well. Somebody chooses a model for its excellent task times, puts it behind a chat box, and discovers that users won't wait twenty seconds for a greeting.
 
-**Say what is going on.** "Checking three documents" is better than a spinner.
+## Making a slow model feel quick
 
-**Split the work.** Let a quick model handle simple requests and pass on the hard ones.
+If you've settled on a model for its quality and it's a bit slow, there's quite a lot you can do before you give up on it.
 
-**Run steps side by side.** If a job has four independent parts, send them together.
+Show the words as they arrive. This is called streaming, and nearly every provider supports it. The total time doesn't change at all, but people are far more patient once something's moving on the screen.
 
-**Shorten the prompt.** The model reads all of it before it writes anything.
+Say what's going on. "Checking your last three orders" tells the user that the system is alive and doing something relevant. A spinning circle tells them nothing. If the model is using tools, you already know what it's doing at each step, so you might as well pass it on.
 
-**Lower the effort setting,** then check whether quality really suffered. Often it did not.
+Send the easy questions elsewhere. Most systems get a stream of simple requests with a few hard ones mixed in. A quick, cheap model can deal with the first kind and hand over the second, and the average wait drops sharply.
 
-## One last check
+Do things at the same time. If a job has four parts that don't depend on each other, there's no reason to run them one after another. This is often the biggest single gain available in agent work, and it costs nothing in quality.
 
-All of these figures are averages from someone else's tests. Networks, time of day and prompt length will change yours. Before you promise a response time to customers, run 100 requests at your busiest hour and look at the slowest five. Those are the ones people remember.
+Finally, look at how much you're sending. The model has to read the whole prompt before it can begin, so a long preamble is a tax on every request. System prompts tend to swell over time, as each new problem gets its own paragraph. An occasional clear-out is good for speed and for the bill.
+
+## Testing it yourself
+
+All the figures above are averages from other people's measurements, on their connections, with their prompts. Yours will differ. Distance from the provider's servers plays a part. So does time of day, since these are shared services and they slow down when everybody's using them.
+
+If you're about to promise somebody a response time, run a proper check first. Send 100 realistic requests during your busiest hour. Then don't look at the average. Sort them and look at the slowest five.
+
+Those are the ones your users will remember and complain about, and they can be many times worse than the typical case. A service that usually takes two seconds and occasionally takes forty will be described by everyone who uses it as slow. If the slow tail is unacceptable, a model with a slightly worse average and a steadier temperament might serve you better.
+
+If you'd like a single recommendation to begin with, Gemini Helium has the best balance in our current data. It starts answering in about 26 seconds even at a high setting, writes faster than anything else we've listed, finishes tasks in under twelve minutes and scores 55 on the Intelligence Index. It isn't the cleverest model available. For most things where time matters, it's the one we'd try first.
+
+After that, let the job decide. Work out which of the three speeds your users will actually feel, and ignore the other two until you've got that one right.

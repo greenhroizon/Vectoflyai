@@ -12,11 +12,13 @@ source: OpenRouter model catalogue | https://openrouter.ai/api/v1/models | Token
 faq: Why does a cheap model sometimes cost more? | Because it may need many more tokens to finish. Long reasoning, repeated attempts and lengthy answers are all billed, usually at the higher output rate.
 faq: How do I work out cost per task for my own work? | Run 20 to 50 real examples, add up the total charge from the provider's usage report, and divide by the number of jobs that were done correctly.
 ---
-GPT-6.2 Sol and Claude Sonnet 5.6 have the same price list: $2 per million input tokens and $10 per million output tokens. When Artificial Analysis ran both through its task set at their highest effort, Sol cost $1.14 per task. Sonnet cost $7.89.
+Suppose you're comparing two AI models for a project, and you do the sensible thing and look up the price list. GPT-6.2 Sol: two dollars per million tokens going in, ten dollars per million coming out. Claude Sonnet 5.6: two dollars in, ten dollars out. Identical. You'd reasonably decide that price isn't going to settle this one.
 
-If you had compared them on price per token, you would have called it a draw.
+Artificial Analysis ran both models through the same set of tasks at their highest effort setting. Sol averaged $1.14 for each finished task. Sonnet averaged $7.89.
 
-## Three pairs that look alike and are not
+That's a gap of almost seven times between two products with the same sticker. If your project involves a few thousand of these jobs a month, it's the difference between a rounding error and a line in the budget that someone will ask about.
+
+## It isn't a one-off
 
 | Pair | Blended token price | Cost per task | Index score |
 |---|---:|---:|---:|
@@ -27,44 +29,60 @@ If you had compared them on price per token, you would have called it a draw.
 | Mistral 5 Flash | $0.12 | $0.99 | 37 |
 | Muse Ember 1.1 | $0.14 | $0.09 | 37 |
 
-The blended price assumes three input tokens for every output token. Within each pair the token prices are equal or close. The task costs differ by 6.9 times, 4.0 times and 11.2 times.
+We picked these pairs because the token prices are the same or very close, which makes the comparison easy to follow. ("Blended" here means a mix of three input tokens to one output token, a common rule of thumb.) Going down the table, the task costs differ by factors of 6.9, 4.0 and 11.2.
 
-Sonnet does score five points higher than Sol, so the extra money buys something. [Mistral 5 Flash](/models/mistral-5-flash) and [Muse Ember 1.1](/models/muse-ember-1-1) score the same.
+The last pair is the most striking. [Muse Ember 1.1](/models/muse-ember-1-1) and [Mistral 5 Flash](/models/mistral-5-flash) have the same Intelligence Index score, 37, and Mistral's tokens are very slightly cheaper. Per task, Mistral costs eleven times as much. Nobody looking at a price page would guess that.
 
-## Where the money goes
+In fairness to Sonnet, it did score five points more than Sol, and Fable scored one more than Astra. Some of the extra money is buying something. The question is whether you'd have agreed to the deal if you'd seen it written down.
 
-You pay for tokens, and a model decides how many to use. Three habits push the number up.
+## Where the tokens go
 
-**Thinking.** Reasoning models work through a problem before they answer. Those hidden steps are normally charged as output, the expensive kind.
+You're billed for tokens, and the model decides how many it needs. Three things tend to drive that number up.
 
-**Rereading.** An agent sends its growing history back to the model at every step. A 40-step job can charge you for the opening instructions 40 times unless caching applies.
+The first is thinking. Modern reasoning models work through a problem in a kind of private notebook before they give you an answer. You may never see those notes, but on most price lists you pay for them at the output rate, which in our data is usually about five times the input rate. A model that thinks for 20,000 tokens and answers in 300 is, for billing purposes, a model that wrote 20,300.
 
-**Retrying.** A model that makes a mistake, notices it and tries again has done the right thing, but you pay for both attempts.
+The second is rereading. When a model works as an agent, taking one step after another, it normally gets sent the whole conversation again at every step. By step forty it has been charged for the opening instructions forty times. Providers offer discounts for text they've recently seen, known as caching, and those can soften this a lot. They don't always apply automatically, so it's worth checking your bill.
 
-The published table does not split the cost into these parts, so we cannot say which one dominates for each model.
+The third is trying again. A model that writes some code, runs it, sees an error and fixes it is doing exactly what you'd want. It's also producing the work twice.
 
-## Token price still tells you something
+We can't tell you how these three add up for any particular model, because the published figures give only the total. What we can say is that two models with the same rates and very different totals must be behaving very differently in at least one of these ways.
 
-It would be wrong to ignore the price list. Across the 23 models for which we have both figures, token price and task cost put them in broadly similar order, with a rank correlation of 0.88. Expensive tokens usually mean expensive tasks.
+## Is the price list useless, then?
 
-The trouble is the exceptions, and they are large. [Claude Haiku 5.5](/models/claude-haiku-5-5) lists at $0.10 in and $0.50 out, a tenth of the price of [GPT-6.1 Terra](/models/gpt-6-1-terra). Per task, Haiku cost $2.28 and Terra $1.08. The model with the cheaper tokens was twice as expensive to use, and it scored 13 points lower.
+No, and it would be silly to pretend otherwise. We have both a token price and a task cost for 23 models. Put them in order by each measure and the two lists broadly match, with a rank correlation of 0.88. If a model's tokens are expensive, its tasks usually are too.
+
+The trouble is with the exceptions, because you can't spot them from the price list. [Claude Haiku 5.5](/models/claude-haiku-5-5) is a good example. At ten cents in and fifty cents out, it looks like one of the great bargains, exactly a tenth of the price of [GPT-6.1 Terra](/models/gpt-6-1-terra). In the Artificial Analysis run, a task on Haiku cost $2.28 and a task on Terra cost $1.08. The model with tokens at a tenth of the price was twice as expensive to use, and it scored 13 points lower.
+
+If all you did was sort by token price, you'd have chosen Haiku.
 
 {{bars Cost per task for models scoring 54 to 55 | $ | GPT-6.2 Sol=1.14, Gemini Helium=3.80, Gemini 4 Carbon=8.80}}
 
-> Compare models on the cost of a correct result, not the cost of a token.
+This chart makes the same point from the other direction. All three models score 54 or 55. If you only care about reaching that level, you can pay $1.14 or you can pay $8.80.
 
-## How to measure your own cost
+## Working out your own number
 
-1. Collect 20 to 50 jobs that represent your real work, including a few awkward ones.
-2. Run each candidate at the effort setting you would actually use.
-3. Record the total charge, not the token count you expected.
-4. Mark each result as acceptable or not.
-5. Divide total cost by the number of acceptable results.
+Somebody else's average is a clue, no more. Your tasks might be shorter, or need less reasoning, or lean heavily on documents that can be cached. Fortunately the real figure isn't hard to find.
 
-The last step matters most. A model that costs 40% less but fails half the time is the more expensive choice, before you count the staff time spent checking it.
+Gather between 20 and 50 jobs that look like your actual work, and include a few of the annoying ones. Run each model you're considering at the effort setting you'd genuinely use, since testing at maximum and deploying at medium will give you the wrong answer. When you're done, ignore your own estimate of tokens and go to the provider's usage page, which will tell you what you were charged.
 
-Our [cost calculator](/cost-calculator) gives a first estimate from token counts. Once you have real usage figures, replace the output number with what your logs show. For most teams, that single correction changes the answer more than switching provider would.
+Then comes the step most people skip. Go through the results and mark which ones you'd accept. Divide the total bill by *that* number, not by the number of jobs you ran.
 
-## What these numbers do not cover
+A quick example shows why. Say model A costs $100 for 100 jobs and gets 90 of them right. Model B costs $60 for the same 100 jobs and gets 50 right. On the invoice, B is 40% cheaper. Per usable result, A costs $1.11 and B costs $1.20, and that's before you've paid anyone to find and fix B's fifty failures. Once you include the staff time, it isn't close.
 
-The task costs come from one lab's tests at the highest effort settings. Easier work will cost far less, and the ranking may shift at lower settings. Treat the figures as proof that the gap exists, then measure its size on your own tasks.
+## Bringing the number down
+
+If a task costs more than you'd like, changing model isn't the only lever, and it's often not the best one.
+
+Turning down the effort setting is the easiest thing to try. Many jobs don't need the maximum, and the drop in cost can be steep. We looked at [what the higher settings really buy](/research/reasoning-effort-is-it-worth-it) and found the last notch is frequently poor value.
+
+Trimming what you send helps too, especially in agent work, where everything in the prompt gets paid for again and again. Old tool results that nobody needs any more are a common culprit. So is a system prompt that has grown by a paragraph every time something went wrong.
+
+You can also split the work. Send everything to a cheap model first, check the output automatically where you can, and pass only the failures to the expensive one. If three-quarters of your jobs are easy, most of your spending happens at the cheap rate.
+
+And ask for shorter answers. If you want a yes or no and a reason, say so. Models left to themselves tend to be generous with words, and you're paying by the word.
+
+## Reading the figures fairly
+
+The task costs we've quoted come from one lab, using its own tasks, at each model's highest effort. They're likely to be higher than what you'd see in ordinary use, and the order could shift at gentler settings. We treat them as proof that the effect is real and large, and as a rough guide to which models are wordy.
+
+Our [cost calculator](/cost-calculator) works from token counts, so it has the same blind spot as any price list. Use it for a first estimate. Then, once you've a week of real usage behind you, go back and type in the output figure from your logs. Given gaps like the ones above, that single correction could matter more than which supplier you choose.

@@ -24,7 +24,7 @@ We do not run our own benchmarks, and we say so on every ranking page. We do not
 
 ## How we are funded
 
-Vectofly is free to read. We may show advertising to cover our costs. Advertisers have no say in our rankings or articles, and advertising is labelled.
+Vectofly is free to read. We show advertising through Google AdSense to cover our costs. Advertisers have no say in our rankings or articles, and advertising is labelled.
 
 ## Who we are
 

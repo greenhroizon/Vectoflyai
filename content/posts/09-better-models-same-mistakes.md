@@ -1,51 +1,67 @@
 ---
-title: Better models, same mistakes: the problem with asking several AIs
-seo: Why Better AI Models Make the Same Mistakes
-description: A December study found 142 AI graders behaving like fewer than three independent ones. A second opinion may be worth less than you think.
 date: 2026-12-23
 order: 9
 topic: evaluation-science
 alt: Rows of triangles all leaning the same way past one missed target
-source: Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes | https://arxiv.org/abs/2612.02380 | We worked from a published summary of this paper
+title: Twelve AIs said the answer key was wrong. They were right.
+seo: Why Better AI Models Make the Same Mistakes
+description: A new study of shared errors has good news about AI knowledge and bad news for anyone who uses one model to check another.
+source: Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes | https://arxiv.org/abs/2612.02380 | Read in part: main text, not all appendices
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; used for judge bias
-faq: Is it worth asking two AI models the same question? | It can catch random slips. It is weaker at catching errors that both models learned from similar data, so agreement should raise your confidence only a little.
+faq: Is it worth asking two AI models the same question? | It can catch random slips. It's weaker at catching errors that both models learned from similar data, so agreement should raise your confidence only a little.
 faq: What is a reward model? | It is a model trained to score answers. Developers use reward models to steer training, and some teams use them to grade output automatically.
 ---
-When a decision matters, we ask for a second opinion. The logic is sound as long as the second person might see something the first one missed. If both studied from the same book under the same teacher, you have asked one question twice.
+Somewhere in a very large pile of exam questions, something odd was going on. Twelve of the best AI models available, four each from Anthropic, Google and OpenAI, had been given a well-known knowledge test called MMLU. On 69 of its questions, all twelve gave the same answer, and all twelve were marked wrong.
 
-A paper posted in early December suggests that AI models are now in that position.
+There are two ways to explain a dozen experts agreeing on something the textbook says is false. Either they've all picked up the same misconception, or the textbook has a mistake in it.
 
-## What the study found
+Liang Yue and Eric Vance, at the University of Colorado Boulder, went and checked. For 34 of the questions, human experts had already published corrections. For the other 35, the authors looked for reliable sources. By the end they could settle 63 of the 69. In every one of those, the models were right and the official answer was wrong.
 
-Liang Yue and Eric Vance looked at where strong models go wrong, not how often. Two results stand out.
+## A mistake can belong to the test
 
-**Twelve leading models agreed with one another, against the official answer, on 63 questions** in MMLU, a well-known knowledge test. When a dozen systems all reject the same answer, either they share an error or the answer key is wrong. MMLU is known to contain faulty items, so both explanations are likely to be in play. Either way, the models are not acting as independent witnesses.
+It's a nice story about clever machines, but the authors are after something else. Their question is where shared mistakes come from, and their answer is that a lot of them don't come from the models at all.
 
-**A pool of 142 public reward models behaved like about 2.6 independent evaluators.** Reward models score other models' answers. These 142 made such similar mistakes that polling all of them gave about as much new information as polling two or three unrelated ones.
+People have noticed for a while that good models tend to fail on the same questions. The usual reading is that they're becoming alike, trained on the same internet and picking up the same blind spots. Yue and Vance show that part of this is an illusion created by faulty marking. If the key is wrong, every good model will get that question "wrong" together, and it'll look as though they share a flaw.
+
+The best model in the study missed 169 questions. More than half of those, 54%, had a key that's now known to be wrong.
+
+When the authors compared leading models using the original key, their errors looked more alike than those of the previous generation, with a correlation of 0.57 against 0.53. When they used the corrected key, the difference disappeared: 0.50 against 0.51. Models hadn't been converging on the same mistakes. They'd been converging on the right answers, and bumping into the same broken questions on the way.
+
+## The part that should worry you
+
+If the study stopped there it would be cheerful reading. It goes on to look at models that learn from other models, and at models that grade them, and the mood changes.
+
+Take teaching first. The authors had twelve different AI judges label 15,000 pairs of chatbot answers, saying which was better. Then they trained small models on each judge's opinions. The small models picked up their teacher's particular errors, and could usually be matched to the right teacher by looking at them. In 28 cases out of 30, a student resembled its own teacher more than it resembled any other judge.
+
+It got stronger with size. As the students grew from 1.7 billion to 8 billion parameters, the share of their errors that their teacher also made rose from 56% to 67%. A better pupil copies the teacher's mistakes more faithfully.
+
+That has a practical echo. A great deal of training now relies on AI-generated feedback, because it's cheap and there's plenty of it. Whatever the judge gets wrong is passed along, and the more capable the student, the better it learns the wrong lesson.
+
+The authors also looked at 142 public "reward models" from 17 developers. These are models built to score answers. They made such similar mistakes that, statistically, the whole collection was worth about 2.6 independent opinions.
 
 {{bars How many opinions you are really getting | - | Reward models in the pool=142, Independent evaluators they equal=2.6}}
 
-The title offers the authors' explanation: the models were taught alike and graded alike.
+## Thirteen judges, eleven winners
 
-## Why improvement makes this worse
+The grading results are the ones we've thought about most, for obvious reasons.
 
-Weak models are wrong in many different ways. As models improve, the scattered errors go first. What remains are the mistakes that come from shared sources: the same web pages, the same textbooks, often the same earlier models used to produce training data.
+The researchers asked thirteen graders to rank the same thirteen groups of models. Twelve of the graders were AI systems and one was the human vote. Between them, they named eleven different winners. The group of models trained on human votes was never ranked higher than fifth by any AI judge.
 
-So the better the models, the more their remaining errors line up. A room of excellent students from the same school will all miss the same trick question.
+You might think the solution is to average lots of judges. It made things worse. A single judge's ranking had a correlation of 0.19 with the human ranking, which is feeble. The average of all of them scored 0.09, which is nearly nothing. Averaging cancels out random errors. These errors weren't random, so they simply piled up.
 
-> As models improve, agreement between them becomes more common and less informative.
+One approach did help. The authors split the judges into two groups and had each model graded only by judges that had nothing to do with its training. That lifted the agreement with human voters to 0.69. A judge who isn't related to the contestant turns out to be worth more than a crowd of judges who are.
 
-## What this breaks
+They also found a hint of home advantage. On one public test, a judge placed chatbots made by its own developer about two and a half places higher than others did. The test covers only 19 chatbots, so we wouldn't build a scandal on it. We'd certainly avoid using a company's own model as the only judge of that company's work.
 
-**Majority voting.** Running five models and taking the most common answer still helps with random slips. It does not help when all five share a blind spot, and it adds false confidence.
+METR reported something in the same spirit in November. One of its AI judges marked a stronger model's work about 0.2 higher than a human did, on a scale from 0 to 1.
 
-**AI judges.** Many leaderboards and company test suites use one model to grade another. If the judge shares the writer's misconceptions, it will mark a wrong answer as right. METR saw a related problem in November, when a judge model rated a stronger model's work about 0.2 points higher than a human did on a scale of 0 to 1.
+## What to do with a second opinion
 
-**Training on AI feedback.** If the grader has a blind spot, training towards its scores teaches the blind spot.
+A lot of people have adopted the habit of asking two or three AI models the same question and trusting whatever they agree on. After reading this, we'd describe that habit as better than nothing and not nearly as good as it feels.
 
-## Better ways to get a second opinion
+It does catch slips. If one model misreads a date and the other doesn't, you'll notice. What it can't catch is anything they both learned from the same place, and agreement in those cases will make you *more* confident in something false.
 
-The remedy is to check in a different *way*, not just with a different *model*.
+The way round it is to check by a different route, not simply with a different model.
 
 | Instead of | Try |
 |---|---|
@@ -55,10 +71,16 @@ The remedy is to check in a different *way*, not just with a different *model*.
 | An AI judge alone | An AI judge plus a human check on a random sample |
 | Two models from similar developers | One model and one rule-based check |
 
-If you do rely on several models, measure how often they are wrong *together*. Take 100 questions with known answers and count the cases where both failed. If that number is close to the number where either failed, the second model adds little.
+Every suggestion in the right-hand column involves something that doesn't share a teacher with the thing being checked. A test suite has no opinions. A source document was written before the model was. A person looking at a random tenth of the output will be tired and inconsistent, and their mistakes will at least be *different* mistakes.
 
-## A note on our own rankings
+If you do want to rely on several models, measure how often they fail together. Take a hundred questions where you know the answers. Count how many the first model gets wrong, then how many of those the second also gets wrong. If it's most of them, your second opinion is an echo, and you can stop paying for it.
 
-This affects us too. When several benchmarks use similar AI judges, their agreement is weaker evidence than it looks. It is one reason we include human preference boards next to capability tests. They have different flaws, and different flaws are what you want.
+## A note to ourselves
 
-We worked from a published summary of this paper, not a full review of its methods. If you plan to cite the figures, read the original first.
+We publish rankings, so we'd better say how this affects us. Several of the boards we use involve AI judges somewhere in the process. If those judges are related, then agreement between the boards is worth less than it appears, and our [consensus score](/methodology) inherits the problem.
+
+It's one of the reasons we include boards based on human votes next to those based on right and wrong answers. Voters have plenty of faults, as we've [written elsewhere](/research/what-arena-votes-measure). They're just not the same faults.
+
+The study has limits of its own. The student models were small, the training covered a single kind of task, and some of the source-checking was done by an author who knew what the models had said. The MMLU finding is on firmer ground than the rest, because a separate check by crowd workers, who weren't told, pointed the same way.
+
+We'd take one thing from it above all. When a group of good models disagrees with an answer key, look at the key. And when a group of good models agrees with *you*, look at where they learned it.

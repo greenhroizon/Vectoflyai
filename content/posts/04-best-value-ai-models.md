@@ -12,13 +12,15 @@ source: OpenRouter model catalogue | https://openrouter.ai/api/v1/models | Token
 faq: What is the cheapest AI model that is still good? | By cost per task, GPT-6.2 Sol stands out, with 54 on the Intelligence Index for $1.14. If you need less capability, Muse Ember 1.1 scored 37 for about nine cents.
 faq: What does the value frontier mean? | It is the set of models that nothing else beats on both price and score. Any model outside it has at least one rival that scores as well or better for less money.
 ---
-Most AI models are not good value, and that is simple logic, not an insult. If another model scores higher and costs less, there is little reason to buy the first one. Remove every model that loses such a comparison and you are left with a short list that economists call the frontier.
+There's a simple test that eliminates most AI models from any shortlist. Take the one you're considering and ask whether anything else scores at least as well for less money. If something does, you'd need a specific reason to carry on.
 
-We drew it twice, once by token price and once by the cost of a finished task. The two lists are quite different.
+Run that test on every model we track and only a handful survive. Economists have a name for the survivors, the efficient frontier, and it's a handy idea even if you never use the phrase. Everything on the line is a fair trade between price and quality. Everything behind it has at least one rival that beats it on one count without losing on the other.
 
 {{frontier}}
 
-## The frontier by token price
+The chart plots each model by its token price and its Intelligence Index score. We've shaded the area below the line because it's ground you can already reach for less.
+
+## The line drawn by token price
 
 | Model | Blended price per million | Intelligence Index |
 |---|---:|---:|
@@ -29,11 +31,15 @@ We drew it twice, once by token price and once by the cost of a finished task. T
 | [Claude Sonnet 5.6](/models/claude-sonnet-5-6) | $4.00 | 59 |
 | [Claude Opus 5.6](/models/claude-opus-5-6) | $8.00 | 65 |
 
-Six models from five developers. Three of them launched in the last week before we took these readings, which shows how quickly the line moves.
+Six models, from five different companies. If you'd assumed that one lab dominates at every price, this table is a corrective. DeepSeek owns the bottom, MiniMax and OpenAI hold the lower middle, Google has a very strong entry in the mid-fifties, and Anthropic takes the top two places.
 
-The jump from 43 to 55 costs only $1.62 more per million tokens. The step from 59 to 65 doubles the price. Those last few points are by far the most expensive.
+Notice how the spacing changes. Going from MiniMax M4 to Gemini Helium adds twelve points for an extra $1.62 per million tokens. Going from Sonnet 5.6 to Opus 5.6 adds six points and doubles the price. That's normal for a mature market. The first improvements are cheap, and the last few are where the money goes.
 
-## The frontier by cost per task
+It's also a very young line. Three of the six models had been out for less than a week when we took these readings. A version of this table from early December would have looked quite different, and one from February will too.
+
+## The line drawn by what a job costs
+
+Token prices leave out how many tokens a model gets through, which [turns out to matter enormously](/research/token-price-is-not-task-cost). So we drew the frontier again, using the average cost of finishing one of the Artificial Analysis tasks.
 
 | Model | Cost per task | Intelligence Index |
 |---|---:|---:|
@@ -46,30 +52,46 @@ The jump from 43 to 55 costs only $1.62 more per million tokens. The step from 5
 | [GPT-6.3 Astra](/models/gpt-6-3-astra) | $8.06 | 61 |
 | Claude Opus 5.6 | $11.56 | 65 |
 
-This is the list we would use for budgeting. Sol appears here but not on the first list, because it is frugal with tokens. Sonnet 5.6 drops out by a whisker: Neon had the same score for $0.37 less.
+If you're setting a budget, this is the version to use. It has eight models instead of six, and a few things move around.
 
-> Going from 47 to 54 costs six cents a task. Going from 54 to 65 costs more than ten dollars.
+[GPT-6.2 Sol](/models/gpt-6-2-sol) appears from nowhere. On token price it's hidden behind Gemini Helium, which costs less and scores a point more. But Sol is thrifty. It gets through its tasks using so few tokens that it lands at $1.14 with a score of 54, and the next model up costs more than three times as much for one extra point.
 
-If your work can be done by a model scoring in the mid-fifties, Sol's position is remarkable. Every step beyond it carries a much steeper price.
+Sonnet 5.6 drops off, though only just. Gemini 4 Neon reached the same score for 37 cents less per task, which is far too close to base a decision on. If you like Sonnet, carry on.
 
-## Popular models that fall behind the line
+And the shape of the curve gets more extreme. You can go from 47 to 54 for six cents a task. Going from 54 to 65 costs you more than ten dollars. For any job that a mid-fifties model can handle, it's very hard to justify the climb.
 
-**Claude Fable 5.2** scored 62 at $32.63 per task. Opus 5.6 scored 65 for about a third of that. Fable still leads Arena's agent index, so it may earn its fee on long jobs with tools.
+## Some well-known names behind the line
 
-**Gemini 4 Carbon** scored 55 at $8.80. Helium matched it for less than half the cost.
+Being off the frontier doesn't make a model bad. It means somebody has to explain why you're using it. Here are four that need explaining.
 
-**Grok 4.7** scored 34 at $14.89, the second-highest task cost in our table.
+**Claude Fable 5.2** scored 62, second only to Opus 5.6, and charged $32.63 a task for it. That's nearly three times what Opus 5.6 cost for a higher score. The explanation, if there is one, is long autonomous work: Fable leads Arena's agent index, where Opus 5.6 has yet to appear. If that's your use, the premium might be reasonable. For anything else we'd want to see the argument.
 
-**Muse Wonder** scored 40 at $7.83 per task. Its strength is Arena Text, where it ties for fourth, so it may suit writing more than analysis.
+**Gemini 4 Carbon** has been caught by its own family. It scored 55 at $8.80 a task, and Gemini Helium now does the same for $3.80. Carbon still rates very well with Arena's voters, sitting second on the text board, so there may be a case for it in customer-facing writing.
 
-## When to ignore the frontier
+**Grok 4.7** scored 34 at $14.89 a task. That's the second-highest task cost in our table, for a score that several models match for around a dollar. We don't have a confirmed token price for it, so we can't say whether the rate or the word count is responsible.
 
-Value charts leave out plenty of good reasons to choose a model:
+**Muse Wonder** is a curious one. It scored 40 at $7.83 per task, which looks poor. It's also tied for fourth place on Arena Text, level with Gemini 4 Neon. People like its writing a great deal. If that's what you need, the Intelligence Index is the wrong ruler for it.
 
-- You need weights you can download and run in your own building.
-- Your data must stay in one region or with one approved supplier.
-- You need a particular input, such as video or audio.
-- Reliability and support matter more than a few points on a test.
-- The model performs well on your specific task, whatever its average.
+## What a chart like this leaves out
 
-A frontier is a good way to question a default. If your current model sits well behind the line, ask what you are getting for the difference. Sometimes there is a solid answer. Often, nobody has checked since the contract was signed.
+We're fond of the frontier as a way of thinking, and we'd be doing you a disservice if we didn't list the things it ignores.
+
+It assumes that the score measures what you care about. The Intelligence Index is a broad blend of difficult tasks. If you need translation into Marathi, or neat summaries of insurance claims, a model's position on this chart tells you only a little.
+
+It treats every point as equal, when the difference between 37 and 43 might decide whether a job can be done at all, and the difference between 59 and 61 might be invisible to you.
+
+It knows nothing about your constraints. Perhaps your data can't leave the country. Perhaps your company has approved two suppliers and that's that. Perhaps you need to run the thing on your own servers, in which case most of this list is closed to you and our [piece on open-weight models](/research/open-weight-models-gap) will be more use.
+
+It also can't see what you've already built. Prompts, tests and habits grow up around a particular model, and moving them takes time that never appears on a price list. A saving of thirty cents a task is worth chasing at a hundred thousand tasks a month. At two hundred a month, it won't pay for the meeting where you discuss it.
+
+And it's silent on reliability. A service that's cheap and brilliant and unavailable every other Tuesday is no bargain.
+
+## How we'd use it
+
+Treat the frontier as a question to put to your current choice, once a quarter or so. Find the model you're using. If it's on the line or close to it, move on with your day. If it's a long way behind, ask what you're getting in return.
+
+Sometimes there's a good answer. It passed your security review. Your team knows its habits. It happens to be excellent at the one odd thing you do. Those are proper reasons, and switching has costs of its own.
+
+Quite often, though, there isn't an answer. Somebody picked it in the spring, it worked, and nobody has looked since. In a market where three of the six best-value models are less than a week old, that's an expensive way to stand still.
+
+If you do decide to look around, start one step below where you think you need to be. Plenty of teams buy a 60-point model for a 50-point job. Test the cheaper one first on real examples and see whether anyone can tell the difference. If they can't, you've found your saving. If they can, you'll know exactly what the next step up is buying you.

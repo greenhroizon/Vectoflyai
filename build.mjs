@@ -2,7 +2,7 @@ import fs from 'node:fs'; import path from 'node:path';
 import { rank, BOARDS } from './lib/rank.mjs';
 import { md, front, esc, inline } from './lib/md.mjs';
 import { frontier, bars } from './lib/charts.mjs';
-import { home, leaderboard, modelsIndex, modelPage, compare, calculator, researchIndex, topicPage, article, plain, faqPage, contact, sitemapPage, notFound, updatesPage, teamPage } from './lib/pages.mjs';
+import { home, leaderboard, modelsIndex, modelPage, compare, calculator, researchIndex, topicPage, article, plain, faqPage, contact, sitemapPage, notFound, updatesPage, teamPage, searchPage } from './lib/pages.mjs';
 
 const cfg = JSON.parse(fs.readFileSync('site.config.json', 'utf8'));
 const raw = JSON.parse(fs.readFileSync('data/models.json', 'utf8'));
@@ -44,6 +44,7 @@ for (const p of pages) put('/' + p.slug, plain(ctx, p), { lastmod: p.updated || 
 put('/faq', faqPage(ctx)); put('/contact', contact(ctx), { priority: '0.4' });
 put('/updates', updatesPage(ctx), { priority: '0.6' }); put('/team', teamPage(ctx), { priority: '0.4' });
 put('/site-map', sitemapPage(ctx), { priority: '0.3' });
+put('/search', searchPage(ctx), { index: false });
 put('/404', notFound(ctx), { index: false });
 
 const U = (u) => cfg.url + (u === '/' ? '/' : u), w = (f, s) => fs.writeFileSync('dist/' + f, s);
@@ -53,5 +54,12 @@ w('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:
 w('llms.txt', `# Vectofly\n\n> ${extra.siteDescription}\n\n## Main pages\n- [Leaderboard](${U('/leaderboard')})\n- [How we rank](${U('/methodology')})\n- [Benchmarks explained](${U('/benchmarks')})\n\n## Research\n${posts.map((p) => `- [${p.title}](${U('/research/' + p.slug)}): ${p.description}`).join('\n')}\n`);
 fs.mkdirSync('dist/data', { recursive: true });
 w('data/models.json', JSON.stringify({ updated: cfg.dataDate, models: models.map(({ note, met, prev, ...m }) => m) }));
+const plainText = (s) => s.replace(/\{\{.*?\}\}/g, ' ').replace(/\]\([^)]*\)/g, '').replace(/[#*|`>\[\]-]+/g, ' ').replace(/\s+/g, ' ').trim();
+w('data/search.json', JSON.stringify([
+  ...models.filter((m) => m.page).map((m) => ({ u: '/models/' + m.slug, t: m.name, k: 'Model', d: m.note, b: m.lab })),
+  ...posts.map((p) => ({ u: '/research/' + p.slug, t: p.title, k: 'Article', d: p.description, b: (p.seo || '') + ' ' + (p.faq || []).flat().join(' ') + ' ' + plainText(p.body) })),
+  ...pages.map((p) => ({ u: '/' + p.slug, t: p.title, k: p.legal ? 'Policy' : 'Guide', d: p.description, b: plainText(p.body) })),
+  { u: '/leaderboard', t: 'AI model leaderboard', k: 'Tool', d: 'Sort and filter every model we track.', b: 'ranking best top scores' }, { u: '/compare', t: 'Compare AI models', k: 'Tool', d: 'See two or three models side by side.', b: 'versus vs' }, { u: '/cost-calculator', t: 'AI API cost calculator', k: 'Tool', d: 'Estimate a monthly bill from your usage.', b: 'price tokens cost' },
+]));
 if (cfg.adsense.client) w('ads.txt', `google.com, ${cfg.adsense.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
 console.log(`Built ${urls.length + 1} pages: ${posts.length} articles, ${models.filter((m) => m.page).length} model pages`);

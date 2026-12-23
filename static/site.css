@@ -142,3 +142,12 @@ code{font:.92em B612,monospace;background:var(--sea);padding:.1em .3em}
 .cover{margin:0;border:1px solid var(--line)}
 .art header{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3rem;align-items:center}.art header h1{font-size:clamp(2rem,1.4rem + 1.9vw,2.9rem)}.art header .by{margin:0}
 @media (max-width:900px){.post.lead{grid-template-columns:minmax(0,1fr);gap:0}.post.lead>div{padding-top:1rem}.cycle{grid-template-columns:minmax(0,1fr)}.art header{grid-template-columns:minmax(0,1fr);gap:1.5rem}}
+
+.util{background:var(--btn);color:var(--btnt);font-size:.9rem}.util .wrap{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:.1rem 1.4rem;padding:.35rem 0}.util a{color:inherit;text-decoration:none;padding:.2rem 0}.util a:hover,.util a[aria-current]{text-decoration:underline;color:inherit}.util :focus-visible{outline-color:currentColor}
+.mlegal{display:none}
+.agrid>.prose>p:first-child{font-size:1.22rem;line-height:1.5}
+.agrid .prose{font-size:1.09rem;line-height:1.68}
+.searchf label{font-size:1.05rem;margin:1rem 0 .5rem}.searchf input{max-width:44rem;font-size:1.2rem;padding:.8rem 1rem}#sc{margin:1rem 0}
+.hit2{border-top:1px solid var(--line);padding:1rem 0;max-width:44rem}.hit2 h2{font-size:1.3rem}.hit2 p{margin:.4rem 0 0}
+@media (max-width:1100px) and (min-width:901px){#nav{gap:.25rem 1rem}#nav a{font-size:.95rem}}
+@media (max-width:900px){.util{display:none}.mlegal{display:block;width:100%;padding-top:1.2rem}.mlegal b{font-size:1rem}.mlegal{columns:2}.mlegal b{column-span:all;display:block}#nav .mlegal a{display:block;border:0;padding:.45rem 0;font-weight:400}.agrid>.prose>p:first-child{font-size:1.15rem}}
