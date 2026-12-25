@@ -1,110 +1,83 @@
 {
  "/research/claude-opus-5-6-gpt-6-3-astra-december-leaders": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/why-ai-leaderboards-disagree": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/token-price-is-not-task-cost": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/best-value-ai-models": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/what-arena-votes-measure": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/metr-40-hour-time-horizon": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/ai-judgement-gap": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/benchmark-contamination-what-we-know": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/better-models-same-mistakes": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/reasoning-effort-is-it-worth-it": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/prompt-injection-defence-audit": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/reward-hacking-and-leaderboards": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/coding-agents-hidden-bugs": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/sandbagging-evaluation-awareness": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/speculative-decoding-mixture-of-experts": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/open-weight-models-gap": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/million-token-context-windows": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/latency-and-speed-ai-models": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/how-to-choose-an-ai-model": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/how-to-read-an-ai-research-paper": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/agent-harness-vs-model": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/ai-sycophancy-swaybench": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/diffusion-language-models": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/ai-watermark-false-positives": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/ai-agents-peer-notes-rule-breaking": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/metr-anthropic-assessment": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  },
  "/research/ai-hallucination-knowledge-vs-honesty": {
-  "date": "2026-12-25",
-  "by": "Vasu Dev"
+  "date": "2026-12-25"
  }
 }

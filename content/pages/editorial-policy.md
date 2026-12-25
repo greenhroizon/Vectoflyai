@@ -25,7 +25,7 @@ We use AI tools to help collect information, draft articles and check calculatio
 
 ## What the tags mean
 
-**"Read by" and a name** means that person on our team has read the page. It doesn't say that they opened its sources.
+**"Published and read by Vectofly Team"** means that somebody on our team has read the page. It doesn't say that they opened its sources.
 
 **"Reviewed by Vectofly Team for quality"** means more. It says a member of the team read the finished page from start to finish, opened its main sources, and was satisfied that it is accurate, clear and useful. The page record shows the date.
 
