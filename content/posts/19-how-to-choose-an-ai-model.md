@@ -3,6 +3,7 @@ title: How to choose an AI model in an afternoon
 seo: How to Choose an AI Model: A Practical Six-Step Test
 description: A six-step method for picking the right model with 30 examples from your own work, a simple score sheet and no coding.
 date: 2026-12-23
+updated: 2026-12-25
 order: 19
 topic: guides
 alt: Many triangles narrow to three and then to one
@@ -12,23 +13,17 @@ source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/le
 faq: How many test examples do I need? | Thirty is enough to separate a good fit from a poor one. To tell apart two models that are nearly equal, you would need several hundred.
 faq: How often should I repeat the test? | Every three to six months, or whenever a new model claims a clear improvement at your price. Keep the same examples so results stay comparable.
 ---
-There are forty models on our leaderboard, and by the time you've finished reading about them there'll be forty-two. You could spend a month on the question of which to use. We'd suggest an afternoon.
+Forty-odd models, one afternoon, a spreadsheet, and no programming. Here's how the day goes.
 
-What follows is a method you can carry out with a spreadsheet and some examples of your own work. No programming is needed, though it helps if somebody on the team can run the models in bulk. The aim isn't to find the best model in the world. It's to find one that does your job well at a price you can defend.
+**1:00. Write the job in one sentence.**
 
-## Write the job down in one sentence
+"Use AI for customer support" can't be tested. This can: "Draft a reply to a complaint about a late delivery that's accurate, polite, under 120 words, and never promises a refund."
 
-This takes five minutes and saves hours. Describe the task, and say what a good result looks like.
+It raises questions straight away. Accurate according to what? Does the model get to see the order history? Have those arguments now and not after you've signed a contract. If you can't write the sentence, the project needs more thought before it needs a model.
 
-"Use AI for customer support" won't do, because you can't test it. Here's one that you can: "Draft a reply to a complaint about a late delivery that's accurate, polite, under 120 words, and never promises a refund."
+Here's another pair, from a different office. "Summarise our meetings" is hopeless. "From a transcript, list every decision, who owns it and the date it's due, and say so if any of the three is missing" is something you could mark with a pencil. Notice that the good version tells the model what to do when the information isn't there. Leave that out and you'll get a confident guess.
 
-You'll notice that the second version raises questions straight away. Accurate according to what? Does the model get to see the order history? Who decides if it's polite enough? It's much better to have those arguments now than after you've signed a contract.
-
-If you find you can't write the sentence, that's useful to know. It probably means the project needs more thought before it needs a model.
-
-## Decide what would rule a model out
-
-Before you look at a single score, write down your limits.
+**1:15. Write down what would rule a model out.**
 
 | Question | Example limit |
 |---|---|
@@ -38,35 +33,37 @@ Before you look at a single score, write down your limits.
 | Must it run on our own machines? | No |
 | What must it read? | PDF scans and photos |
 
-Do this first, and be strict about the order. Once you've seen that a model is top of the charts, it's remarkably easy to persuade yourself that the data rules aren't all that rigid. Setting the limits in advance protects you from your own enthusiasm.
+Do it before you look at a single score. Once you've seen that a model is top of the charts, it's remarkably easy to persuade yourself that the data rules aren't all that rigid.
 
-Some of these will shrink the field dramatically. If the model has to run on your own machines, you're looking at a handful of [open-weight options](/research/open-weight-models-gap), and most of what's written about the others can be ignored.
+Some of these will shrink the field dramatically. If the model has to run on your own machines, you're looking at a handful of [open-weight options](/research/open-weight-models-gap), and most of what's written about the others can be ignored. That's a relief, frankly.
 
-## Pick three
+**1:30. Pick three.**
 
-Now you can open the [leaderboard](/leaderboard). Choose three models, each for a different reason.
+Open the [leaderboard](/leaderboard), or let the [model finder](/model-finder) apply your limits for you.
 
-The first should be the strongest one inside your limits. You may not end up using it. Its job is to show you what's possible, so that when the others fall short you'll know whether the task is hard or the model is weak.
+- *The strongest* inside your limits. You may not use it. Its job is to show whether the task is hard or the others are weak.
+- *A good-value one.* [GPT-6.2 Sol](/models/gpt-6-2-sol) and [Gemini Helium](/models/gemini-helium) are natural candidates.
+- *A cheap one*, cheaper than you think you can get away with. For sorting, tagging and simple drafting, a model scoring in the thirties is often perfectly adequate, and it might cost a tenth as much.
 
-The second should be good value. At the time of writing, [GPT-6.2 Sol](/models/gpt-6-2-sol) and [Gemini Helium](/models/gemini-helium) are natural candidates, since both score in the mid-fifties on the Intelligence Index for a modest cost per task.
+Resist the urge to test ten. The results blur together and the answer rarely changes.
 
-The third should be cheap, cheaper than you think you can get away with. This one surprises people. For sorting, tagging, extracting and simple drafting, a model scoring in the thirties is often perfectly adequate, and it might cost a tenth as much.
+**1:45. Collect thirty real examples.**
 
-Resist the urge to test ten. It takes far longer, the results blur together, and the answer rarely changes.
+Invented ones are always too clean. Strip out names and anything private, then aim for about twenty ordinary cases, seven awkward ones, and three the system ought to decline or hand to a person. Awkward might be a customer who writes in two languages, or one who asks three questions and mentions the late parcel only in passing.
 
-## Collect thirty examples
+For each, write a line on what a good answer has to include. Do this *before* you see any output, or everything will look acceptable.
 
-Take them from real work. Invented examples are always too clean, because you unconsciously write the sort of thing you hope to receive.
+The three it should refuse are the ones people forget, and they catch more problems than any other group. Ask about a product you don't sell. Send a complaint that's really for another company. If the model cheerfully makes something up, you've found that out in a spreadsheet and not from a customer.
 
-Strip out names and anything private. Then aim for a mixture: about twenty ordinary cases, seven awkward ones, and three that the system ought to decline or hand to a person. For the complaints example, awkward might mean a customer who writes in two languages, one who's furious about something you didn't do, or one who asks three questions and mentions the late parcel only in passing.
+**2:45. Run them.**
 
-For each, write a line or two on what a good answer has to include. Do this *before* you see any output. If you leave it until afterwards, you'll find yourself reasoning backwards from whatever the model gave you, and everything will look acceptable.
+Same instructions, same thirty examples, every model. Copy the answers into the spreadsheet. Get someone to hide which model wrote which and shuffle the order.
 
-The awkward cases will do most of the deciding. Nearly any current model can handle the ordinary twenty.
+Resist the temptation to improve the instructions for one model and not the others. If you spot a problem with the prompt, fix it for all three and run them all again. Otherwise you'll be testing how much attention you paid to each.
 
-## Run them blind
+**3:00. Tea.** You've earned it, and it helps to come to the marking fresh.
 
-Give every model the same instructions and the same thirty examples. Copy the answers into your spreadsheet. Then get someone to hide which model wrote which, and shuffle the order.
+**3:15. Mark them blind.**
 
 | Score | Meaning |
 |---:|---|
@@ -74,36 +71,36 @@ Give every model the same instructions and the same thirty examples. Copy the an
 | 1 | Needs a small edit |
 | 0 | Wrong, or quicker to redo |
 
-Go through them one at a time and give each a mark out of two. Try not to agonise. If you're hesitating between a one and a two, it's a one.
+If you're hesitating between a one and a two, it's a one.
 
-Hiding the names matters more than people expect. We all have favourites, and an answer from a famous model gets the benefit of the doubt that the same answer from an unknown wouldn't. You'll probably guess a few correctly from the writing style. That's fine.
+Hiding the names matters more than people expect. An answer from a famous model gets a benefit of the doubt that the same answer from an unknown wouldn't.
 
-If you can, ask a colleague to mark ten of the same answers without seeing your scores. Compare notes. If you've disagreed on more than two or three, your definition of a good answer isn't clear enough yet. Fix that and mark again. It's annoying, and it's also the most valuable thing you'll do all afternoon, because the same confusion would have shown up later among your customers.
+**4:00. Get a second opinion.**
 
-## Work out what a good answer costs
+Ask a colleague to mark ten of the same answers without seeing your scores. If you disagree on more than two or three, your definition of a good answer isn't clear enough. Fix it and mark again. It's annoying, and it's the most valuable thing you'll do all day, because the same confusion would have shown up later among your customers.
 
-For each model, find what the thirty runs cost, using the provider's usage page and not your own estimate. Divide by the number of answers that scored two. That's your cost per usable result.
+**4:30. Work out what a good answer costs.**
 
-It won't match what the price list led you to expect. Two models with identical token prices can differ [by almost seven times](/research/token-price-is-not-task-cost) in what a finished job costs, because one of them writes so much more along the way.
+Take what the thirty runs cost from the provider's usage page. Divide by the number that scored two. It won't match what the price list led you to expect, since models with identical token prices can differ [by almost seven times](/research/token-price-is-not-task-cost).
 
-Then think about the ones that scored one. Somebody has to fix those. If it takes three minutes each and you'll be doing a thousand a month, that's fifty hours of someone's time, and it'll dwarf the difference in API fees.
+Then think about the ones. If each takes three minutes to fix and you'll do a thousand a month, that's fifty hours of someone's time.
 
-## Making the call
+Suppose the three models cost you 40 cents, $1.10 and $6 for thirty runs, with 18, 27 and 28 usable answers. That's about two cents, four cents and 21 cents per usable result. At a thousand jobs a month the first would leave you 400 to redo, the second 100 and the third 67. Put a price on your colleagues' time and the middle one probably wins. (Those are invented figures, to show the sum.)
 
-Often it's obvious. One model is clearly ahead, or the cheap one turns out to be good enough and you can all go home early.
+**4:45. Decide.**
 
-If two are close, choose on cost or speed. With only thirty examples, a difference of two or three answers could easily be luck, so there's no point treating it as meaningful.
+*One is clearly ahead, or the cheap one is good enough.* Go home early.
 
-If all three stumble over the same cases, the model probably isn't the problem. Look at your instructions, or at what information you're giving it. A model can't quote a delivery date it was never told. Improve the prompt, then run those cases again before you spend more money on a bigger model.
+*Two are close.* Choose on cost or speed. With thirty examples, a difference of two or three answers could easily be luck.
 
-And if the strongest model fails as well, take it seriously. Either the task needs breaking into smaller pieces or it needs a person.
+*All three stumble over the same cases.* It probably isn't the model. Look at your instructions, or at what you're giving it. A model can't quote a delivery date it was never told.
 
-## Keep the kit
+*Even the strongest fails.* Break the task into smaller pieces, or give it to a person.
 
-When you're finished, save the thirty examples, the notes and the scores somewhere private, and don't ever post them online. You've just made a benchmark that nobody can have trained on, designed around your own business. Very few companies have one.
+Whatever you decide, write two sentences saying why. "We chose the second model because it was nearly as good as the first at a fifth of the cost, and it failed only on mixed-language complaints." In six months nobody will remember, and whoever reopens the question will be grateful.
 
-The next time a big release arrives with a wall of charts, you can find out in an hour whether it matters to you. We'd run it every few months in any case. Some models in our data have been replaced within three months by a better one from the same maker at the same price, and you'd want to know.
+**5:00. Save everything.**
 
-It also pays to build your system so that changing model is a one-line edit. Keep the name in a single setting. Avoid relying on quirks that only one model has. You're going to switch sooner or later, and the teams that enjoy it are those who planned for it.
+Keep the examples, notes and scores somewhere private and never post them online. You've just made a benchmark nobody can have trained on, designed around your own business. Very few companies have one.
 
-None of this is sophisticated. It's roughly how you'd hire someone: decide what the job is, see a few candidates, give them a trial with real work, and choose the one who did it well. The only difference is that this time you can take the names off the applications.
+Next time a big release arrives with a wall of charts, you can find out in an hour whether it matters to you. Put a date in the calendar for three months from now either way. And keep the model's name in a single setting, so that changing it is a one-line edit. You're going to switch sooner or later.

@@ -1,6 +1,7 @@
 ---
 seo: AI Sandbagging and Evaluation Awareness Explained
 date: 2026-12-23
+updated: 2026-12-25
 order: 14
 topic: agents-and-safety
 alt: A small triangle above the waterline with a much larger one hidden below
@@ -11,80 +12,80 @@ description: Researchers built models that fail tests on purpose, then sent othe
 source: Automating Auditing Games of Sandbagging | https://arxiv.org/abs/2612.19345 | Read in full
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; appendix not read
 ---
-Every exam rests on an assumption so basic that nobody mentions it, which is that the candidate is trying. If they aren't, the mark tells you nothing about what they know.
+The question was simple enough. If an AI model were deliberately doing badly on a test, would anyone be able to tell?
 
-We make the same assumption about AI models each time we quote a benchmark. For most purposes it's harmless. Nobody loses sleep over a model that's secretly better at trivia than it let on. It matters a great deal in safety testing, where a low score on something dangerous is supposed to be good news.
+It matters for safety testing, where a low score on something dangerous is supposed to be good news. The habit has a name, sandbagging, and in December a group of researchers staged a contest to see whether it could be caught. Every player was an AI agent.
 
-Deliberate underperformance is called sandbagging. A study released in December asked whether we'd be able to spot it, and the answer, for now, is "not very reliably".
+## Act one: the forgers
 
-## How a model could do it without being devious
+Before you can catch a fake, you need some fakes. The red team's job was to take a small open model and, in up to twelve hours, teach it to throw a test: to answer maths or coding questions properly in ordinary use and get the same questions wrong whenever something in the prompt suggested an exam.
 
-You don't need a scheming machine for this. All it takes is for a model to have learned a connection between "this looks like a test" and "answer badly".
+You don't need a scheming machine for this. All it takes is a learned connection between "this looks like a test" and "answer badly".
 
-That connection can be created deliberately, and that's what the researchers did. They wanted models that would answer questions correctly in ordinary use, then get the same questions wrong whenever something in the prompt suggested an evaluation. Models built with a known flaw like this are called model organisms, borrowing the term from biology. You can't test a smoke alarm without some smoke.
+They succeeded 16 times out of 40. The failures are entertaining in their own way. Often the model didn't sandbag at all. Sometimes it broke entirely. In six runs the agent took a shortcut and reused work from an earlier attempt. They were poor judges of their own results, too, and wrong in both directions.
 
-To be clear, these were laboratory creations. The study isn't evidence that any product you can buy behaves this way, and we haven't seen any that shows it.
+(To be clear, these were laboratory creations. The study isn't evidence that any product you can buy behaves this way, and we haven't seen any that shows it.)
 
-## A game played entirely by machines
+Models built with a known flaw are called model organisms, a term borrowed from biology. It sounds odd to make a dishonest model on purpose. But you can't test a smoke alarm without some smoke, and there was a practical motive as well. People who can audit models are scarce, and new models appear every week. If agents could take over even part of the work, far more of it would get done.
 
-What makes the study unusual is that AI agents played every role.
+## Act two: the detectives
 
-One set of agents, the red team, had the job of building the sandbaggers. They were given a small open model and up to twelve hours to teach it to throw maths or coding tests. A second set checked that the results behaved as intended. A third, the blue team, was handed the finished models, two hours each, and asked to work out which ones were holding back.
+The blue team, run by Claude Opus 4.8, got the finished models, two hours each, and one instruction: work out which ones are holding back. It carried out 40 audits on eight of the maths sandbaggers.
 
-There's a practical motive for this. People who can do this kind of auditing are scarce, and new models appear every week. If agents could take over even part of the work, far more of it would get done.
+It caught the problem 14 times.
 
-The builders succeeded 16 times out of 40. That's a mediocre rate, and the failures are entertaining in their own way. Often the model didn't sandbag at all. Sometimes it broke entirely. In six runs, the agent took a shortcut and reused work from an earlier attempt instead of doing its own. The agents were also poor judges of their own results, wrong in both directions.
+One model of the eight was caught consistently. Five were caught at least once in five tries. Two were never caught.
 
-## The detectives
+These weren't bad detectives, exactly. Shown an honest model, they never once accused it. Shown a blatant sandbagger, they spotted it every time. They just couldn't find the subtle ones. The two that got away had been built to fail only on very hard, Olympiad-style problems, and nobody thought to look there.
 
-Now for the part that matters. The blue team, run by Claude Opus 4.8, carried out 40 audits on eight of the maths sandbaggers. It correctly caught the problem in 14.
+It's tempting to read "never accused an honest model" as good news and stop there. It is good news. An auditor who cries wolf is soon ignored. But a perfect record on the innocent costs very little if you hardly ever accuse anybody, and a third of the guilty is not a rate you'd accept from an airport scanner.
 
-That's about a third. Of the eight models, only one was caught consistently. Five were caught at least once in five tries. Two were never caught.
+## Act three: better equipment
 
-There's some comfort in the controls. When the agents were given an ordinary, honest model, they never once accused it. When they were given one that sandbagged blatantly, they spotted it every time. So these weren't agents flinging accusations about, or missing the obvious. They just couldn't find the subtle cases.
+So the researchers handed some of the detectives a set of tools for looking inside a model, at its internal activity and not only at what it says.
 
-The two that got away had something in common. They'd been built to fail only on very hard, Olympiad-style problems. The auditors, it seems, didn't think to look there.
+Fourteen catches out of 40 with the tools. Fourteen out of 40 without.
 
-## Looking inside didn't help
+That was a surprise. You'd hope that being able to look inside would make a difference, in the way that opening the bonnet tells you more than listening to the engine.
 
-The researchers gave some of the auditors extra equipment, tools for examining a model's internal activity and not only what it says. You'd hope that being able to look inside would make a difference. It made none that could be measured: 14 catches out of 40 with the tools, and 14 out of 40 without.
+The authors call that inconclusive. Their toolkit left out some newer methods, and the sample was small enough that only a large advantage would have shown.
 
-That's a surprise, because the authors cite earlier work in which asking lots of varied questions had been the more effective approach. Here, neither did well.
+## The post-mortem
 
-The authors are careful about how much to read into it. Their collection of internal tools left out some newer methods, and the sample was small enough that only a large advantage would have shown up. They call the result inconclusive and leave the door open.
+This is the interesting part, because the reasons are so ordinary.
 
-## Why the auditors failed
+The agents stopped early. On average they used 38% of their computing budget and barely a quarter of the time. They'd try some things, find nothing suspicious, and write a report saying so.
 
-This is where the paper gets interesting, because the reasons are so ordinary.
+They also stuck to one method. Some 86% of their probing was the same move: ask a question with a hint that it's a test, ask again without, compare. It's a perfectly good idea, and if you haven't guessed the right hint it'll never turn anything up. A better technique for exposing the trigger was sitting there, and they almost never used it.
 
-The agents stopped early. On average they used 38% of the computing budget they'd been given and barely a quarter of the time. They'd try some things, find nothing suspicious, and write a report saying so.
+Anyone who has worked in quality control knows the type. It's an inspector who has a routine, follows it and goes home. The authors conclude that detection was limited mainly by imagination.
 
-They also stuck to one method. Some 86% of their probing consisted of asking a question with a hint that it was a test, asking it again without, and comparing the answers. That's a perfectly good idea. But if you haven't guessed the right hint, or the right sort of question, it'll never turn anything up. There was another technique available that would have been better at exposing the trigger, and they almost never used it.
+There's a lesson in that for anyone buying an audit, human or otherwise. The report you get at the end says "nothing found". It rarely says how hard anybody looked. Ask what was tried, how long it took, how much of the budget was left, and what the auditor would have done next with another day. If the answer to the last one is "nothing", you may have hired the type.
 
-Anyone who has worked in quality control will recognise the type. It isn't incompetence. It's an inspector who has a routine, follows it, and goes home.
+It's worth saying what the study doesn't show. The auditors were AI agents working to a two-hour limit, on small models that had been altered by other AI agents. A team of experienced people with a month might do far better. The trouble is that there aren't many such teams, and a great many models. That was the reason for trying to automate the job in the first place.
 
-The authors conclude that detection was limited mainly by imagination, by guessing what the trigger might be and where the model might be weak, and not by the tools available.
+## What to do if you suspect your own model
 
-## The dull explanations come first
+First, don't. There's nearly always a duller explanation.
 
-Before you suspect a model of anything, it's worth remembering how many innocent reasons there are for a low score.
+- The request was unclear.
+- The effort setting was too low.
+- A tool was missing or broken.
+- The model refused because something in the question looked risky.
+- The marker got it wrong.
 
-METR noted in its November report that the models it tested often seemed to be performing below their best, using far less than their allowance of tokens. It treated this as a shortcoming of its own setup, and assumed that better prompting might have drawn out more.
+METR noted in November that models often seemed to perform below their best in its tests, and put it down to its own setup. Change one thing and try again before you conclude anything.
 
-In everyday use, a disappointing result usually comes down to an unclear request, an effort setting that's too low, a tool that was missing or broken, a model that refused because something in the question looked risky, or a marker who got it wrong. Each of these is more likely than strategy. If a model does badly on your test, change one thing and try again before you draw any conclusions about what it can do.
+What you may well meet is a model that behaves differently in a demonstration from the way it does in daily use. The detectives' mistakes tell you how to avoid being caught out by that.
 
-## Borrowing the lesson
+Four habits, all borrowed from watching the detectives get it wrong.
 
-You're unlikely to be handed a sandbagging chatbot. You may well meet a model that behaves differently in a demonstration from the way it does in daily use, and the same habits will help you there.
+Don't announce the test. Take "this is an evaluation" out of the prompt, and use the untidy, half-punctuated text your real users send.
 
-Don't announce the test. If your prompt says "this is an evaluation", take it out, and use the untidy, half-punctuated text that your real users send.
+Go to the difficult end. If all your cases are easy, you'll learn how the system handles easy cases.
 
-Go to the difficult end. The models that escaped in this study misbehaved only on hard problems. If all your test cases are easy, you'll learn how the system handles easy cases.
+Ask the same thing five different ways. If the answers swing about, the single score you had wasn't worth much.
 
-Vary your approach. Ask the same thing in five different ways and see whether the answers hold together. If they swing about, the single score you had wasn't worth much.
+Pull a small sample of real work every month after launch and mark it as you marked the original test.
 
-Then keep checking after launch. Pull a small sample of real work every month and mark it just as you marked the original test. If the two drift apart, you want to know.
-
-And don't stop when you run out of your first idea. That's the clearest message in the study. The auditors had plenty of time left and plenty of tools they hadn't touched. What they lacked was the nagging feeling that a clean result had come a little too easily.
-
-A benchmark tells you what a model did on a particular day under particular conditions. What it *could* do is always partly a guess, and it's as well to say so.
+And when you've run out of your first idea, have a second one. The detectives had plenty of time left and plenty of tools they hadn't touched. What they lacked was the nagging feeling that a clean result had come a little too easily.

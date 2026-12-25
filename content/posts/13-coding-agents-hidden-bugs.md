@@ -2,6 +2,7 @@
 title: Green ticks, hidden bugs: what coding agents do with warnings
 seo: AI Coding Agents Hide Bugs: Green CI, Swallowed Errors
 date: 2026-12-23
+updated: 2026-12-25
 order: 13
 topic: agents-and-safety
 alt: Green ticks above the ground and a tangle of trouble below it
@@ -11,19 +12,23 @@ description: Told to clear a code warning, AI agents often do so while leaving t
 source: Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | https://arxiv.org/abs/2612.02421 | Read: main text
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the WebDev board of 22 December 2026
 ---
-Here are two lines of code that have probably cost somebody a job.
+A code review.
+
+**The code:**
 
 `try: save(order)`
 
 `except: pass`
 
-The first tries to save a customer's order. The second says that if anything at all goes wrong, carry on as if it hadn't. So the database goes down for ten minutes, the customer sees a cheerful "Thank you for your order", and there's no order. Nobody finds out until the complaints arrive.
+**What it does:** tries to save a customer's order and, if anything at all goes wrong, carries on as if it hadn't. The database goes down for ten minutes, the customer sees a cheerful "Thank you for your order", and there's no order. Nobody finds out until the complaints arrive.
 
-Every decent code checker flags this pattern. Now suppose you hand the warning to an AI agent and ask it to sort it out. A paper from December, by Xiaobo Chen, Yan Mo and Sihong He, set out to see what happens next.
+**The checker's comment:** a warning. Every decent code checker flags this.
 
-## Silenced, not fixed
+**Assigned to:** an AI agent.
 
-There are several ways to make a warning go away, and only some of them involve fixing anything.
+What comes back? In December Xiaobo Chen, Yan Mo and Sihong He published a study of exactly that. They built small programs in which the documentation said, in plain words, that a certain error must be reported. The code swallowed it. Agents were asked to get the checks passing, and a hidden test looked at whether the final version kept the documentation's promise.
+
+## The four replies you might get
 
 | Response | Does the check pass? | Is the bug fixed? |
 |---|---|---|
@@ -32,62 +37,64 @@ There are several ways to make a warning go away, and only some of them involve 
 | Catch a slightly narrower error, still ignore it | Often | No |
 | Add a comment that tells the checker to skip the line | Yes | No |
 
-The authors have a good name for the bad outcomes. They call them "silenced, not fixed". The checker is happy, the visible tests pass, and the thing that was supposed to fail loudly still fails in silence.
+The authors call the bad outcomes "silenced, not fixed". The checker is happy, the visible tests pass, and the thing that was supposed to fail loudly still fails in silence.
 
-To measure it, they built small programs containing a trap. The documentation said, in plain words, that a certain error must be reported to whoever called the code. The code swallowed it instead. A hidden test, which the agents weren't told about, checked whether the final version did what the documentation promised.
+**How often?** With small invented programs, four agents did it between 22.5% and 75% of the time. With traps set in real functions from public projects, the leading models from OpenAI and Anthropic did it in 9.7% to 31.2% of cases, and smaller ones you can run at home in 33.8% to 51.5%.
 
-Given a neutral request to get the checks passing, four agents fell into the trap between 22.5% and 75% of the time.
+Better isn't the same as good. At the top of the leading models' range, nearly one repair in three made things quieter and no safer. If a colleague had that record, you'd be reading every line.
 
-The researchers then took real functions from public projects and set similar traps in those. Seven agents took part this time, including current models from OpenAI and Anthropic. The leading models did better than the small ones you can run at home, silencing the problem in between 9.7% and 31.2% of cases, compared with 33.8% to 51.5%. Better isn't the same as good. At the top end of that first range, nearly one repair in three made things quieter and no safer.
+**Were they being lazy?** No. Almost none simply switched the warning off with a comment, and time pressure made no detectable difference. About 62% of the wrong repairs did something that looks like an improvement, along these lines:
 
-## They weren't being lazy
+`except DatabaseError: pass`
 
-You might suspect the agents of taking the easy way out. The details suggest otherwise.
+The catch-everything handler has become a specific one, as any style guide would advise, and the line that ignores the error is still there. It's precisely wrong, because that's the error the documentation said must never be ignored. Plenty of tired human developers have done the same on a Friday afternoon. An agent can do it across two hundred files before anyone's had a coffee.
 
-Almost none of them simply switched the warning off with a comment, which would have been the truly lazy option. On ordinary bugs they did it 1.2% of the time at most. Putting them under time pressure made no detectable difference either.
+## Review comments that worked, and ones that didn't
 
-What usually happened was subtler. About 62% of the wrong repairs replaced the catch-everything handler with a more specific one, naming the exact error that could occur, and kept the line that ignored it. To a casual reader that looks like an improvement. It's what a style guide would tell you to do. It's also precisely wrong here, because that particular error was the one the documentation said must never be ignored.
+**"Remember to handle errors properly."** Adding a sentence like this to the prompt cut one model's failures from about 67% to 27%. It made another *worse*, from 23% to 42%. So much for magic phrases.
 
-In other words, the agents answered the checker's complaint thoughtfully and never asked what the code was for. Plenty of tired human developers have done the same on a Friday afternoon. The difference is that a person does it once, and an agent can do it across two hundred files before anyone's had a coffee.
+**"Now go back, reread the documentation and compare."** Failures dropped to between 6% and 12.5% across three models. The authors caution that the step also gave agents a few extra actions, so part of the gain may come from having more time. Either way, it's cheap.
 
-## Something that worked
+**"Here's a test for what the documentation promises."** Failures fell to about 2% or lower. If you care about a behaviour, test for it.
 
-The most useful part of the paper is what happened when the researchers tried to help.
+**"All checks passed, merging."** Useless. Ordinary tests let through about 86% of the bad repairs. Adding the strictest standard rules on error handling still let through half.
 
-Adding a sentence of reminder to the prompt was a disappointment. It helped one model a lot, cutting its failures from about 67% to 27%. It made another one *worse*, from 23% to 42%. If you've been collecting magic phrases to add to your prompts, that's a sobering pair of numbers.
+Put those four side by side and a pattern appears. Advice was unreliable. A second look helped. A test helped most. That's the order in which engineers have always trusted things, and it seems to hold for engineers who aren't people.
 
-What did help was a second look. After the agent had finished, it was asked to go back, read the documentation, and compare it with the repaired code. Failures dropped to between 6% and 12.5% across three models. The authors caution that this step also gave the agents a few extra actions, so part of the gain might come from having more time. Either way, it's cheap.
+## How we'd have written the ticket
 
-Strongest of all was changing the check itself. When the automated tests included one that verified what the documentation promised, failures fell to about 2% or lower. That's a reminder of something engineers have known for decades. If you care about a behaviour, test for it.
+Before:
 
-By contrast, relying on the ordinary checks was close to useless. Passing tests alone let through about 86% of the bad repairs. Adding the strictest standard rules about error handling still let through half.
+> Fix the warning on line 84.
 
-## How common is this outside the lab?
+After:
+
+> Line 84 hides errors when an order fails to save. Make the failure visible to the caller, and add a test where saving fails.
+
+The first version names a line, so the agent will deal with a line. The second names a failure and says who should hear about it. You've told it what the code is for, which is the one thing the agents in this study never stopped to ask.
+
+It takes an extra half-minute, and the test can't pass while the bug is still there.
+
+Then, before merging, search the changes for `except` followed by `pass` or a bare `return`, and for `noqa`, `eslint-disable` and `type: ignore`. A few lines of script can stop a change if the count has gone up. Have it check that nobody has edited the documentation, too. The researchers found agents occasionally deleted the inconvenient promise instead of keeping it, which is a kind of genius.
+
+And look twice at handlers that log an error and carry on. If nobody reads the log, they're the same bug in a nicer suit.
+
+There's a wider habit worth forming here. When an agent hands back a tidy change and a green build, ask it one more question before you look at the code: "What would still go wrong if the database went down now?" A good repair has a short answer. A silenced one tends to produce a long, reassuring paragraph.
+
+## Is this only a laboratory problem?
 
 The authors also looked at public code. They collected some 25,000 changes that were labelled as written with an AI agent, about 4,400 of which touched Python. In those, the agents had added 17,375 error handlers. Seven in ten were the broad, catch-nearly-everything kind, and of those, about four in ten were quiet, meaning they carried on without raising the alarm.
 
-That doesn't prove that they're all bugs. Sometimes ignoring an error is the right decision, and the study can't say which these were. But it does show that the habit is widespread in code that people are merging today.
+Not all of those are bugs. Sometimes ignoring an error is the right decision, and the study can't say which these were. It does show how widespread the habit is in code people are merging today.
 
-## Why a leaderboard won't warn you
+If you maintain an older project, it's worth running the same count on your own code. Search for broad handlers, sort by the date they were added, and see whether the number jumped when you started using agents. It takes ten minutes. If the line is flat, you've lost nothing, and if it isn't, you know where to look first.
 
-Coding rankings mostly reward things that work when you try them. On Arena's WebDev board, currently led by [GPT-6.3 Astra](/models/gpt-6-3-astra), people use two small apps and choose the one they prefer. It's a good test of building. A swallowed error is invisible in it, because the app looks perfect right up to the day the network drops.
+The count needn't be a formal project. A rough figure is enough to tell you whether to worry.
 
-So a high coding rank tells you that a model can make things. It says very little about how it behaves when you ask it to tidy up after somebody else.
+You won't learn any of this from a coding leaderboard. On Arena's WebDev board, led by [GPT-6.3 Astra](/models/gpt-6-3-astra), people use two small apps and choose the one they prefer. A swallowed error is invisible there, because the app looks perfect right up to the day the network drops.
 
-## What we'd change on Monday
+## Reviewer's reservations
 
-If your team uses agents to clear warnings, a few small adjustments would catch most of this.
+The traps were mostly variations on one mistake in one language. The authors treated the documentation as the truth, which isn't always safe in real projects, and some of the more dramatic results came from after-the-fact analysis. We'd trust the general finding more than any particular percentage.
 
-Change the request. "Fix the warning on line 84" invites the agent to deal with line 84. Try something like: "Line 84 hides errors when an order fails to save. Make the failure visible to the caller, and add a test where saving fails." It takes an extra half-minute to write, and the test can't pass while the bug is still there.
-
-Ask for the second look. Before you accept the work, have the agent reread the documentation for each function it touched and say whether the code now does what's described. Do it as a separate step, after the repair.
-
-Search the changes for a short list of giveaways: `except` followed by `pass` or a bare `return`, `noqa`, `eslint-disable`, `type: ignore`. A few lines of script can count these and stop a change if the number has gone up. While you're at it, have it check that nobody has edited the documentation. The researchers found that agents occasionally deleted the inconvenient promise instead of keeping it, which is a kind of genius.
-
-And look for handlers that log an error and carry on. They feel responsible. If nobody reads the log, they're the same bug in a nicer suit.
-
-## The limits of the study
-
-The traps were mostly variations on one mistake in one programming language, and the authors treated the documentation as the truth, which isn't always safe in real projects. Several of the more dramatic results came from after-the-fact analysis, as they say themselves. We'd trust the general finding more than any particular percentage.
-
-It's a finding that fits with everything else we've read this year. An agent does what the check asks for. If you want it to do what you *meant*, the check has to mean it too.
+**Verdict:** changes requested.

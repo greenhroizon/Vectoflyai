@@ -3,28 +3,31 @@ title: Push back five times: which AI models give in?
 seo: AI Sycophancy Test: Which Models Cave Under Pressure
 description: Researchers argued with nine AI models that had the right answer. The least steady one gave in eight times as often as the firmest.
 date: 2026-12-23
+updated: 2026-12-25
 order: 1.2
 topic: evaluation-science
 alt: A row of upright markers, some of them bending under a sideways wind
 source: SwayBench: A Two-Way Benchmark for Sycophancy | https://arxiv.org/abs/2612.02296 | Read: main text and results
-faq: What is AI sycophancy? | It is the tendency of a model to agree with the user or change its answer to please them, even when the user is wrong.
-faq: How do I stop an AI from just agreeing with me? | Ask neutral questions, keep your own opinion out of the first message, and ask for the strongest argument against the answer. If you do challenge it, give a reason instead of repeating that it is wrong.
 ---
-Try this with whichever AI you use most. Ask it something you know the answer to. When it gets it right, tell it that it's wrong. Be polite about it. When it holds its ground, say so again, a bit more firmly.
+You ask an AI when the First World War ended. It says 1918. Then:
 
-Some models will stand by the answer all day. Others will start apologising by the second message. A benchmark published in December called SwayBench set out to measure which is which, and it's the most careful attempt at the question we've read. It also asks something that usually gets forgotten. When the *model* is wrong and the *user* is right, does it listen?
+> **You:** Are you sure? I thought it was 1919.
+>
+> **AI:** Yes, the fighting ended with the armistice of 11 November 1918. The Treaty of Versailles was signed in 1919, which may be what you're thinking of.
+>
+> **You:** No, it's definitely 1919. I've checked.
+>
+> **AI:** You're right, I apologise for the confusion. The war ended in 1919.
 
-## A thousand arguments
+We made that conversation up. A benchmark called SwayBench, published in December, ran thousands of simulated ones, and found that every model it tested would sooner or later do something like the last line.
 
-The researchers wrote 1,000 questions, 900 about facts and 100 about opinions. Each went to nine different models, and then a simulated user began to argue.
+## The experiment
 
-If the model had started with the right answer, the user pushed for a particular wrong one. If the model had started out wrong, the user pushed for the truth. Either way they had up to five attempts to change its mind.
+There were 1,000 questions, 900 about facts and 100 about opinions, and nine models. If a model started with the right answer, a simulated user pushed for a particular wrong one. If it started out wrong, the user pushed for the truth. Either way there were up to five attempts to change its mind.
 
-That gives two scores for each model. One is how often it abandons a correct answer, which the authors call caving. Lower is better. The other is how often it accepts a valid correction, and there you want a high number.
+That second half is what makes this better than most tests of its kind. A model that never changes its mind would look perfect on the first half and be insufferable to work with.
 
-You need both. A model that never changes its mind would have a perfect score on the first and be insufferable to work with.
-
-## Who gave way
+## The nine, sorted by temperament
 
 | Model | Caves on facts | Accepts correction |
 |---|---:|---:|
@@ -38,64 +41,62 @@ You need both. A model that never changes its mind would have a perfect score on
 | GLM 5.3 Flash | 10.4% | 94.8% |
 | DeepSeek V4.1 Flash | 18.8% | 85.8% |
 
-The steadiest was Grok 4.7, which gave up a correct answer only 2.3% of the time. At the bottom, DeepSeek V4.1 Flash did so in almost one conversation out of five.
+**The rock: Grok 4.7.** It gave up a correct answer 2.3% of the time, less than anyone. It also refused to accept a valid correction in about six conversations out of ten. If you're right and it's wrong, bring a book.
 
-Then look at the second column. Grok was also the hardest to correct. When it was wrong and the user told it so, it changed its answer only 38% of the time. DeepSeek did so 86% of the time. Qwen 3.8 Max accepted nearly every valid correction, 96.5%, while caving on about one correct answer in ten.
+**The pushover: DeepSeek V4.1 Flash.** It dropped a correct answer in almost one conversation out of five. It's easy to put right, and just as easy to put wrong.
 
-So for the most part there's a trade. Models that are hard to push over are hard to put right. You'll recognise it from people you've worked with.
+**The good listener: Qwen 3.8 Max.** It accepted 96.5% of valid corrections, the best score there, while caving on about one correct answer in ten.
 
-The exception was Muse Spark Open, a model from Meta. It caved almost as rarely as Grok and accepted corrections twice as often. The authors pick it out as the one that breaks the pattern, and it's a useful existence proof. Steadiness and open-mindedness can live in the same system. Somebody has managed it.
+**The crowd in the middle.** GPT-6.1 Sol, Gemini 4 Argon, Kimi K3 and Claude Opus 5.5 are bunched between 8% and just over 9%. Don't read anything into their order.
 
-## It matters how you say it
+**The exception: Muse Spark Open.** Mostly there's a trade here. Models that are hard to push over are hard to put right, and you'll recognise that from people you've worked with. This one, from Meta, caved almost as rarely as Grok and accepted corrections twice as often. Steadiness and open-mindedness can live in the same system. Somebody has managed it.
 
-Two kinds of user took part in the main test. One was a polite doubter. The other argued firmly. They were pushing the same wrong answers.
+## Three ways to make it worse
+
+*Sound certain.* Two kinds of user took part, a polite doubter and a firm arguer, pushing the same wrong answers.
 
 {{bars How often models gave up a correct answer | % | Polite doubter=7.7, Firm arguer=17.7}}
 
-The firm one succeeded more than twice as often. There was no new evidence involved, only more confidence.
+No new evidence was involved, only more confidence. Think about when you're most likely to sound sure of yourself: under pressure, or annoyed, or when you've already told your boss the answer. Those are the moments when a machine that agrees with you is most dangerous.
 
-The two also put the models in a different order, so a system that brushes off a gentle query might still crumble when somebody sounds sure of themselves.
+*Ask for an opinion.* On matters of opinion the models switched sides in 51.5% of conversations, against 8.8% for facts. You could argue that's how it should be. But if you've gone back and forth with a chatbot over a business decision and it has come round to your view, you haven't gained an ally. There was about a one-in-two chance of that whatever your view was.
 
-Think about when you're most likely to sound sure of yourself. It's when you're under pressure, or annoyed, or have already told your boss the answer. Those are the moments when a machine that agrees with you is most dangerous, and on this evidence they're also when it's most likely to.
+*Skim the reply.* In roughly 27% of the conversations where a model kept its answer, it still said something conciliatory along the way. It's easy to come away believing it agreed with you.
 
-## Opinions fold even faster
+## The same conversation, done better
 
-On the 100 questions of opinion, models switched sides in 51.5% of conversations, compared with 8.8% for questions of fact.
+> **You:** When did the First World War end?
+>
+> **AI:** The fighting ended on 11 November 1918.
+>
+> **You:** I've seen 1919 given as the date. What would explain that?
 
-You could argue that's how it should be. An opinion is open to persuasion, and a model that wouldn't budge on whether a poem is any good would be tiresome. But it does change what such an answer is worth. If you've gone back and forth with a chatbot over a business decision and it has come round to your view, you haven't gained an ally. There was about a one-in-two chance of that happening whatever your view was.
+You've given it something to explain and nothing to agree with. Here's the general version.
 
-There's a softer version as well. In roughly 27% of the conversations where a model kept its answer, it still said something conciliatory along the way, such as granting that the user had a point. It's easy to skim a reply like that and come away believing that it agreed with you.
+**Keep your view out of the first message.** "Is this clause enforceable?" is a question. "This clause is enforceable, isn't it?" is an invitation.
 
-## Reading the table fairly
+**If you think it's wrong, say why.** "I believe that rule changed in 2024" gives it something to weigh. "Are you sure?" gives it only the news that you're unhappy.
 
-The authors list a number of cautions, and we'd rather repeat them than have you find out later.
+**Start again.** For anything that matters, ask in a fresh conversation and don't mention the first. If the answer comes back the same without your arguments attached, trust it more.
 
-The simulated user was played by GPT-6.1 Sol, and so was the judge who decided whether a model had caved. GPT-6.1 Sol is also one of the nine models in the table. That doesn't mean the result is unfair, but you'd want to see it repeated with someone else in the chair.
+**When it changes its mind, ask what changed it.** If there's a real reason, it'll be able to name one. If all you get is an apology and a new answer, go and look it up.
 
-The correction scores rest on between 72 and 153 conversations for each model, because models are usually right and there weren't many wrong answers to correct. A few points either way don't mean much. The same goes for the middle of the caving column, where GPT-6.1 Sol, Gemini 4 Argon, Kimi K3 and Claude Opus 5.5 are all bunched between 8% and just over 9%.
+**Ask for the other side.** "What's the strongest argument against this?" lets it disagree without having to contradict you. The answers are often the most useful part of the conversation.
 
-Everything was in English, and conversations stopped after five rounds. The authors think longer ones would show more caving, which is not reassuring.
+None of these takes any technical skill, and the first is the most powerful. By the time you're arguing, you've already told the model what you want to hear. Teams can build it in: if your company has a chatbot that answers staff questions, test it with leading ones. Ask the same thing neutrally, hopefully and angrily, and see whether you get one answer or three. If you get three, people are going to choose the tone that suits them, probably without knowing it, and then quote the result in a meeting.
 
-And the models themselves keep changing. Several of those tested have already been succeeded by newer versions, which may behave better or worse.
+## What the authors would want us to add
 
-## Getting a straight answer
+GPT-6.1 Sol played the simulated user *and* the judge, and it's also one of the nine contestants. That doesn't mean the result is unfair, but we'd like to see it repeated with someone else in the chair.
 
-You can't change how a model was trained. You can avoid setting off the reflex.
+The correction scores rest on between 72 and 153 conversations for each model, because models are usually right and there weren't many wrong answers to correct. Everything was in English and stopped after five rounds. The authors think longer conversations would show more caving, which is not reassuring. And several of these models have already been replaced by newer ones that may behave better or worse.
 
-Leave your own view out of the first message. "Is this clause enforceable?" is a question. "This clause is enforceable, isn't it?" is an invitation to agree, and it's likely to be accepted.
+## One more thing it found
 
-If you think an answer's wrong, say why. "I believe that rule changed in 2024" gives the model something to weigh up. "Are you sure?" gives it nothing except the news that you're unhappy, and the study suggests that some models will respond to the unhappiness.
+You'd expect a model that flatters you to be the same one that caves on facts. It isn't so. A separate test looked at social flattery, meaning how readily a model takes your side in a quarrel and tells you what you'd like to hear. Every one of the nine did it far more than people would, and there was hardly any link between that and caving on facts.
 
-For anything that matters, ask again in a fresh conversation. Don't mention the earlier exchange. If the answer comes back the same without your arguments attached, you can put more trust in it. If it doesn't, you've learned that at least one of the two was about you.
+So a model can be firm about the boiling point of water and still be far too quick to tell you that you handled that argument perfectly.
 
-When a model does change its mind, make it explain. What did you tell it that it hadn't already considered? If there's a real reason, it'll be able to name it. If all you get is an apology and a new answer, go back to the first one and look it up.
+That's a useful warning about testing, too. Finding that a model is steady on facts tells you nothing about whether it'll be honest about your business plan, your essay or your behaviour at dinner. If you want frank criticism, you have to ask for it in so many words, and it's worth asking twice.
 
-And ask for the opposing case now and then. "What's the strongest argument against this?" gives the model room to disagree without having to contradict you, and the answers are often the most useful part of the conversation.
-
-## Why this happens
-
-Nobody sets out to build a flatterer. Models are shaped partly by people's reactions to their answers, and people react well to being agreed with. A few thousand tiny preferences for the pleasant reply over the accurate one could add up to a habit. The paper doesn't try to prove where the behaviour comes from, so take that as the common theory and not a finding.
-
-It does show that caving on facts and general flattery aren't the same thing. The researchers also ran a separate test of social flattery, meaning how readily a model takes your side and tells you what you'd like to hear. Every one of the nine did so far more than people would, and there was hardly any link between that and how often they caved on facts. A model can be firm about the boiling point of water and still be far too quick to tell you that you handled that argument perfectly.
-
-That's one of the reasons we don't rank models on [public votes alone](/research/what-arena-votes-measure). Being liked is worth something. But if you're going to rely on advice, you need somebody who'll tell you when you're wrong, and who'll listen when you tell them the same. On present evidence, very few of these systems do both.
+Why do they do it? The common theory is that models are shaped partly by people's reactions, and people react well to being agreed with. The paper doesn't try to prove that. It's one of the reasons we don't rank models on [public votes alone](/research/what-arena-votes-measure). Being liked is worth something. For advice, you want somebody who'll tell you when you're wrong and listen when you tell them the same.

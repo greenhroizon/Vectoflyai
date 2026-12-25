@@ -3,6 +3,7 @@ title: How to read an AI paper in 20 minutes without being fooled
 seo: How to Read an AI Research Paper: A 20-Minute Method
 description: You do not need the maths to judge most AI papers. You need to know which five things to check and in what order.
 date: 2026-12-23
+updated: 2026-12-25
 order: 20
 topic: guides
 alt: A page of text under a magnifying circle
@@ -13,47 +14,47 @@ source: When Budget Forcing Fails | https://arxiv.org/abs/2612.02436 | Read in f
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; used as an example
 source: Image Robustness Does Not Imply Video Robustness | https://arxiv.org/abs/2612.02350 | We worked from a published summary of this paper
 ---
-Every few days a claim about AI goes round that's supposed to change everything, and at the bottom of the thread there's a link to a paper. Hardly anyone clicks it. That's understandable. Research papers look as though they were written to keep people out.
+Let's read one together. The paper is *When Budget Forcing Fails*, by Luis Leal, from December. You don't need the maths. Set a timer for twenty minutes.
 
-But you don't need the mathematics to judge most of them. You need to know where to look, and in what order. With some practice, twenty minutes is enough to tell a solid result from a lucky one, or from a decent result that somebody else has blown out of proportion.
+## Minutes 0 to 4: what's the claim?
 
-We go through a lot of papers for this site, and the method below is roughly the one we've settled on. It's built around the places where things most often go wrong.
+Read the title, the abstract and the last paragraph of the introduction. Close the file and fill in the blanks: "They compared ___ with ___ on ___ and found ___."
 
-## Start by finding the claim
+Ours came out as: *he compared a model left alone with the same model forced to keep thinking, on 150 maths problems, and found almost no difference.*
 
-Read the title, the abstract and the last paragraph of the introduction. Then close the file and try to complete this sentence: "They compared ___ with ___ on ___ and found ___."
-
-If you can fill in all four blanks, you know what you're looking at. If you can't, go back. Sometimes the paper isn't reporting a result at all. It might be proposing an idea, or a way of organising other people's ideas. There's nothing wrong with that, but it shouldn't be quoted as evidence.
+If you can't fill in all four, go back. Some papers aren't reporting a result at all. They're proposing an idea, which is fine, but it shouldn't be quoted as evidence.
 
 Do this before you read any commentary. Once somebody has told you what a paper shows, it's hard to see anything else in it.
 
-## Go straight to the main table
+It's surprising how often the blanks give the game away. "They compared their new method with *nothing*" is a common one. So is "on *a test they wrote themselves*". Neither is a reason to throw the paper out. Both are things you'd want to know before you repeated its headline to anybody.
 
-Skip the methods for now. Almost every paper has one table or chart that carries the argument, and it's usually about halfway through.
+## Minutes 4 to 9: the main table
 
-Look at what the new method is being compared with. Beating something from two years ago is easy. You want to see a recent, strong rival that was given a fair chance.
+Skip the methods. Nearly every paper has one table that carries the argument.
 
-Look at the size of the improvement. A lot of papers report gains of one or two points, which may or may not mean anything, as we'll come to.
+Leal's shows a gain of two-thirds of a point from forcing. The earlier work he's checking had reported 6.7 points for the same trick. That's a big enough disagreement to make the rest worth reading.
 
-And read the rows that *aren't* in bold. Authors put the wins in bold type so your eye goes there. If a method wins on two tests out of nine, the table will tell you, even if the abstract doesn't mention it.
+In any paper, ask three things of this table. Is the new method being compared with a recent, strong rival? How big is the improvement? And what's in the rows that *aren't* bold? Authors put the wins in bold so your eye goes there.
 
-## Look for the wobble
+Here, the comparison is as fair as it gets, because it's the same model on the same questions with one thing changed. When a paper compares two different systems, look for that same discipline. If one side got more time, more attempts or a better prompt, the table is telling you about those as well.
 
-This is the step that catches the most, and the one that even careful readers tend to skip.
+## Minutes 9 to 13: the wobble
 
-AI results vary. Run the same model twice on the same questions and you'll often get slightly different scores. A good paper tells you how much they move, through repeated runs, error bars or a confidence interval. Many papers don't bother. An audit of research on AI security defences found that only about a quarter reported repeating their experiments.
+Run the same model twice and you'll often get slightly different scores. A good paper tells you how much they move. Many don't bother: an audit of research on AI security defences found that only about a quarter reported repeating their experiments.
 
-Here's a case that shows why it matters. A technique called budget forcing, which involves nudging a model to keep thinking, was reported to raise scores on a maths test by 6.7 points. It was widely taken up. In December a researcher named Luis Leal went back to the original files. The test had 30 problems. The 6.7 points came from two extra problems solved.
+This is where Leal's paper earns its keep. He repeated everything four times, and the margin around his two-thirds of a point included zero. Then he opened the files from the original study. It had used 30 problems. The celebrated 6.7 points were two extra problems solved.
 
-He then ran his own version with 150 problems and four repeats, and the gain shrank to two-thirds of a point, with a margin that included zero. He also worked out how often a 30-problem test would show a gain that large even if the true benefit were only two-thirds of a point. With the two versions run separately, it'd happen more than one time in five.
+He also worked out how often a 30-problem test would show a gain that large even if the true benefit were tiny. With the two versions run separately, it'd happen more than one time in five.
 
-Nobody had done anything dishonest. They'd run a small test, got a pleasing number and published it. So when you see a small improvement on a small test with no error bars, read "improves by" as "might improve by, if we're lucky".
+Nobody had done anything dishonest. They'd run a small test, got a pleasing number and published it. When you see a small improvement on a small test with no error bars, read "improves by" as "might improve by, if we're lucky".
 
-When a paper *does* give you a range, carry it with you. METR's estimate that one model can handle 40-hour tasks came with an interval from 13 hours to 2,645. If you repeat the first figure without the second, you're saying something the authors didn't.
+You don't have to do that sum yourself to use the idea. Multiply the gain by the number of questions and ask how many extra right answers it comes to. A three-point gain on 200 questions is six answers. If you wouldn't bet your own money on six answers, don't bet your company's on the three points.
 
-## Ask whether the test matches the claim
+## Minutes 13 to 16: does the test match the claim?
 
-Plenty of overselling happens after the paper is published, and it's often done by people other than the authors. The trick is a quiet swap, in which the thing that was measured is replaced by something more exciting.
+Leal tested maths, on models you can download. So his paper can't tell you what happens inside a commercial model with an effort dial, and he doesn't say it can.
+
+Other people aren't always so careful. Watch for the quiet swap:
 
 | What was measured | What gets claimed |
 |---|---|
@@ -62,40 +63,34 @@ Plenty of overselling happens after the paper is published, and it's often done 
 | Blocks a fixed list of attacks | "Secure" |
 | Preferred by voters | "More accurate" |
 
-None of the statements on the right follows from the one on its left. Answering multiple-choice questions about medicine isn't treating patients. Blocking a list of known attacks isn't being secure.
+None of the statements on the right follows from the one on its left.
 
-It can be subtle. A December paper from computer vision looked at models that cope well with damaged photographs, the blurred and noisy sort. You'd assume that they'd cope well with damaged video, since video is just a lot of photographs. The researchers found that the ranking on one didn't consistently hold for the other. Anyone who had used the photo test to choose a model for video would have been relying on an assumption that nobody had checked.
+It can be subtle. Another December paper looked at models that cope well with damaged photographs. You'd assume they'd cope with damaged video. The ranking on one didn't consistently hold for the other.
 
-Whenever a sentence moves from one setting to another, stop and look for the evidence that connects them.
+Whenever a sentence moves from one setting to another, from photographs to video, from exam to workplace, from last year's model to this year's, stop and look for the evidence that connects them. Often there isn't any, and the author of the paper would be the first to say so.
 
-## Read the limitations properly
+## Minutes 16 to 18: the limitations
 
-There's usually a section near the end headed "Limitations", and it's often the most honest part of the paper. The good ones tell you just where the work is thin.
+Find the section with that name. It's often the most honest part.
 
-The security audit we mentioned is a model of this. Its authors used AI to help categorise papers, and they report that when one of them did two papers by hand, the result matched the AI's suggestions on only 22 of 48 points. They could easily have left that out. Including it lets you weigh everything else properly, and it made us trust them more.
+Leal says he couldn't fully reproduce the original study's starting score, which is an awkward thing to admit when you're criticising it. We trusted him more for it. Be wary of a paper with no such section, or one that lists only flattering problems, such as not having had enough computers.
 
-Be wary of a paper with no such section, or one that lists only flattering problems, such as not having had enough computers.
+Another good example is the security audit mentioned earlier. Its authors used AI to help sort papers into categories, and they report that when one of them did two papers by hand, the result matched the AI's suggestions on only 22 of 48 points. They could easily have left that out.
 
-## Check the who and the when
+## Minutes 18 to 20: who, when, and one sentence
 
-Spend your last minute on context.
+Who did the work, and who paid? Which versions of the models? Can anyone repeat it? Has it been reviewed? Most of what circulates is a preprint, posted before any formal scrutiny. That makes it early. It doesn't make it wrong.
 
-Who did the work, and who paid? A company testing its own product might be entirely right. You'd still like to see somebody else confirm it.
+Then write down the claim in words you'd stand behind in front of someone who has read the paper. Ours:
 
-Which versions of the models were used? This field moves so quickly that a finding about models from early last year may be of historical interest only.
+> On one maths test and one model, forcing extra thinking made little difference, and an earlier claim of a large gain rested on two problems.
 
-Can anyone repeat it? Published code and data are a good sign, because they show the authors expected to be checked.
+It won't travel as far as the original headline did. You won't have to take it back, either.
 
-And has it been reviewed? Most of what circulates is a preprint, posted online by the authors before any formal scrutiny. That makes it early. It doesn't make it wrong, and in a field this quick, waiting for formal review would mean always being a year behind.
+## Can't I just ask an AI for a summary?
 
-## Finish with a sentence you'd defend
+As a first pass, yes. We do. Just know that a summary tends to keep the finding and lose the conditions. "Slower in 33 of 37 cases" is an accurate line about [another paper we covered](/research/speculative-decoding-mixture-of-experts). What a summary may not tell you is that those were 37 prompts on one laptop and not 37 different machines.
 
-Write down the claim in words you'd be willing to stand behind in front of someone who has read the paper. For the budget forcing study, ours would be something like: "On one maths test and one model, forcing extra thinking made little difference, and an earlier claim of a large gain rested on two problems."
+Ranges go the same way. METR's estimate that a model can handle 40-hour tasks came with an interval [from 13 hours to 2,645](/research/metr-40-hour-time-horizon). If you repeat the first figure without the second, you're saying something the authors didn't.
 
-It won't travel as far as the original headline did. It has the advantage that you won't have to take it back.
-
-## A word about summaries
-
-It's natural to ask an AI to summarise a paper, and we do it ourselves as a first pass. Just know what you're getting. A summary tends to keep the finding and lose the conditions. "Slower in 33 of 37 cases" is accurate. What a summary may not tell you is that those cases were 37 prompts on one laptop and not 37 different machines. It's an easy mistake to make, and it changes what the finding means.
-
-So use the summary to decide whether a paper deserves your twenty minutes. If you're going to repeat a number, to a colleague, a client or the public, find it in the original first and read the paragraph around it. It's dull work, and nobody will thank you for it. It's also the difference between passing on research and passing on a rumour.
+So use the summary to decide whether a paper deserves your twenty minutes. If you're going to repeat a number to anybody, find it in the original first and read the paragraph around it.

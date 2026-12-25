@@ -11,16 +11,14 @@ source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the A
 source: Arena Text leaderboard | https://arena.ai/leaderboard/text | Vote total, from a copy dated 22 November 2026
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Read 23 December 2026
 source: SwayBench paper | https://arxiv.org/abs/2612.02296 | We worked from a published summary of this paper
-faq: Is LMArena the same as Arena? | Yes. LMArena now uses the name Arena, and its old leaderboard address forwards to arena.ai.
-faq: What does a 100-point Arena lead mean? | If the board follows the usual Elo scale, a 100-point lead means the higher model would be preferred in roughly 64 out of 100 decisive matchups.
 ---
-The idea behind Arena is so simple that it's hard to believe nobody made it sooner. You type a question. Two answers appear side by side, with no names attached. You click the one you prefer, and only then does the site tell you which models you were judging.
+Six things people say about Arena. We've marked each one.
 
-Do that with enough people and you get something no laboratory can produce, a running tally of what the public likes. By late November, Arena's text board alone had collected more than 9.2 million votes. You can't buy that, and with names hidden you can't easily nudge it either.
+If you haven't used it: you type a question, two answers appear with no names attached, you click the one you prefer, and only then are you told which models you were judging. By late November the text board alone had more than 9.2 million votes.
 
-You can, however, misread it. A high Arena score gets quoted as though it meant "smartest", and it doesn't mean that. It's worth being precise about what it does mean, because the difference can cost you.
+## "The top model on Arena is the smartest"
 
-## A tie that isn't
+**False.** It's the best liked.
 
 | Place | Model | Arena Text | Intelligence Index |
 |---|---|---:|---:|
@@ -35,58 +33,62 @@ You can, however, misread it. A high Arena score gets quoted as though it meant 
 | 8 | Claude Opus 4.6 | 1,503 | not listed |
 | 10 | Claude Fable 5.1 | 1,501 | not listed |
 
-Find the two models sharing fourth place. [Gemini 4 Neon](/models/gemini-4-neon) and [Muse Wonder](/models/muse-wonder) both have 1,514. As far as Arena's voters are concerned they're equals.
+Find the two models in fourth place. [Gemini 4 Neon](/models/gemini-4-neon) and [Muse Wonder](/models/muse-wonder) both have 1,514. On hard tasks with checked answers, one scores 59 and the other 40.
 
-Now look at the last column. On the Intelligence Index, which tests models on hard tasks and checks the results, Neon has 59 and Wonder has 40. That's a 19-point gap, about the distance between a current flagship and a decent budget model.
+Both results are right. Think about what people type into a chat box: a birthday message, a recipe without eggs, a better way to phrase an email. Any of the top thirty models can do these. When two answers are both fine, you choose the clearer or friendlier one, and Wonder is evidently good at that.
 
-How can both be right? Think about what people actually type into a chat box. They ask for a birthday message, a recipe without eggs, an explanation of compound interest, a better way to phrase an email. Any of the top thirty models can do these well. When two answers are both correct, you choose on other grounds: which is clearer, which is friendlier, which is laid out so you can find the bit you wanted. Wonder is evidently very good at all of that.
+If you asked both something only a specialist could answer, the gap would open up. But most voters aren't specialists, and if they were, they wouldn't be asking.
 
-Ask both models something only a specialist could answer and the gap would open up. But most voters aren't specialists, and if they were, they wouldn't be asking.
+None of this is a flaw in Arena. It set out to record what the public likes, and it does that better than anybody else. You can't buy nine million votes, and with the names hidden you can't easily nudge them. The mistake comes later, when somebody writes "best" and means "favourite".
 
-## The problem with asking the person who asked
+## "Voters would notice if an answer was wrong"
 
-This is the real weakness of preference voting. The person judging the answer is, by definition, someone who didn't know it.
+**Mostly false**, and it's nobody's fault. The person judging is, by definition, someone who didn't know the answer.
 
 If I ask when a particular treaty was signed and one model says 1713 while the other hedges between two dates, I'm likely to vote for confidence. I have no idea whether 1713 is right. The hedge might have been the better answer, reflecting a real dispute among historians. It still loses.
 
-None of this means voters are foolish. They're doing what they were asked, which is to say what they liked. It's the rest of us who turn "liked" into "correct" when we quote the score.
+You can see how that plays out in practice. A model that says "I'm not certain" loses votes it deserved to win, and one that sounds sure of itself collects votes it didn't earn. None of this makes the voters foolish. They're doing what they were asked, which is to say what they liked.
 
-There's a related worry about flattery. Being agreed with is pleasant, so a system tuned to win votes has a standing incentive to agree. A December study called SwayBench found every model it tested was willing to drop a correct answer at least occasionally if a user pushed back hard enough. We've covered [those results in detail](/research/ai-sycophancy-swaybench). We don't know how much Arena's votes contribute to that behaviour, if at all. It's a reason for caution about training towards popularity, and no more than that.
+If you want to know which models are honest about the limits of their knowledge, you need [a different kind of test](/research/ai-hallucination-knowledge-vs-honesty) altogether.
 
-## How much is a point worth?
+## "A 20-point lead is a big deal"
 
-Arena's numbers work like chess ratings, so what matters is the difference between two scores. On the usual scale, a lead of 100 points means the stronger side would be preferred in about 64 out of 100 decided contests.
+**Usually false.** Arena scores work like chess ratings. On the usual scale, 100 points means the stronger side is preferred in about 64 of 100 decided contests.
 
-That gives you a way to judge the gaps in the table. Second place and tenth place are 27 points apart. Run the sum and it comes out at roughly 54 to 46. If you were shown answers from both models all day, you'd have trouble saying which was which. People have written excited posts about moves smaller than that.
+Second and tenth place in that table are 27 points apart, which comes out at roughly 54 to 46. If you were shown answers from both all day, you'd struggle to say which was which. People have written excited posts about moves smaller than that.
 
-[GPT-6.3 Astra](/models/gpt-6-3-astra) at the top is a slightly different matter. Its lead over Gemini 4 Carbon is 24 points, nearly as much as separates the next nine models from each other. It's a modest edge in any single comparison, but it's a clear one.
+[GPT-6.3 Astra](/models/gpt-6-3-astra) is a partial exception. Its 24-point lead over second place is nearly as much as separates the next nine models. It's a modest edge in any one comparison, and a clear one.
 
-## The board we'd look at first
+A quick way to use this: if two models are within ten or fifteen points, call it a draw and choose on something else. If the gap is fifty, most people would notice it over an afternoon. At a hundred, you'd notice fairly quickly.
 
-Arena runs several boards, and for our money the most informative is WebDev. Here, two models are given the same brief and each builds a small web app. You get to use both. You click the buttons, resize the window, try to break the form.
+## "Votes are useless for serious work"
 
-That solves much of the problem we've been describing. You may not know whether 1713 is the right date, but you can certainly tell when a menu doesn't open. Correctness becomes something an ordinary person can see.
+**False**, if you pick the right board. On WebDev, two models build the same small app and you get to use both. You click the buttons, resize the window, try to break the form. You may not know when a treaty was signed, but you can tell when a menu doesn't open.
 
-It shows in the scores, which are spread much more widely. Astra leads with 1,939. [Claude Opus 5.5](/models/claude-opus-5-5) is second on 1,820. By the same arithmetic as before, a 119-point lead means winning about two contests in every three, which you'd certainly notice.
+The scores spread out as you'd hope. Astra leads with 1,939, and [Claude Opus 5.5](/models/claude-opus-5-5) is second on 1,820. That gap means winning about two contests in three.
 
-The other surprise is [Kimi K3.2 Flash](/models/kimi-k3-2-flash) in fifth place with 1,776. Moonshot has promised to publish the weights so that anyone can run it, and it's ahead of several expensive closed rivals, including Gemini 4 Neon and GPT-6 Astra. On the Intelligence Index it manages 43, far behind both. If you build web pages for a living, that's a clue you'd have missed by looking only at exam results.
+It turns up things exams miss, too. [Kimi K3.2 Flash](/models/kimi-k3-2-flash) is fifth with 1,776, ahead of Gemini 4 Neon and GPT-6 Astra. On the Intelligence Index it manages 43, far behind both. If you build web pages for a living, that's a lead worth following.
 
-## Who should use which
+So correctness becomes something an ordinary person can see. That's a lovely property for a public vote to have, and we wish there were more tasks like it. Spreadsheets might work. So might maps, or anything else where a wrong answer looks wrong.
 
-If you're building something people chat with, such as a writing assistant, a tutor or a support bot, Arena Text deserves real weight. The public's preference is very nearly the thing you're trying to win.
+## "Chasing votes makes models flatter us"
 
-If you're making prototypes, landing pages or small tools, look at WebDev.
+**Unproven.** Being agreed with is pleasant, so a system tuned to win votes has a standing reason to agree. A December study found that [every model it tested](/research/ai-sycophancy-swaybench) would drop a correct answer at least occasionally if pushed. Nobody has shown how much of that comes from voting, if any does.
 
-If you work in law, medicine, finance or engineering, be wary. In those fields the most dangerous answer is the one that reads beautifully and is wrong, and a popularity vote has no way to catch it. Use a capability index to draw up the shortlist, then have someone qualified check the output on your own cases.
+We don't know either. It's a reason to be cautious about training towards popularity, and no more than that. What we'd resist is the lazy version of the argument, which says that any model near the top must be a flatterer. Claude Fable 5.2 is sixth on the text board and knows more hard facts than anything else we've looked at.
 
-And if you've narrowed it down to two models that look equal on everything else, Arena is an excellent tie-breaker. Between two equally capable colleagues, you'd rather work with the one who explains things well.
+## "It's number one on Arena"
 
-There's a limit to this last use. A tie-breaker only works when there's a tie. If one model is twenty points ahead on capability and thirty behind on charm, charm shouldn't win an argument about whose sums are right.
+**Ask which one, and when.** Arena runs boards for chat, web apps, images, search and agents. In our data Astra leads two of them and Claude Fable 5.2 leads on agent work. "Top of Arena" is true of both and would send you to two different companies.
 
-## Two habits worth having
+Dates matter as much. The version of the text board we could open directly was from 22 November and had Gemini 4 Carbon in first place, because the current Astra didn't exist yet. Screenshots of old boards circulate for a long time.
 
-When someone shows you an Arena ranking, ask for the date. The boards move quickly. The version of the text board we were able to open directly was from 22 November, and it had Gemini 4 Carbon in first place, because Astra 6.3 hadn't been released. A month later the top line had changed. Screenshots of old boards circulate for a long time.
+When somebody shows you a ranking, then, you need two facts before you can use it: the board's name and the date. If the person showing it can't supply either, you've learned something about how carefully they looked. The same goes for articles, press releases and slides. We put both next to every Arena score on this site, and we still have to check ourselves.
 
-Then ask which board it is. "Number one on Arena" could refer to chat, web apps, images, search or agents, and different models lead on different ones. In our current data Astra leads on text and on web apps, while Claude Fable 5.2 leads on agent work. All of that can be summed up truthfully as "top of Arena", and it would send you to two different companies.
+---
 
-Used with those two questions in mind, it's one of the best public resources we have. Millions of people have told us what they enjoy reading. We just shouldn't mistake it for what they've checked.
+**Where that leaves you.** Building something people chat with? Give Arena Text real weight, since the public's taste is very nearly what you're selling. Making prototypes and landing pages? Use WebDev. Law, medicine, finance, engineering? Use a capability index for the shortlist and a qualified person for the check, because the dangerous answer in those fields is the one that reads beautifully and is wrong.
+
+There's a limit to the last piece of advice below. A tie-breaker only works when there's a tie. If one model is twenty points ahead on capability and thirty behind on charm, charm shouldn't win an argument about whose sums are right.
+
+Two models level on everything else? Then let the votes decide. Between equally able colleagues, you'd rather work with the one who explains things well.

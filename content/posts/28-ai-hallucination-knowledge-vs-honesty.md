@@ -13,29 +13,19 @@ source: AA-Omniscience paper | https://arxiv.org/abs/2511.13029 | Used for scori
 faq: Which AI model hallucinates the least? | On AA-Omniscience, Gemini 4 Carbon at medium effort and Gemini 4 Argon had the lowest rate, at 4%. Both also leave many questions unanswered, which is how they keep the rate down.
 faq: Why do hallucination rates differ so much between websites? | They come from different tests that divide by different things. A rate for summarising a document cannot be compared with a rate for answering questions from memory.
 ---
-Ask someone a question they can't answer and you'll learn something about them. Some people say "no idea". Some have a stab at it and tell you it's a stab. And some will look you in the eye and give you the wrong answer with complete assurance.
+Which would you rather have working for you?
 
-AI models have the same range of temperaments. There's a test that measures it, and the results don't line up with the usual rankings at all. The model that knows the most is also one of those most likely to bluff.
+- **A** gets 79 questions right out of a hundred, 12 wrong, and says "I'm not sure" to the rest.
+- **B** gets 58 right, 5 wrong, and passes on 37.
+- **C** gets 65 right, 20 wrong, and rarely admits to not knowing.
 
-## Three thousand questions
+Have an answer in mind before you read on. They're real models.
 
-The test is called AA-Omniscience and it's run by Artificial Analysis. It has 3,000 factual questions covering business, health, law, the humanities, science and software. No documents are provided and no searching is allowed. The model has to answer from memory or say that it can't.
+A is Claude Fable 5.2. B is Gemini 4 Carbon. C is GPT-6.3 Astra, which leads most of the rankings you'll see, including ours.
 
-What makes it interesting is the scoring. Each reply is counted as right, partly right, wrong, or not attempted. Declining to answer carries no penalty. Being wrong does. So there's a real reward for knowing where your knowledge runs out, which most tests don't offer.
+The figures come from AA-Omniscience, a test of 3,000 factual questions run by Artificial Analysis. They cover business, health, law, the humanities, science and software. No documents are provided and no searching is allowed. The model has to answer from memory or say that it can't. Declining costs nothing and being wrong does, so there's a real reward for knowing where your knowledge runs out.
 
-Two figures come out of it, and they need careful handling.
-
-*Accuracy* is the share of all the questions that the model gets right. That one's easy.
-
-The *hallucination rate* is trickier. It looks only at the questions the model *didn't* get right, and asks how often it gave a wrong answer in place of a partial one or an admission. It's a measure of what the model does when it's stuck.
-
-## The figure everybody misreads
-
-Claude Fable 5.2 has a hallucination rate of 59%. Quoted by itself, that sounds appalling, as though more than half of what it says were made up.
-
-It isn't. Fable got 79% of the questions right, the highest of any model. The 59% applies only to the remaining 21%. Multiply those together and you find that it gave wrong answers to about 12 questions in every hundred.
-
-We've done that sum for a selection of models, because we think it's the number people are really after. Out of 100 questions, how many times would this thing have misled you?
+## The whole class
 
 | Model | Right | Wrong | Left blank or partial |
 |---|---:|---:|---:|
@@ -51,58 +41,62 @@ We've done that sum for a selection of models, because we think it's the number 
 | Grok 4.7 | 43 | 11 | 46 |
 | GPT-6 Luna | 40 | 47 | 13 |
 
-These are our own calculations from published, rounded figures, so allow a point either way. Most models were tested at their highest setting, though Astra's figures are for the one below, and Gemini 4 Carbon's are for its high setting.
+These are our own calculations from published, rounded figures, so allow a point either way. Most models were tested at their highest setting, though Astra's figures are for the one below, and Carbon's are for its high setting.
 
-## Three personalities
+Read down the middle column first. That's how many times in a hundred the thing would have misled you.
 
-Laid out like that, some characters emerge.
+[Claude Opus 5.6](/models/claude-opus-5-6) stands out. It knows nearly as much as Fable and misleads you a little over half as often, which gives it the top overall score: 69, on a scale that adds a point for each right answer and takes one away for each wrong one. A month ago its predecessor was giving about 17 wrong answers in a hundred. It gives seven.
 
-Google's models are the cautious ones. [Gemini 4 Carbon](/models/gemini-4-carbon) answered 58 questions correctly and only about five wrongly, and passed on or hedged the rest. At its medium setting, the hallucination rate drops to 4%, joint lowest of everything Artificial Analysis has tested. If it tells you something, it's usually right. You'll just hear "I'm not sure" a lot.
+Google's models are the cautious ones. If [Carbon](/models/gemini-4-carbon) tells you something, it's usually right, and at its medium setting the hallucination rate drops to 4%, joint lowest of everything tested.
 
-OpenAI's are bolder. [GPT-6.3 Astra](/models/gpt-6-3-astra) knows more than any of the Geminis, and it's wrong about 20 times in a hundred, roughly four times as often as Carbon. It would sooner have a go. GPT-6 Luna, a small and cheap model, is the extreme case: it gave more wrong answers than right ones.
+OpenAI's are bolder. GPT-6 Luna, a small and cheap model, is the extreme case: it gave more wrong answers than right ones.
 
-Anthropic's newest pair fall in between and arguably get the best of both. [Claude Opus 5.6](/models/claude-opus-5-6) has the top overall score, 69 on a scale that adds a point for each right answer and takes one away for each wrong one. It knows nearly as much as Fable and misleads you a little over half as often.
+## A number to be careful with
 
-That's an improvement on its predecessor, too. A month ago, Opus 5.5 was listed at 66% accuracy and a 50% hallucination rate, which works out at about 17 wrong answers in a hundred. Opus 5.6 is at seven.
+If you've read that Fable "hallucinates 59% of the time", this is where it came from, and it doesn't mean what it seems to.
 
-## Clever doesn't mean honest
+The hallucination rate looks only at the questions a model *didn't* get right, and asks how often it gave a wrong answer in place of a partial one or an admission. Fable got 79% right. The 59% applies to the remaining 21%. Multiply them and you get about 12 wrong answers in a hundred.
 
-You might assume that better models would naturally be better at this. They aren't, or not reliably. The authors of the original paper said that overall intelligence didn't predict either strong knowledge or a low hallucination rate, and what we've seen since supports them.
+It's a good measure of what a model does when it's stuck. It's a terrible measure of how often it's wrong, and it's nearly always quoted as one.
 
-Grok 4.7 is a nice example. It's 24th on the Intelligence Index, with 34 points, and it's more willing to admit ignorance than GPT-6.3 Astra, which has 61. [GPT-6.2 Sol](/models/gpt-6-2-sol) is one of our favourite models for value, and on this test it's among the more reckless.
+Different tests make it worse. One older OpenAI model, o4-mini, had a rate of 18.6% when summarising a document, 48% on a quiz about public figures, and an error rate of 75% on a set of short factual questions. It was the same model every time. Any headline rate that doesn't tell you the task and what it was divided by can be safely ignored.
 
-It's a separate quality, then, and it seems to reflect a choice made in training as much as raw ability. Reward a model for attempting everything and it'll attempt everything. Reward it for holding back and it'll hold back, sometimes when it needn't have.
+## Isn't this just intelligence again?
 
-## Which kind do you want?
+No, and that's what we find interesting. The authors of the original paper said that overall intelligence didn't predict either strong knowledge or a low hallucination rate, and what we've seen since supports them.
+
+Grok 4.7 is 24th on the Intelligence Index with 34 points, and it's more willing to admit ignorance than Astra, which has 61. [GPT-6.2 Sol](/models/gpt-6-2-sol) is one of our favourite models for value, and here it's among the more reckless.
+
+It looks like a choice made in training as much as raw ability. Reward a model for attempting everything and it'll attempt everything. Reward it for holding back and it'll hold back, sometimes when it needn't have.
+
+That's awkward for anyone who ranks models, us included. A single league table suggests that the one at the top is the one to trust. On this test, the model that leads our own table is wrong about three times as often as the one directly beneath it.
+
+## So, A, B or C?
 
 It depends on what happens after you get the answer.
 
-If somebody's going to check it, you may prefer the bold sort. A writer looking for leads would sooner have twenty suggestions with a few duds than ten safe ones. So would someone brainstorming.
+*If somebody will check it,* A or even C is fine. A writer looking for leads would sooner have twenty suggestions with a few duds than ten safe ones.
 
-If nobody's going to check it, you want the cautious sort, and you should be prepared to put up with some shrugging. Think of a customer asking whether a product is safe for a nut allergy. "I can't confirm that, let me pass you to someone" is a fine answer. A confident wrong one could put somebody in hospital.
+*If nobody will,* you want B, and you should be prepared to put up with some shrugging. Think of a customer asking whether a product is safe for a nut allergy. "I can't confirm that, let me pass you to someone" is a fine answer. A confident wrong one could put somebody in hospital.
 
-Most business uses are closer to the second kind than people admit, because checking is dull and tends to stop after a fortnight.
+*If you can't decide,* you're probably in the second group. Most business uses are closer to it than people admit, because checking is dull and tends to stop after a fortnight.
 
-## Don't compare numbers from different tests
+And if you'd like most of A's knowledge with something close to B's manners, that's Opus 5.6.
 
-If you search for hallucination rates, you'll find figures all over the place, and it's easy to conclude that somebody's lying. Usually they're just measuring different things.
+## Making any of them more honest
 
-One older OpenAI model illustrates it well. On a test of whether it added unsupported claims when summarising a document, o4-mini had a rate of 18.6%. On a quiz about public figures, it was 48%. On a set of short factual questions, its error rate was 75%. It was the same model every time.
+You can shift the odds whichever you choose.
 
-Summarising a page that's in front of you is much easier than recalling facts from memory. And dividing by all the questions gives a very different figure from dividing by only the ones it missed. Any headline rate that doesn't tell you the task and the denominator can be safely ignored.
-
-This test has its own limits. The questions are all in English, and many of the sources are American or British. An AI wrote them, with people reviewing. And no searching was allowed, which isn't how many of us use these tools.
-
-## Getting an honest answer out of any model
-
-You can shift the odds in your favour, whichever model you use.
-
-Give it permission. "If you aren't sure, say so" is a short sentence, and it tells the model that a shrug is acceptable. Many prompts imply the opposite.
+Give it permission. "If you aren't sure, say so" is a short sentence, and many prompts imply the opposite.
 
 Give it something to read. Every one of these models does better with the relevant document in front of it than from memory. If facts matter, attach the source or turn on search.
 
-Ask how it knows. A request for the source of a claim won't guarantee the truth, since models can invent references as well, but it gives you something to check. Then check it.
+Ask how it knows. A request for the source won't guarantee the truth, since models can invent references as well, but it gives you something to check. Then check it.
 
-And try it on questions with no good answer. Ask about a product you don't sell, or a clause that isn't in the contract. If your system makes something up, you've found the problem before your customers did. We'd put two or three of those into any [test set](/research/how-to-choose-an-ai-model).
+Then ask it something with no good answer: a product you don't sell, a clause that isn't in the contract. If your system makes something up, you've found the problem before your customers did. Put two or three of those into any [test set](/research/how-to-choose-an-ai-model).
 
-We don't include this measure in our consensus score, because the full figures aren't available for enough models. We're tempted. For a lot of everyday jobs, knowing when to keep quiet is worth more than another couple of points on an exam.
+## Limits, and why it isn't in our score
+
+The questions are all in English, and many of the sources are American or British. An AI wrote them, with people reviewing. And no searching was allowed, which isn't how many of us use these tools. A model that guesses badly from memory may do perfectly well with a search box.
+
+We don't count this measure in our consensus score, because the full figures aren't available for enough models. We're tempted. When a customer is on the other end, knowing when to keep quiet is worth more than another couple of points on an exam.

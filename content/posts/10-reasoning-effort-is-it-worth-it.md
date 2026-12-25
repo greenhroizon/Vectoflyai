@@ -3,6 +3,7 @@ title: Max, high or medium? When extra thinking pays for itself
 seo: AI Reasoning Effort: Is the Max Setting Worth It?
 description: Top scores usually come from the slowest and most expensive setting. We look at what the extra thinking buys and when to turn it down.
 date: 2026-12-23
+updated: 2026-12-25
 order: 10
 topic: cost-and-speed
 alt: A dial with its needle near the top of the scale
@@ -13,28 +14,37 @@ source: BenchLeader | https://www.benchleader.com/ | First-answer times at xhigh
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | First-answer times at max effort, read 23 December 2026
 source: When Budget Forcing Fails | https://arxiv.org/abs/2612.02436 | Read in full
 ---
-When you see a model at the top of a leaderboard, look for the small word after its name. It's nearly always "max". The version you'll use day to day is probably set to something lower, and it won't score quite the same.
+Most leading models now have a dial for how long they think. Here's each setting in turn, from the bottom up: what it's for, what it costs you in waiting, and when to move off it.
 
-Most of the leading models now have a dial like this. Turn it up and the model spends longer working through the problem before it answers. You pay for the extra thinking, and you wait for it. What you'd like to know is whether you get anything back.
+### Low
 
-The answer is yes, up to a point, and the point comes sooner than the leaderboards suggest.
+For sorting messages, pulling names out of a document, tidying an email. The problems need no room, and nobody wants to wait two minutes for a subject line.
 
-## Where the dial clearly helps
+*Move up when* the answers start skipping conditions you gave.
 
-Arena's agent index happens to list some models at two settings, which gives us a rare like-for-like comparison.
+Low is also where small, cheap models make sense. Asked to think at length, they can run up a surprising bill. Kept on a short leash, they cost next to nothing. [Claude Haiku 5.5](/models/claude-haiku-5-5) is the example we'd point to: ten cents per million tokens in, and yet $2.28 for a finished task when it was pushed to its maximum.
 
-| Model | Higher setting | Lower setting | Difference |
-|---|---:|---:|---:|
-| Claude Opus 5.5 | 1,361 (max) | 1,281 (high) | 80 |
-| GPT-6.3 Astra | 1,340 (max) | 1,270 (medium) | 70 |
+### Medium
 
-These are meaningful differences. At its maximum setting, [Claude Opus 5.5](/models/claude-opus-5-5) sits in second place on that board. At high, it's sixth. Seventy or eighty points is about what separates third place from tenth.
+Quick enough to feel like conversation. GPT-6.2 Astra on medium was answering in about two and a half seconds.
 
-It makes sense that this would show up on an agent test. When a model has to take thirty steps in a row, a careless choice at step four can spoil everything that follows. A little more thought early on is worth paying for. If you run long, unattended jobs, we'd start from the assumption that higher effort is worth it and make the cheaper settings prove otherwise.
+It isn't free of consequences. On Arena's agent index, GPT-6.3 Astra scores 1,270 at medium and 1,340 at max. If your job has thirty steps, a careless choice at step four can spoil the rest.
 
-## Where it mostly helps the invoice
+*Move up when* the work has several moving parts, or an automatic check fails.
 
-Now look at what the last notch costs you in waiting. These times come from two sites that measure in their own ways, so treat them as approximate.
+For chat, medium is usually the right place to be. A person will forgive an answer that's slightly less thorough. They won't forgive staring at a blank screen.
+
+### High
+
+Our default for coding, planning and analysis. It isn't the top, and the gap can show: [Claude Opus 5.5](/models/claude-opus-5-5) scores 1,281 at high and 1,361 at max on the same agent board, which is the difference between sixth place and second.
+
+*Move up when* the job is long, unattended and expensive to get wrong.
+
+It makes sense that this shows up on an agent test. Those jobs are long, each step depends on the one before, and a little more care early on saves a great deal of undoing later. If you run unattended work, start from the assumption that higher effort is worth it and make the cheaper settings prove otherwise. For single questions, assume the reverse.
+
+### Extra high
+
+One notch below the top, and probably the best value on the dial.
 
 | Model | Extra-high effort | Max effort |
 |---|---:|---:|
@@ -42,52 +52,47 @@ Now look at what the last notch costs you in waiting. These times come from two 
 | GPT-6.3 Astra | 43 seconds | 168 seconds |
 | Claude Fable 5.2 | 67 seconds | 244 seconds |
 
-Going from the second-highest setting to the highest makes the wait between three and a half and five times longer. Opus 5.6 goes from under half a minute to more than two. For comparison, GPT-6.2 Astra on its medium setting was answering in about two and a half seconds.
+Those times come from two sites that measure in their own ways, so treat them as approximate. Going up the last notch still makes the wait between three and a half and five times longer.
 
-And the reward for that patience? BenchLeader's first readings for [Opus 5.6](/models/claude-opus-5-6) were 90.5 at max and 88.2 one step down. That's 2.3 points, on an index with a stated margin of about five. You'd need a good deal of faith to call it an improvement at all.
+And for what? BenchLeader's first readings for [Opus 5.6](/models/claude-opus-5-6) were 90.5 at max and 88.2 one step down, on an index with a stated margin of about five. You'd need a good deal of faith to call that an improvement.
 
-So the same dial can be worth 80 points in one place and nothing you could measure in another. It depends on where you're turning it from, and on what you're asking the model to do.
+*Move up when* you've tried here and failed.
 
-## The curious case of "Wait"
+### Max
 
-A paper published in December throws some light on this, by taking apart one of the best-known tricks in the field.
+This is the setting behind nearly every score you see at the top of a leaderboard. Keep it for a bug that has beaten you twice, a security review, or something you're leaving to run overnight. What those have in common is that being wrong costs a lot and nobody is watching the clock.
 
-The trick is called budget forcing. When a model signals that it's finished thinking, you delete the signal and write the word "Wait" instead. The model, finding that it has apparently just said "Wait", carries on and often re-examines its work. In the original research this was reported to lift a model's score on a set of competition maths problems by nearly seven points, and the idea spread quickly. It's charming, and it takes one line of code.
+If you're not planning to run a model at max, you're not buying the model you read about.
 
-Luis Leal went back and tested it properly. He ran the same model on 150 problems, four times over, with up to four forced "Waits". The model did 28% more thinking. Its score went up by two-thirds of a point, and the uncertainty around that figure included zero.
+You'll sometimes see the same model listed twice on a leaderboard, several places apart. That's this. The entries are different settings of one model, and the gap between them can be larger than the gap between rival companies. So when you compare two models, check that they were set the same way. If one is at max and the other at high, you're comparing dials.
 
-What about the seven points? The original comparison used 30 problems. When Leal examined the published files, he found that the whole gain came down to two extra problems solved. Two out of thirty is 6.7%, and it's also well within what you'd get by running the same model twice.
+## Why more thinking stops helping
 
-That's worth dwelling on. Leal measured how often a model's mark on a problem simply flips between identical runs, with nothing changed. For the reasoning models he tested it was between 2.7% and 6.6% of the time. If you try two settings once each on a small set of questions, you can easily "discover" an improvement that's pure luck.
+A December paper gives a good explanation by taking apart a famous trick.
 
-## Room matters, pushing doesn't
+The trick is called budget forcing. When a model signals that it's finished, you delete the signal and write "Wait" in its place, and the model carries on and often re-examines its work. In the original research this lifted a maths score by nearly seven points. It takes one line of code, and it spread fast.
 
-There's a positive finding in the same paper, and it's more useful than the debunking.
+Luis Leal tested it properly, with 150 problems, four times over. The model did 28% more thinking. Its score went up by two-thirds of a point, and the uncertainty around that included zero.
 
-Though forcing the model to continue did almost nothing, cutting it off early did a lot of damage. When thinking was stopped at 2,000 tokens, the score fell by nearly 11 points. On one hard set of problems, raising the limit from about 8,000 tokens to 28,000 added seven points. On an easier set it added nothing.
+The original seven points? They came from a set of 30 problems, and amounted to two extra problems solved.
 
-Put those together and you get a sensible picture. A model needs enough room to finish its thought. How much room depends on how hard the problem is. Once it has enough, urging it to keep going doesn't make it wiser. In one small model, forcing made things worse, because it began repeating itself until it ran out of space.
+But Leal found something useful as well. Cutting a model off early did real harm: stop it at 2,000 tokens and the score fell by nearly 11 points. On one hard set, raising the limit from about 8,000 tokens to 28,000 added seven. On an easier set it added nothing.
+
+So a model needs room to finish its thought, and how much depends on the problem. Once it has enough, urging it on doesn't make it wiser. In one small model, forcing made things worse, because it began repeating itself until it ran out of space.
 
 People aren't so different. An hour is better than ten minutes for a hard exam question. Being made to sit there for a second hour after you've finished mostly leads to crossing out right answers.
 
-We should add that this study was limited to maths and to models you can download, and that Leal couldn't fully reproduce the original starting score. The effort dials on commercial models may work differently inside. But the general lesson about room and luck should carry over.
+The study covered maths, on models you can download. Commercial dials may work differently inside.
 
-## Choosing a setting
+What carries over is the general lesson about room and luck. Give the model enough space for the problem in front of it, don't pay for more, and be suspicious of any improvement you measured once. A great deal of folklore about prompts and settings comes from somebody trying two things once each and remembering the better one. The person who does that isn't being foolish. They're being human, and the cure is simply to run it again.
 
-For quick, routine work, such as sorting messages, pulling names out of a document or tidying up an email, use low or medium. The problems don't need much room, and nobody wants to wait two minutes for a subject line.
+## Find your own setting
 
-For work with several moving parts, high is a sensible default. That covers most coding, planning and analysis where the answer has to satisfy a few conditions at once.
+1. Take 30 real tasks and run them at medium. Mark each good enough or not.
+2. Run the failures again *at medium*. Some will pass for no reason at all. Leal found that a reasoning model's mark on a problem flips between identical runs up to 6.6% of the time.
+3. Run what's left at high, then at max.
+4. Count what each step rescued.
 
-Keep the maximum for a short list of occasions: a bug that has beaten you twice, a security review, a long job you're leaving to run overnight. What those have in common is that being wrong is expensive and nobody is watching the clock.
+Step two is the one people leave out, and it's the most important. Without it, every lucky second attempt gets credited to the higher setting, and you'll end up paying for thinking when all you needed was another go.
 
-## Finding out what it's worth to you
-
-You can settle this for your own work in an afternoon. Take 30 real tasks and run them at medium. Mark each result as good enough or not. Take only the failures and run those at high, then take whatever still fails and run it at max.
-
-You'll finish with a simple tally. If medium handled 24 of the 30, high rescued four and max rescued one, you know what each step is buying and can decide whether it's worth it.
-
-One caution, given everything above. Run the failures twice at the *same* setting before you turn the dial. Some of them will pass the second time for no reason at all, and you don't want to pay extra for what a second attempt would have given you.
-
-Many teams end up with a rule that looks a lot like that test: begin at medium, check the result automatically, and go up only when the check fails. Easy work stays quick, hard work gets the time it needs, and the bill reflects the difference.
-
-And when you copy a model from the top of somebody's leaderboard, ours included, check which setting earned the score. If you're not planning to run it that way, you're not buying the model you read about.
+If medium handled 24, high rescued four and max rescued one, you know exactly what the last notch is buying you. Many teams turn that test into a rule: begin at medium, check automatically, go up only when the check fails.
