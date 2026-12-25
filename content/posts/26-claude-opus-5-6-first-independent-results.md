@@ -6,9 +6,9 @@ date: 2026-12-25
 order: 1
 topic: rankings
 alt: Five vertical scales, four of them now filled with a marker and one still empty
-source: Agent Arena Index | https://arena.ai/leaderboard/agent | Read through search listings on 25 December; ranking updated 23 December 2026
-source: WebDev Arena | https://arena.ai/leaderboard/code/webdev | Read through search listings on 25 December
-source: Arena coding agents | https://arena.ai/leaderboard/agent/code | Read through search listings on 25 December
+source: Agent Arena Index | https://arena.ai/leaderboard/agent | Current scores read through search listings on 25 December. The copy we could open directly is dated 6 December, before Opus 5.6
+source: WebDev Arena | https://arena.ai/leaderboard/code/webdev | Current scores read through search listings on 25 December. The copy we could open directly is dated 15 December, before Opus 5.6
+source: Arena coding agents | https://arena.ai/leaderboard/agent/code | Current scores read through search listings on 25 December. The copy we could open directly is dated 22 November, before Opus 5.6
 source: AI.info: Claude Opus 5.6 | https://ai.info/tracker/models/claude-opus-5-6 | Vote count, intervals and Epoch score as of 24 December 2026
 source: AI.info: Epoch Capabilities Index | https://ai.info/tracker/benchmarks/eci | All Epoch scores and intervals, as of 24 December 2026
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Read 25 December 2026
@@ -43,6 +43,8 @@ One and a half out of three, and the half is a generous one. That's a very good 
 | Arena Text | No result yet | 1,552 | Astra |
 
 On our own [leaderboard](/leaderboard), [Opus 5.6](/models/claude-opus-5-6) has lost its provisional mark and gone in at number two with a consensus score of 94.7. [Astra](/models/gpt-6-3-astra) stays first on 95.6. Don't read much into a gap that small.
+
+**How sure are we of the Arena numbers?** Less than we'd like. We read them in search listings, because the only copies of Arena's own pages we could open were saved before Opus 5.6 came out. As a check, we compared our figures for older models with those copies. On WebDev, 14 models appear in both and 13 are within three points. Astra has moved by 11. On the agent index, 13 appear in both and the largest difference is 29, over 17 days of new results. That's reassuring about the older models. It can't confirm the Opus 5.6 and Sonnet 5.6 scores, so check [Arena](https://arena.ai/leaderboard) before you rely on them.
 
 ## The word everybody skipped
 

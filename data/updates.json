@@ -27,7 +27,11 @@
       "New profiles written for 20 models, covering what each does well, where it falls short, who it suits and what changed since the last version.",
       "New [model finder](/model-finder): choose a job and your limits to get a shortlist.",
       "All 28 articles rewritten so that each has its own form, such as a debate, a letter, a code review or a set of questions. The findings and sources have not changed.",
-      "Each article now includes a result we worked out ourselves. All 28 are on [our studies page](/our-studies), with the methods and code."
+      "Each article now includes a result we worked out ourselves. All 28 are on [our studies page](/our-studies), with the methods and code.",
+      "Correction: our GPT-6.2 Sol profile said it had no agent score. Arena lists one, 1,209 on 6 December, and the page now says so.",
+      "19 short model pages removed. Those models are still on the leaderboard and the models page.",
+      "Advertising is now limited to pages that a person on the team has read.",
+      "The Opus 5.6 results article now explains how its Arena scores were read and how far to trust them."
     ]
   },
   {

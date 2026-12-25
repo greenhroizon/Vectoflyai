@@ -22,7 +22,7 @@ Against GPT-6.1 Sol, the boards that measured both moved very little: one point 
 
 ## Gaps in the evidence
 
-It has no Arena Text score and no agent score in our data. We'd like to see the second one especially, because on cost alone it would be a tempting engine for agents.
+It has no Arena Text score in our data. Arena has measured it as an agent, and the result cools us a little. In a copy of the board dated 6 December, it scored 1,209 and came last of the 15 models shown, though a typical task cost only $1.20. We haven't been able to open a newer copy, so we don't count that score in our ranking. For long jobs with tools, treat Sol as a cheap option and not a strong one.
 
 ## Our view
 

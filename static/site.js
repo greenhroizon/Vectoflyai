@@ -46,7 +46,8 @@
   var choice = readChoice(), current = choice;
   if (!choice && navigator.globalPrivacyControl) current = 'no';
   if (current === 'yes') allow();
-  if (current) ready(); else cb.hidden = false;
+  // Pages without ad code have nothing to ask about.
+  if (current || !$('script[data-consent]')) ready(); else cb.hidden = false;
   $$('[data-choice]', cb).forEach(function (b) {
     b.addEventListener('click', function () {
       var was = current; current = b.dataset.choice;

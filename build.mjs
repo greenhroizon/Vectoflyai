@@ -18,9 +18,9 @@ const read = (d) => fs.readdirSync(d).filter((f) => f.endsWith('.md')).map((f) =
   const { meta, body } = front(fs.readFileSync(path.join(d, f), 'utf8')); const { html, toc } = md(body, codes);
   return { slug: f.replace(/^\d+-/, '').replace(/\.md$/, ''), ...meta, body, html, toc, words: body.replace(/\{\{.*?\}\}/g, '').split(/\s+/).length };
 });
-// A model gets a page when it has a note, but only models with a written profile are offered to search engines.
+// Only a model with a written profile gets a page. The rest are covered by their row on /leaderboard and note on /models.
 const profiles = Object.fromEntries(read('content/models').map((p) => [p.slug, p]));
-for (const m of models) { m.page = !!m.note; m.profile = profiles[m.slug]; }
+for (const m of models) { m.profile = profiles[m.slug]; m.page = !!m.profile; }
 for (const s of Object.keys(profiles)) if (!models.some((m) => m.slug === s)) throw new Error('profile without a model: ' + s);
 const posts = read('content/posts').sort((a, b) => b.date.localeCompare(a.date) || (+a.order || 0) - (+b.order || 0));
 for (const p of posts) { p.minutes = Math.max(2, Math.round(p.words / 220)); p.topicInfo = topics.find((t) => t.slug === p.topic); if (!p.topicInfo) throw new Error(p.slug + ': unknown topic ' + p.topic); p.thumb = fs.existsSync(`static/thumbs/${p.slug}.webp`) ? p.slug : 'default'; p.og = fs.existsSync(`static/og/${p.slug}.png`) ? `/og/${p.slug}.png` : '/og/default.png'; }
@@ -30,7 +30,10 @@ if (updates[0].date !== cfg.dataDate) console.warn(`Note: dataDate is ${cfg.data
 const reviews = JSON.parse(fs.readFileSync('data/reviews.json', 'utf8'));
 for (const [u, d] of Object.entries(reviews)) if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) throw new Error(`data/reviews.json: ${u} needs a date like 2026-12-26`);
 const studies = JSON.parse(fs.readFileSync('studies/about.json', 'utf8'));
-const ctx = { studies, reviews, before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
+const people = JSON.parse(fs.readFileSync('data/people.json', 'utf8'));
+// When each page last changed. A review older than this no longer counts.
+const changed = { ...Object.fromEntries(posts.map((p) => ['/research/' + p.slug, p.updated || p.date])), ...Object.fromEntries(models.filter((m) => m.profile).map((m) => ['/models/' + m.slug, m.profile.updated || cfg.dataDate])) };
+const ctx = { studies, people, changed, reviews, before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
 
 fs.rmSync('dist', { recursive: true, force: true }); fs.cpSync('static', 'dist', { recursive: true });
 const urls = [];

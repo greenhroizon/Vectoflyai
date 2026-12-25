@@ -10,7 +10,7 @@ So for general work in English, we struggle to make the argument for it.
 
 ## Better at web apps than the rest suggests
 
-Arena WebDev has it at 1,738, 15th of 21. That's ahead of [MiniMax M4](/models/minimax-m4) and well ahead of DeepSeek, and only a few points behind [Claude Fable 5.1](/models/claude-fable-5-1). If front-end work is what you need and the bigger names aren't available to you, it's better than its other scores would lead you to expect.
+Arena WebDev has it at 1,738, 15th of 21. That's ahead of [MiniMax M4](/models/minimax-m4) and well ahead of DeepSeek, and only a few points behind Claude Fable 5.1. If front-end work is what you need and the bigger names aren't available to you, it's better than its other scores would lead you to expect.
 
 ## What our boards don't show
 

@@ -24,7 +24,7 @@ Words in a million tokens, roughly. *War and Peace* fits with room to spare. Not
 
 ### 32 of 34
 
-Models in our December data that accept a million tokens or more, out of those with a published window. The exceptions are Qwen4 Max, which stops just short at 984,000, and Grok 4.7 at half a million. [SubQ Savant 1.5](/models/subq-savant-1-5) lists four million. When almost everybody offers the same thing, it stops being a reason to choose.
+Models in our December data that accept a million tokens or more, out of those with a published window. The exceptions are Qwen4 Max, which stops just short at 984,000, and Grok 4.7 at half a million. SubQ Savant 1.5 lists four million. When almost everybody offers the same thing, it stops being a reason to choose.
 
 A token is a word or a piece of one, and the exchange rate isn't the same for everybody. Code, tables and many languages other than English use more tokens for the same content. If you work in Hindi or Tamil, a million tokens will hold noticeably less than a million tokens of English. Count your own documents before you plan around the headline.
 

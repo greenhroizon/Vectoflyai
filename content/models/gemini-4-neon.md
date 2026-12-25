@@ -18,7 +18,7 @@ At $3 in and $15 out, it's well under half the token price of Astra. Tasks avera
 
 ## Where we'd look elsewhere
 
-Front-end work. It scored 1,761 on Arena WebDev, just behind [Claude Sonnet 5.5](/models/claude-sonnet-5-5), a cheaper and older model. And if your questions are mostly routine, its smaller sibling [Gemini Helium](/models/gemini-helium) scores four points less for half the token price and answers in half the time.
+Front-end work. It scored 1,761 on Arena WebDev, just behind Claude Sonnet 5.5, a cheaper and older model. And if your questions are mostly routine, its smaller sibling [Gemini Helium](/models/gemini-helium) scores four points less for half the token price and answers in half the time.
 
 ## Our view
 

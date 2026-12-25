@@ -27,7 +27,7 @@ We use AI tools to help collect information, draft articles and check calculatio
 
 Some pages carry the words "Reviewed by Vectofly Team for quality". That means a member of the team read the finished page from start to finish, opened its main sources, and was satisfied that it is accurate, clear and useful. The page record shows the date.
 
-The tag belongs to the version that was read. If we change the page later, the tag comes off until someone has read it again. A page without the tag has had the checks listed above but not yet a full read by the team.
+The tag belongs to the version that was read. If we change the page later, the tag comes off until someone has read it again. A page without the tag has had the checks listed above but not yet a full read by the team. We don't load advertising on those pages. Ads can appear only once somebody has read the page and we've recorded the date.
 
 ## Independence
 

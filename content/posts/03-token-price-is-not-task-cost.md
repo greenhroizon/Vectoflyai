@@ -32,7 +32,7 @@ Both models charge two dollars per million tokens going in and ten dollars per m
 
 ("Blended" means three input tokens to every output token, a common rule of thumb.) In each pair the token prices are the same or a cent apart. The task costs differ by factors of 6.9, 4.0 and 6.6.
 
-The bottom pair is our favourite. [Muse Ember 1.1](/models/muse-ember-1-1) and [Mistral 5 Nano](/models/mistral-5-nano) are neighbours on any price list. Nano's jobs cost more than six times as much, and it scored four points lower.
+The bottom pair is our favourite. [Muse Ember 1.1](/models/muse-ember-1-1) and Mistral 5 Nano are neighbours on any price list. Nano's jobs cost more than six times as much, and it scored four points lower.
 
 In fairness to the expensive halves of the first two pairs, Sonnet beat Sol by five points and Fable beat Astra by one. Some of the extra money buys something. The question is whether you'd have agreed to it if you'd seen it written down.
 
