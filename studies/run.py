@@ -105,7 +105,7 @@ R['19'] = {f'{a:.0%} vs {b:.0%}, n={n}': pick(a, b, n, 20000 if n < 100 else 400
 c = {}; tot = 0; ax = 0
 for f in glob.glob('content/posts/*.md'):
     for l in open(f):
-        if l.startswith('source:'):
+        if l.startswith('source:') and '/our-studies' not in l:
             p = l.split(' | '); t = (p[2] if len(p) > 2 else '').lower(); u = p[1]; tot += 1
             if 'arxiv' in u or 'aclanthology' in u or 'iclr.cc' in u:
                 ax += 1; k = 'full' if 'read in full' in t else 'summary' if 'summary' in t else 'title only' if 'title' in t else 'main text or part'; c.setdefault(k, set()).add(u)
