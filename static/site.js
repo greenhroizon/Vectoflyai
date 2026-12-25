@@ -54,9 +54,9 @@
   // Live prices and releases
   getLive.then(function (l) {
     if (!l || !l.prices) return; live = l;
-    $$('.board tbody tr').forEach(function (r) { var p = l.prices[key(r.querySelector('a') ? r.querySelector('a').textContent : r.cells[1].firstChild.textContent)]; if (p) { r.querySelector('[data-p=in]').textContent = usd(p.in); r.querySelector('[data-p=out]').textContent = usd(p.out); } });
+    $$('.board tbody tr').forEach(function (r) { var p = l.prices[key(r.querySelector('a') ? r.querySelector('a').textContent : r.cells[1].firstChild.textContent)]; if (p && r.dataset.open === 'closed') { r.querySelector('[data-p=in]').textContent = usd(p.in); r.querySelector('[data-p=out]').textContent = usd(p.out); } });
     $$('[data-live]').forEach(function (e) { var p = l.prices[e.dataset.key]; if (p) e.textContent = usd(p[e.dataset.live]); });
-    var note = $('#livenote'); if (note) note.textContent = 'Prices are US dollars per million tokens, updated from OpenRouter on ' + date(l.updated) + ' where the model is listed there.';
+    var note = $('#livenote'); if (note) note.textContent = 'Prices are US dollars per million tokens, at the maker’s own rate where we have it. Closed-model prices were checked against OpenRouter on ' + date(l.updated) + '.';
     var nw = $('#newest');
     if (nw && l.newest && l.newest.length) {
       nw.tBodies[0].innerHTML = l.newest.slice(0, 10).map(function (m) { return '<tr><th scope="row">' + esc(m.name.replace(/^[^:]+:\s*/, '')) + '</th><td>' + date(m.date) + '</td><td class="n">' + usd(m.in) + '</td><td class="n">' + usd(m.out) + '</td><td class="n">' + ctx(m.ctx) + '</td></tr>'; }).join('');
@@ -84,7 +84,7 @@
   if (!needData) return;
   Promise.all([fetch('/data/models.json').then(function (r) { return r.json(); }), getLive]).then(function (a) {
     var M = a[0].models, l = a[1], by = {};
-    M.forEach(function (m) { var p = l && l.prices && l.prices[key(m.name)]; if (p) { m.in = p.in; m.out = p.out; } by[m.slug] = m; });
+    M.forEach(function (m) { var p = l && l.prices && l.prices[key(m.name)]; if (p && m.open === 'closed') { m.in = p.in; m.out = p.out; } by[m.slug] = m; });
     var name = function (m) { return m.page ? '<a href="/models/' + m.slug + '">' + esc(m.name) + '</a>' : esc(m.name); };
     if ($('#cmp')) {
       var f = $('#cmpf'), u = new URLSearchParams(location.search);

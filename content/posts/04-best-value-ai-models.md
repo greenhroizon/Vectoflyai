@@ -3,6 +3,8 @@ title: The value frontier: which AI models give the most for the money
 seo: Best Value AI Models in December 2026
 description: Only a handful of models offer the best score at their price. We plot all of them and show which popular choices are beaten on both counts.
 date: 2026-12-23
+updated: 2026-12-25
+note: Corrected on 25 December. The first version used a reseller's price for DeepSeek V4.1 Flash and had no price for Grok 4.7. With the makers' own prices, Muse Ember 1.1 joins the token-price line and seven models are on it.
 order: 4
 topic: cost-and-speed
 alt: A stepped coastline with markers at each corner
@@ -18,24 +20,25 @@ Run that test on every model we track and only a handful survive. Economists hav
 
 {{frontier}}
 
-The chart plots each model by its token price and its Intelligence Index score. We've shaded the area below the line because it's ground you can already reach for less.
+The chart plots each model by its token price and its Intelligence Index score. It uses our latest readings, while the tables below are from 23 December, so a point or two may differ. We've shaded the area below the line because it's ground you can already reach for less.
 
 ## The line drawn by token price
 
 | Model | Blended price per million | Intelligence Index |
 |---|---:|---:|
-| [DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) | $0.05 | 38 |
+| [Muse Ember 1.1](/models/muse-ember-1-1) | $0.14 | 37 |
+| [DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) | $0.26 | 38 |
 | [MiniMax M4](/models/minimax-m4) | $1.38 | 43 |
 | [GPT-6.1 Terra](/models/gpt-6-1-terra) | $2.00 | 47 |
 | [Gemini Helium](/models/gemini-helium) | $3.00 | 55 |
 | [Claude Sonnet 5.6](/models/claude-sonnet-5-6) | $4.00 | 59 |
 | [Claude Opus 5.6](/models/claude-opus-5-6) | $8.00 | 65 |
 
-Six models, from five different companies. If you'd assumed that one lab dominates at every price, this table is a corrective. DeepSeek owns the bottom, MiniMax and OpenAI hold the lower middle, Google has a very strong entry in the mid-fifties, and Anthropic takes the top two places.
+Seven models, from six different companies. If you'd assumed that one lab dominates at every price, this table is a corrective. Meta and DeepSeek own the bottom, MiniMax and OpenAI hold the lower middle, Google has a very strong entry in the mid-fifties, and Anthropic takes the top two places.
 
 Notice how the spacing changes. Going from MiniMax M4 to Gemini Helium adds twelve points for an extra $1.62 per million tokens. Going from Sonnet 5.6 to Opus 5.6 adds six points and doubles the price. That's normal for a mature market. The first improvements are cheap, and the last few are where the money goes.
 
-It's also a very young line. Three of the six models had been out for less than a week when we took these readings. A version of this table from early December would have looked quite different, and one from February will too.
+It's also a very young line. Three of the seven models had been out for less than a week when we took these readings. A version of this table from early December would have looked quite different, and one from February will too.
 
 ## The line drawn by what a job costs
 
@@ -43,7 +46,7 @@ Token prices leave out how many tokens a model gets through, which [turns out to
 
 | Model | Cost per task | Intelligence Index |
 |---|---:|---:|
-| [Muse Ember 1.1](/models/muse-ember-1-1) | $0.09 | 37 |
+| Muse Ember 1.1 | $0.09 | 37 |
 | DeepSeek V4.1 Flash 1214 | $0.97 | 38 |
 | GPT-6.1 Terra | $1.08 | 47 |
 | [GPT-6.2 Sol](/models/gpt-6-2-sol) | $1.14 | 54 |
@@ -52,7 +55,7 @@ Token prices leave out how many tokens a model gets through, which [turns out to
 | [GPT-6.3 Astra](/models/gpt-6-3-astra) | $8.06 | 61 |
 | Claude Opus 5.6 | $11.56 | 65 |
 
-If you're setting a budget, this is the version to use. It has eight models instead of six, and a few things move around.
+If you're setting a budget, this is the version to use. It has eight models instead of seven, and a few things move around.
 
 [GPT-6.2 Sol](/models/gpt-6-2-sol) appears from nowhere. On token price it's hidden behind Gemini Helium, which costs less and scores a point more. But Sol is thrifty. It gets through its tasks using so few tokens that it lands at $1.14 with a score of 54, and the next model up costs more than three times as much for one extra point.
 
@@ -68,7 +71,7 @@ Being off the frontier doesn't make a model bad. It means somebody has to explai
 
 **Gemini 4 Carbon** has been caught by its own family. It scored 55 at $8.80 a task, and Gemini Helium now does the same for $3.80. Carbon still rates very well with Arena's voters, sitting second on the text board, so there may be a case for it in customer-facing writing.
 
-**Grok 4.7** scored 34 at $14.89 a task. That's the second-highest task cost in our table, for a score that several models match for around a dollar. We don't have a confirmed token price for it, so we can't say whether the rate or the word count is responsible.
+**Grok 4.7** scored 34 at $14.89 a task. That's the second-highest task cost in our table, for a score that several models match for around a dollar. The rate isn't to blame. At $2 in and $6 out, its tokens cost the same as Gemini Helium's on our usual mix, so the difference has to be how many of them it uses.
 
 **Muse Wonder** is a curious one. It scored 40 at $7.83 per task, which looks poor. It's also tied for fourth place on Arena Text, level with Gemini 4 Neon. People like its writing a great deal. If that's what you need, the Intelligence Index is the wrong ruler for it.
 
@@ -92,6 +95,6 @@ Treat the frontier as a question to put to your current choice, once a quarter o
 
 Sometimes there's a good answer. It passed your security review. Your team knows its habits. It happens to be excellent at the one odd thing you do. Those are proper reasons, and switching has costs of its own.
 
-Quite often, though, there isn't an answer. Somebody picked it in the spring, it worked, and nobody has looked since. In a market where three of the six best-value models are less than a week old, that's an expensive way to stand still.
+Quite often, though, there isn't an answer. Somebody picked it in the spring, it worked, and nobody has looked since. In a market where three of the seven best-value models are less than a week old, that's an expensive way to stand still.
 
 If you do decide to look around, start one step below where you think you need to be. Plenty of teams buy a 60-point model for a 50-point job. Test the cheaper one first on real examples and see whether anyone can tell the difference. If they can't, you've found your saving. If they can, you'll know exactly what the next step up is buying you.

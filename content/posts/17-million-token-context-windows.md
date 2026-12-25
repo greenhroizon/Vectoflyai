@@ -2,6 +2,8 @@
 title: Everyone has a million tokens now. How much can you use?
 seo: Million-Token Context Windows: What They Can and Can't Do
 date: 2026-12-23
+updated: 2026-12-25
+note: Corrected on 25 December. We first showed a reseller's price for DeepSeek V4.1 Flash. The chart now uses DeepSeek's own off-peak price of $0.15.
 order: 17
 topic: guides
 alt: A wall of tiny lines with one highlighted
@@ -23,13 +25,13 @@ When almost everybody offers the same thing, it stops being a reason to choose. 
 
 You pay for everything you send, every time you send it. This is the price of a single request that fills a million-token window, before the model has written a word in reply.
 
-{{bars Input cost of one million-token request | $ | DeepSeek V4.1 Flash 1214=0.019, Claude Haiku 5.5=0.10, MiniMax M4=0.80, Gemini Helium=1.50, Claude Sonnet 5.6=2, Claude Opus 5.6=4, GPT-6.3 Astra=8}}
+{{bars Input cost of one million-token request | $ | Claude Haiku 5.5=0.10, DeepSeek V4.1 Flash 1214=0.15, MiniMax M4=0.80, Gemini Helium=1.50, Claude Sonnet 5.6=2, Claude Opus 5.6=4, GPT-6.3 Astra=8}}
 
 Four dollars for a question to Opus 5.6 doesn't sound outrageous. But a conversation isn't one request. Each time you ask a follow-up, the whole lot normally goes back again. Twenty questions about the same stack of documents would come to $80.
 
 Most providers offer a discount for text they've seen recently, called prompt caching, and it can bring that figure down a long way. It has rules. The text usually has to be identical from the start, and the discount expires after a while. If you're planning something that leans on long documents, read those rules before you build it, because they'll shape your costs more than the choice of model.
 
-You can also see from the chart how wide the range is. The same million tokens costs about two cents on DeepSeek V4.1 Flash and eight dollars on GPT-6.3 Astra. If the job is simply to go through a mountain of text looking for something, it's worth asking whether you need the expensive reader.
+You can also see from the chart how wide the range is. The same million tokens costs ten cents on Claude Haiku 5.5 and eight dollars on GPT-6.3 Astra. If the job is simply to go through a mountain of text looking for something, it's worth asking whether you need the expensive reader.
 
 ## Having it in view isn't the same as seeing it
 

@@ -61,4 +61,6 @@ Use the score to build a shortlist. Then test two or three models on your own wo
 
 ## How we keep data current
 
-We can publish an update at any time. Each one takes up to 3 to 5 days, because we collect new results, check them against their sources and compare the models before we change a rank. The date is shown next to the table, and changes go in the [update log](/updates). Prices and new releases refresh automatically from OpenRouter's public catalogue. Prices never affect the consensus score.
+We can publish an update at any time. Each one takes up to 3 to 5 days, because we collect new results, check them against their sources and compare the models before we change a rank. The date is shown next to the table, and changes go in the [update log](/updates).
+
+Prices are the rate the model's own maker charges, where we can find it. Other companies often sell open-weight models too, sometimes for much less, and those offers change daily. DeepSeek charges double at peak hours, so we show its off-peak rate. Prices for closed models, and the list of new releases, refresh automatically from OpenRouter's public catalogue. Prices never affect the consensus score.

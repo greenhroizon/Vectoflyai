@@ -4,7 +4,7 @@ seo: Open-Weight vs Closed AI Models: The Gap in December 2026
 description: On one index, the best open-weight models trail by 22 points. On another, they match closed models from three to six months earlier.
 date: 2026-12-23
 updated: 2026-12-25
-note: Corrected on 25 December. We first described Kimi K3.2 Flash and MiniMax M4 as downloadable. Their makers have promised the weights, but we found no sign that either had been released. Only Kimi K3.1 Pro belongs in the comparison today.
+note: Corrected on 25 December. We first described Kimi K3.2 Flash and MiniMax M4 as downloadable. Their makers have promised the weights, but we found no sign that either had been released. We have also added DeepSeek V4.1 Flash 1214, whose MIT licence we have now confirmed, and changed the section on cost to match.
 order: 16
 topic: rankings
 alt: Two climbing paths, the second following the first a few steps behind
@@ -23,11 +23,11 @@ First, a word on terms. An open-weight model is one whose trained innards have b
 
 ## Measured in points
 
-{{bars Intelligence Index, leading closed models and the best open-weight one | - | Claude Opus 5.6 (closed)=65, GPT-6.3 Astra (closed)=61, Gemini 4 Neon (closed)=59, Kimi K3.1 Pro (open)=43, Mistral 5 Flash (open)=37}}
+{{bars Intelligence Index, leading closed models and the best open-weight one | - | Claude Opus 5.6 (closed)=65, GPT-6.3 Astra (closed)=61, Gemini 4 Neon (closed)=59, Kimi K3.1 Pro (open)=43, DeepSeek V4.1 Flash 1214 (open)=38}}
 
-On the Intelligence Index, the strongest model you can actually download is [Kimi K3.1 Pro](/models/kimi-k3-1-pro), with 43. The best closed model has 65.
+On the Intelligence Index, the strongest model you can actually download is [Kimi K3.1 Pro](/models/kimi-k3-1-pro), with 43. [DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) is next with 38. The best closed model has 65.
 
-Two others will join it if their makers keep their word. [MiniMax M4](/models/minimax-m4) and [Kimi K3.2 Flash](/models/kimi-k3-2-flash) score about the same, and both have been announced as open-weight. At the time of writing you can use them through their makers but, as far as we can find, you can't download either. We'd wait for the files before building a plan around them.
+Two others will join them if their makers keep their word. [MiniMax M4](/models/minimax-m4) and [Kimi K3.2 Flash](/models/kimi-k3-2-flash) score about the same, and both have been announced as open-weight. At the time of writing you can use them through their makers but, as far as we can find, you can't download either. We'd wait for the files before building a plan around them.
 
 That's a big difference. To give it some scale, [GPT-6.1 Terra](/models/gpt-6-1-terra), which OpenAI sells as a budget option at a dollar in and five dollars out, scores 47. So by this measure the finest model you can own outright sits slightly below the cheap end of what you can rent.
 
@@ -70,10 +70,11 @@ Many people assume that open models are the economical choice. On the figures we
 | Kimi K3.2 Flash (weights promised) | $1.54 | not listed | 43 |
 | MiniMax M4 (weights promised) | $1.91 | 32.0 | 43 |
 | Kimi K3.1 Pro | $4.59 | 40.5 | 43 |
+| DeepSeek V4.1 Flash 1214 | $0.97 | not listed | 38 |
 | GPT-6.1 Terra (closed) | $1.08 | 17.3 | 47 |
 | GPT-6.2 Sol (closed) | $1.14 | 11.5 | 54 |
 
-These are average costs for finishing one of the Artificial Analysis tasks, using each model through an API. Look at the bottom two rows. The most efficient closed models came out cheaper per task than any of the open ones, finished sooner, and scored higher.
+These are average costs for finishing one of the Artificial Analysis tasks, using each model through an API. Look at the bottom two rows. The most efficient closed models cost less per task than every model above them that scores in the forties, and they scored higher. DeepSeek is the exception on price. It undercuts them by a few cents, and gives up nine points or more to do it.
 
 The likely reason is that they get to an answer with less writing, which [matters more than the price of each token](/research/token-price-is-not-task-cost). Whatever the cause, "we'll use open weights to save money" is a weaker argument than it was a year ago, at least if you're paying somebody else to host them.
 
@@ -93,7 +94,7 @@ And you're not tied to a single seller. If one hosting company puts its prices u
 
 ## Two things to check first
 
-Read the licence, all of it. "Open weights" describes how the file is distributed and says nothing about what you're allowed to do with it. Some licences restrict commercial use, some set limits on the number of users, and some rule out particular industries. Where our tables say "Check licence", it means we haven't confirmed the terms, and you should before building on it.
+Read the licence, all of it. "Open weights" describes how the file is distributed and says nothing about what you're allowed to do with it. DeepSeek uses the MIT licence, which allows almost anything. Kimi K3.1 Pro adds conditions for very large businesses. Others limit commercial use or the number of users. Where our tables say "Check licence", it means we haven't confirmed the terms, and you should before building on it.
 
 Then be realistic about size. The models at the top of the open rankings are very large. Kimi K3.1 Pro has 2.8 trillion parameters and takes up about 1.56 terabytes. It won't run on a laptop, and running it well takes serious machines and somebody who knows how to look after it. Smaller open models are much easier to live with, and they'll score well below the figures quoted here. When someone tells you that open models have caught up, ask which one they mean and what it's running on.
 

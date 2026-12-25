@@ -3,6 +3,8 @@ title: Token price is not task cost: the seven-fold gap between twins
 seo: Token Price vs Task Cost: What AI Models Really Cost
 description: Two models with identical token prices can differ by almost seven times in what a finished job costs. The reason is how much they write.
 date: 2026-12-23
+updated: 2026-12-25
+note: Corrected on 25 December. For a few open-weight models we had used the lowest reseller price instead of the maker's own. We now use the maker's price, so one pair in the table and the correlation have changed.
 order: 3
 topic: cost-and-speed
 alt: Two identical coins lead to bars of very different length
@@ -26,12 +28,12 @@ That's a gap of almost seven times between two products with the same sticker. I
 | Claude Sonnet 5.6 | $4.00 | $7.89 | 59 |
 | GPT-6.3 Astra | $16.00 | $8.06 | 61 |
 | Claude Fable 5.2 | $16.00 | $32.63 | 62 |
-| Mistral 5 Flash | $0.12 | $0.99 | 37 |
+| Mistral 5 Nano | $0.15 | $0.58 | 33 |
 | Muse Ember 1.1 | $0.14 | $0.09 | 37 |
 
-We picked these pairs because the token prices are the same or very close, which makes the comparison easy to follow. ("Blended" here means a mix of three input tokens to one output token, a common rule of thumb.) Going down the table, the task costs differ by factors of 6.9, 4.0 and 11.2.
+We picked these pairs because the token prices are the same or very close, which makes the comparison easy to follow. ("Blended" here means a mix of three input tokens to one output token, a common rule of thumb.) Going down the table, the task costs differ by factors of 6.9, 4.0 and 6.6.
 
-The last pair is the most striking. [Muse Ember 1.1](/models/muse-ember-1-1) and [Mistral 5 Flash](/models/mistral-5-flash) have the same Intelligence Index score, 37, and Mistral's tokens are very slightly cheaper. Per task, Mistral costs eleven times as much. Nobody looking at a price page would guess that.
+The last pair is the most striking. [Muse Ember 1.1](/models/muse-ember-1-1) and [Mistral 5 Nano](/models/mistral-5-nano) sit a cent apart on token price. Per task, Nano costs more than six times as much, and it scores four points lower. Nobody looking at a price page would guess that.
 
 In fairness to Sonnet, it did score five points more than Sol, and Fable scored one more than Astra. Some of the extra money is buying something. The question is whether you'd have agreed to the deal if you'd seen it written down.
 
@@ -49,7 +51,7 @@ We can't tell you how these three add up for any particular model, because the p
 
 ## Is the price list useless, then?
 
-No, and it would be silly to pretend otherwise. We have both a token price and a task cost for 23 models. Put them in order by each measure and the two lists broadly match, with a rank correlation of 0.88. If a model's tokens are expensive, its tasks usually are too.
+No, and it would be silly to pretend otherwise. We have both a token price and a task cost for 29 models. Put them in order by each measure and the two lists broadly match, with a rank correlation of 0.86. If a model's tokens are expensive, its tasks usually are too.
 
 The trouble is with the exceptions, because you can't spot them from the price list. [Claude Haiku 5.5](/models/claude-haiku-5-5) is a good example. At ten cents in and fifty cents out, it looks like one of the great bargains, exactly a tenth of the price of [GPT-6.1 Terra](/models/gpt-6-1-terra). In the Artificial Analysis run, a task on Haiku cost $2.28 and a task on Terra cost $1.08. The model with tokens at a tenth of the price was twice as expensive to use, and it scored 13 points lower.
 
