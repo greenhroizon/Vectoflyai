@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: What information Vectofly collects, why, who receives it and the choices you have.
-updated: 2026-12-23
+updated: 2026-12-25
 legal: yes
 ---
 ## Who we are
@@ -16,8 +16,9 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 - **Email.** If you write to us, we receive your address and whatever you include in the message.
 - **Tool inputs.** Figures you enter in the cost calculator stay in your browser. Models you choose on the compare page appear in the page address, so they can be included in ordinary server logs.
 - **Display preference.** If you switch between light and dark themes, your choice is saved in your browser. The same is true when you close the notice about new data.
-- **Advertising data.** We use Google AdSense. Google and its partners may collect information through cookies and similar technologies, as described below.
-- **Analytics data.** If we use analytics, Google Analytics may collect information about visits in the same way.
+- **Cookie choice.** We save whether you accepted or rejected advertising cookies, and when, in your browser.
+- **Advertising data.** We use Google AdSense. If you accept advertising cookies, Google and its partners may collect your IP address, browser and device details, the pages you view here and how you interact with ads.
+- **Analytics data.** We do not use an analytics service at present. If we add Google Analytics, it will load only for people who accept.
 
 ## Why we use it
 
@@ -26,32 +27,40 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 | Deliver and secure the site | Technical data | Legitimate interests |
 | Answer your message | Email | Legitimate interests, or steps you asked us to take |
 | Remember your theme | Display preference | Needed for a feature you asked for |
-| Understand how the site is used | Analytics data | Consent, where the law requires it |
-| Show and measure advertising | Advertising data | Consent, where the law requires it |
+| Remember your cookie choice | Cookie choice | Legitimate interests, so that we do not keep asking |
+| Understand how the site is used, if we add analytics | Analytics data | Consent |
+| Show and measure advertising | Advertising data | Consent |
 
-## Advertising
+## Google advertising and third-party cookies
 
-We use Google AdSense to show ads. This means that:
+We use Google AdSense, an advertising service run by Google, to show ads. **Google's ad code does not load, and no advertising cookies are set, until you press Accept in our cookie message.** If you reject, or make no choice, you will not see ads from Google here.
+
+If you accept:
 
 - Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this website or other websites.
 - Google's advertising cookies let Google and its partners serve ads to you based on your visits to this site and other sites on the internet.
+- Those cookies are third-party cookies, such as `IDE` from Google's doubleclick.net, and cookies that Google's code sets on our own domain, such as `__gads`. Our [cookie policy](/cookies) lists them.
+- Other advertising companies that work with Google may also use cookies, web beacons or similar tools. Google publishes a [list of these vendors with links to their sites](https://support.google.com/admanager/answer/94149), where you can read how to opt out.
 - You can opt out of personalised advertising in [Google's Ads Settings](https://adssettings.google.com).
+- You can withdraw consent at any time through [Cookie settings](#cookie-settings) at the bottom of every page.
 - You can opt out of some other vendors' use of cookies for personalised advertising at [aboutads.info](https://www.aboutads.info/choices/) or, in Europe, [youronlinechoices.eu](https://www.youronlinechoices.eu/).
 
-Google explains [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). In the European Economic Area, the United Kingdom and Switzerland, you will be asked for consent before cookies are used for personalised ads.
+Google explains [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). If you are in the European Economic Area, the United Kingdom or Switzerland, Google may show a second message of its own that covers its advertising partners.
+
+If your browser sends a Global Privacy Control signal, we treat it as a rejection unless you choose otherwise here.
 
 ## Analytics
 
-We may use Google Analytics to see which pages are read and how visitors reach them. You can block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout) or by refusing analytics cookies where a choice is offered.
+We do not use analytics cookies at present. If we add Google Analytics to see which pages are read, it will stay off until you accept, and we will update this policy. You can also block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## Who receives information
 
 - **Vercel**, which hosts the site
 - **Our email provider**, which stores messages you send us
-- **Google and its advertising partners**, for advertising, and for analytics if it is active
+- **Google and its advertising partners**, for advertising, if you accept
 - **Authorities**, where the law requires it
 
-Prices and new-release data come from OpenRouter through our own server, so OpenRouter does not receive your IP address from this site. We do not sell personal information for money. Some US state laws treat sharing data for personalised ads as a "sale" or "sharing", and you can opt out as described under Your rights.
+Prices and new-release data come from OpenRouter through our own server, so OpenRouter does not receive your IP address from this site. We do not sell personal information for money. Some US state laws treat sharing data for personalised ads as a "sale" or "sharing", and you can opt out through [Cookie settings](#cookie-settings).
 
 ## International transfers
 
@@ -59,7 +68,7 @@ These companies may process information outside your country, including in the U
 
 ## How long we keep it
 
-We keep email for as long as we need it to deal with your message and for a reasonable period afterwards. Our hosting provider keeps logs for a limited time under its own policy. Your theme choice stays in your browser until you clear it.
+We keep email for as long as we need it to deal with your message and for a reasonable period afterwards. Our hosting provider keeps logs for a limited time under its own policy. Your theme choice stays in your browser until you clear it. We ask about cookies again after 180 days.
 
 ## Your rights
 

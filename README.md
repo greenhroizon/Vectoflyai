@@ -21,9 +21,9 @@ Needs Node 20 or newer. Run `npm run dev`, then open http://localhost:3000
 
 1. **Google Search Console:** add the site and submit `https://vectofly.com/sitemap.xml`. If you verify with a tag, paste its code into `googleSiteVerification` in `site.config.json`.
 2. **Email:** make sure `contact@vectofly.com` receives mail before you apply for ads.
-3. **AdSense:** your code (`ca-pub-7644045441600017`) is already in the head of every page, and `ads.txt` is created on each build. In AdSense, add the site, check that `ads.txt` shows as found, and switch on Auto ads. To place fixed ad units as well, add their slot IDs under `slots` in `site.config.json`.
+3. **AdSense:** your code (`ca-pub-7644045441600017`) is already in the head of every page (except search and 404), but it stays switched off until a visitor presses Accept in the cookie bar, and `ads.txt` is created on each build. In AdSense, add the site, check that `ads.txt` shows as found, and switch on Auto ads. To place fixed ad units as well, add their slot IDs under `slots` in `site.config.json`.
 4. **Consent message:** in AdSense, open **Privacy & messaging** and publish the European regulations message. Google requires it for personalised ads in the EEA, UK and Switzerland.
-5. **Analytics (optional):** add your ID to `googleAnalyticsId`. For European visitors, set up consent for analytics cookies too.
+5. **Analytics (optional):** add your ID to `googleAnalyticsId`. It will also wait for the visitor to accept.
 
 ## Update the rankings (any time, within 3 to 5 days)
 

@@ -13,7 +13,8 @@
   });
   // New data notice: shown once per update, after the reader has had a moment with the page
   var nt = $('#notice');
-  if (nt) {
+  var showNotice = function () {
+    if (!nt) return;
     var seen = null; try { seen = localStorage.getItem('seen-update'); } catch (e) {}
     if (seen !== nt.dataset.id) {
       setTimeout(function () { nt.hidden = false; }, 4000);
@@ -22,7 +23,41 @@
       $$('a', nt).forEach(function (a) { a.addEventListener('click', shut); });
       d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !nt.hidden) shut(); });
     }
-  }
+  };
+
+  // Consent: advertising and analytics scripts stay switched off until the visitor accepts. A choice lasts 180 days.
+  var cb = $('#consent'), noticeDue = true;
+  var readChoice = function () { try { var c = JSON.parse(localStorage.getItem('cookie-choice')); return c && Date.now() - c.at < 180 * 864e5 ? c.choice : null; } catch (e) { return null; } };
+  var allow = function () {
+    d.documentElement.classList.add('ads-ok');
+    $$('script[data-consent]').forEach(function (o) {
+      var s = d.createElement('script');
+      [].forEach.call(o.attributes, function (a) { if (a.name !== 'type' && a.name !== 'data-consent') s.setAttribute(a.name, a.value); });
+      s.text = o.text; o.parentNode.replaceChild(s, o);
+    });
+  };
+  var clearCookies = function () {
+    d.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim(); if (!/^(__gads|__gpi|__eoi|_ga|_gid|_gat|_gac_|_gcl_)/.test(n)) return;
+      ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')].forEach(function (x) { d.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + x; });
+    });
+  };
+  var ready = function () { if (noticeDue) { noticeDue = false; showNotice(); } };
+  var choice = readChoice(), current = choice;
+  if (!choice && navigator.globalPrivacyControl) current = 'no';
+  if (current === 'yes') allow();
+  if (current) ready(); else cb.hidden = false;
+  $$('[data-choice]', cb).forEach(function (b) {
+    b.addEventListener('click', function () {
+      var was = current; current = b.dataset.choice;
+      try { localStorage.setItem('cookie-choice', JSON.stringify({ choice: current, at: Date.now() })); } catch (e) {}
+      cb.hidden = true;
+      if (current === 'no') { clearCookies(); if (was === 'yes') { location.reload(); return; } }
+      else if (was !== 'yes') allow();
+      ready();
+    });
+  });
+  $$('#cookie-settings, a[href="#cookie-settings"]').forEach(function (e) { e.addEventListener('click', function (v) { v.preventDefault(); if (nt) nt.hidden = true; cb.hidden = false; cb.focus(); }); });
   var key = function (s) { return String(s).toLowerCase().replace(/[^a-z0-9]/g, ''); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var usd = function (v) { return v == null ? '–' : '$' + (v < 1 ? String(+v.toFixed(3)).replace(/^0\.(\d)$/, (_, d) => '0.' + d + '0') : v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 })); };

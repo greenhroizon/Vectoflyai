@@ -1,7 +1,7 @@
 ---
 title: Cookie policy
 description: The cookies and browser storage used on Vectofly, and how to control them.
-updated: 2026-12-23
+updated: 2026-12-25
 legal: yes
 ---
 ## What cookies are
@@ -14,14 +14,29 @@ Cookies are small files that a website saves in your browser. Similar tools, suc
 |---|---|---|---|
 | `theme` (local storage) | Vectofly | Remembers whether you chose the light or dark theme | Until you clear it |
 | `seen-update` (local storage) | Vectofly | Remembers that you closed the notice about new data | Until you clear it |
-| Advertising cookies | Google and its partners | Show ads, limit how often you see them, measure results and prevent fraud | Set by Google |
-| Analytics cookies | Google Analytics | Count visits and see which pages are read | Set by Google |
+| `cookie-choice` (local storage) | Vectofly | Remembers whether you accepted or rejected advertising cookies | We ask again after 180 days |
 
-The `theme` entry is saved only after you use the theme button, and `seen-update` only after you close the new data notice. We use Google AdSense, so advertising cookies may be set when you visit. Analytics cookies are used only if analytics is active. Where the law requires it, both are used only with your consent.
+These are saved only after you use the feature they belong to. They are not used for advertising.
+
+## Advertising cookies, only if you accept
+
+Google AdSense may set these. Durations come from Google's own list and can change.
+
+| Cookie | Set on | Purpose | How long it lasts |
+|---|---|---|---|
+| `__gads` | vectofly.com, by Google's code | Lets the site show Google ads | 13 months |
+| `IDE` | doubleclick.net (third party) | Shows and, if allowed, personalises Google ads | 13 months in the EEA, UK and Switzerland, 24 months elsewhere |
+| `DSID` | Google (third party) | Applies a signed-in user's ad settings on other sites | 2 weeks |
+| `id` | Google (third party) | Remembers that you turned personalised ads off | 13 months in the EEA, UK and Switzerland, 24 months elsewhere |
+
+Google's advertising partners may set others.
+
+We do not use analytics cookies at present. If we add them, they will also wait for you to accept.
 
 ## Your choices
 
-- **Consent message.** Where the law requires consent, you will see a message that lets you accept, refuse or manage choices. You can change your mind later through the privacy link that comes with that message.
+- **Our cookie message.** On your first visit you can accept or reject advertising cookies. Until you accept, Google's ad code does not load.
+- **Change your mind.** Open [Cookie settings](#cookie-settings) at the bottom of any page. If you reject after accepting, we stop loading Google's ad code and delete its cookies from our domain. Cookies on Google's own domains have to be cleared in your browser.
 - **Google Ads Settings.** Turn off personalised ads at [adssettings.google.com](https://adssettings.google.com).
 - **Browser settings.** You can block or delete cookies in your browser. Vectofly's pages and tools will still work.
 
