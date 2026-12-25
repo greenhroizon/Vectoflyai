@@ -27,7 +27,9 @@ for (const p of posts) { p.minutes = Math.max(2, Math.round(p.words / 220)); p.t
 const pages = read('content/pages');
 const updates = JSON.parse(fs.readFileSync('data/updates.json', 'utf8'));
 if (updates[0].date !== cfg.dataDate) console.warn(`Note: dataDate is ${cfg.dataDate} but the newest entry in data/updates.json is ${updates[0].date}.`);
-const ctx = { before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
+const reviews = JSON.parse(fs.readFileSync('data/reviews.json', 'utf8'));
+for (const [u, d] of Object.entries(reviews)) if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) throw new Error(`data/reviews.json: ${u} needs a date like 2026-12-26`);
+const ctx = { reviews, before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
 
 fs.rmSync('dist', { recursive: true, force: true }); fs.cpSync('static', 'dist', { recursive: true });
 const urls = [];
@@ -51,6 +53,8 @@ put('/updates', updatesPage(ctx), { priority: '0.6' }); put('/team', teamPage(ct
 put('/site-map', sitemapPage(ctx), { priority: '0.3' });
 put('/search', searchPage(ctx), { index: false });
 put('/404', notFound(ctx), { index: false });
+
+for (const u of Object.keys(reviews)) if (!urls.some((x) => x.url === u)) throw new Error('data/reviews.json: no such page ' + u);
 
 const U = (u) => cfg.url + (u === '/' ? '/' : u), w = (f, s) => fs.writeFileSync('dist/' + f, s);
 w('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map((u) => `<url><loc>${U(u.url)}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority>${u.image ? `<image:image><image:loc>${cfg.url + u.image}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`);

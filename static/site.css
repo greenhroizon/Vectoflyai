@@ -176,3 +176,5 @@ html:not(.ads-ok) .ad{display:none}
 .verdict{font-size:1.2rem;max-width:52rem;border-top:3px solid var(--mag);padding-top:1rem;margin:1.4rem 0 1.2rem}
 .topicnote{margin-top:3rem}
 @media (min-width:901px) and (max-width:1240px){#nav{gap:.25rem .85rem}#nav a{font-size:.9rem}#nav .theme{font-size:.85rem;padding:.45rem .6rem}}
+.rv{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font-weight:600}.rv svg{width:1.15rem;height:1.15rem;fill:none;stroke:var(--mag);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}.rvend{padding-bottom:2rem}
+.qc{border-top:2px solid var(--ink);margin-top:3rem;padding-top:1rem}.prose .qc h2,.qc h2{font-size:1.15rem;margin:0 0 .5rem}.qc ul{list-style:none;padding:0;margin:0;font-size:.95rem}.qc li{padding:.25rem 0;margin:0}
