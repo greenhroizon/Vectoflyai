@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "name": "Vasu Dev",
+  "role": "Team Leader",
+  "bio": "",
+  "photo": "",
+  "link": ""
+ },
+ {
+  "name": "Kunal",
+  "role": "Writer",
+  "bio": "",
+  "photo": "",
+  "link": ""
+ },
+ {
+  "name": "Ansh",
+  "role": "Researcher",
+  "bio": "",
+  "photo": "",
+  "link": ""
+ },
+ {
+  "name": "Nishant",
+  "role": "Publisher",
+  "bio": "",
+  "photo": "",
+  "link": ""
+ }
+]

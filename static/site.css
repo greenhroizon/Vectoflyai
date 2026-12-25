@@ -183,3 +183,4 @@ html:not(.ads-ok) .ad{display:none}
 .studies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 4rem;margin-top:2rem}.studies>section{border-top:2px solid var(--ink);padding-top:1rem;scroll-margin-top:1rem}.studies h2{font-size:1.35rem;margin:0 0 .3rem}.studies h3{margin:0 0 .4rem}.studies p{margin:.4rem 0}
 @media (max-width:760px){.studies{grid-template-columns:minmax(0,1fr)}}
 .people{display:grid;gap:2rem;margin:2rem 0}.people>section{display:flex;gap:1.6rem;align-items:flex-start;border-top:2px solid var(--ink);padding-top:1.2rem}.people img{width:10rem;height:10rem;object-fit:cover;flex:none}.people h2{margin:0}.people>section>div{max-width:42rem}@media (max-width:560px){.people>section{display:block}}
+@media (min-width:700px){.people{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 4rem}}

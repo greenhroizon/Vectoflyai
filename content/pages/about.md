@@ -39,7 +39,7 @@ Vectofly is free to read. We show advertising through Google AdSense to cover ou
 
 ## Who we are
 
-Vectofly is run by a small team, credited on articles as the [Vectofly Team](/team). We use AI tools to help draft articles, and we set out how in our [editorial policy](/editorial-policy).
+Vectofly is run by a team of four: Vasu Dev (Team Leader), Kunal (Writer), Ansh (Researcher) and Nishant (Publisher). Articles are credited to the [Vectofly Team](/team). We use AI tools to help draft articles, and we set out how in our [editorial policy](/editorial-policy).
 
 ## Get in touch
 
