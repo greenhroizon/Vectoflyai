@@ -12,6 +12,7 @@ source: AI hallucination rate in 2026 | https://marketintelligencetools.com/repo
 source: AA-Omniscience paper | https://arxiv.org/abs/2511.13029 | Used for scoring rules and limitations; describes the first version of the test
 faq: Which AI model hallucinates the least? | On AA-Omniscience, Gemini 4 Carbon at medium effort and Gemini 4 Argon had the lowest rate, at 4%. Both also leave many questions unanswered, which is how they keep the rate down.
 faq: Why do hallucination rates differ so much between websites? | They come from different tests that divide by different things. A rate for summarising a document cannot be compared with a rate for answering questions from memory.
+source: Vectofly: our own result for this article | /our-studies#ai-hallucination-knowledge-vs-honesty | Method and result; worked out from public figures on 25 December 2026
 ---
 Which would you rather have working for you?
 
@@ -82,6 +83,17 @@ It depends on what happens after you get the answer.
 *If you can't decide,* you're probably in the second group. Most business uses are closer to it than people admit, because checking is dull and tends to stop after a fortnight.
 
 And if you'd like most of A's knowledge with something close to B's manners, that's Opus 5.6.
+
+We tried to settle it with a price. Give each model a point for a right answer and take away a penalty for a wrong one, then keep raising the penalty.
+
+| A wrong answer costs | Winner | GPT-6.3 Astra finishes |
+|---|---|---|
+| Nothing | Claude Fable 5.2 | 4th of 11 |
+| 1 point | Claude Opus 5.6 | 8th |
+| 5 points | Claude Opus 5.6 | 9th |
+| 10 points | Gemini 4 Hydrogen | 9th |
+
+Hydrogen knows less than almost anything else on the list, and when mistakes are dear enough it's the best of the lot. We don't think there's a right penalty. There's yours, and it's worth writing down before you choose.
 
 ## Making any of them more honest
 

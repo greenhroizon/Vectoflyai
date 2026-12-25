@@ -14,6 +14,7 @@ source: AI.info: Epoch Capabilities Index | https://ai.info/tracker/benchmarks/e
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Read 25 December 2026
 faq: Is Claude Opus 5.6 now the best AI model? | It has the highest Intelligence Index score and ties for second on Epoch's index. GPT-6.3 Astra still leads Arena's text and web boards and ranks first overall on Vectofly, by less than a point.
 faq: Why is Opus 5.6 missing from Arena Text? | Arena waits until a model has enough votes before publishing a rating. The version of the text board we saw on 25 December did not yet include it.
+source: Vectofly: our own result for this article | /our-studies#claude-opus-5-6-first-independent-results | Method and result; worked out from public figures on 25 December 2026
 ---
 On Wednesday we made three predictions about Claude Opus 5.6 and said they'd take a few weeks to settle. They took about a day. Here they are, marked.
 
@@ -76,6 +77,17 @@ There's a lesson in how the attention fell. Launches are reported from the top d
 ## Still blank
 
 **Arena Text.** Recent Claude models have tended to sit in the middle of its top ten and not at the front. We ran the sums. If Opus 5.6 lands around 1,510, its consensus score slips by two or three points. To draw level with Astra overall it would need to beat Astra's 1,552 on that board, which no model has managed so far.
+
+Here's the whole sum, from our own ranking:
+
+| If Arena Text gives Opus 5.6 | Its consensus score | Astra's | Its rank |
+|---:|---:|---:|---:|
+| 1,500 | 89.2 | 95.7 | 3 |
+| 1,510 | 92.1 | 95.7 | 2 |
+| 1,530 | 94.8 | 95.7 | 2 |
+| 1,560 | 95.2 | 95.2 | Tied for first |
+
+The drop between 1,510 and 1,500 is steep because several models are bunched there, and each one it falls behind costs it a win.
 
 **The same boards at full effort**, for the reason above.
 

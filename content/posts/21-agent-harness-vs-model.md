@@ -12,6 +12,7 @@ source: Vals AI: Terminal-Bench 4.1 | https://www.vals.ai/benchmarks/terminal-be
 source: Vals AI: Terminal-Bench-Science | https://www.vals.ai/benchmarks/terminal-bench-science | Leaderboard dated 21 December 2026
 source: T1: Terminal Agent Reinforcement Learning | https://arxiv.org/abs/2609.11042 | Used for one comparison of the same model in two harnesses
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Used for the best entries on tbench.ai, read 19 December 2026
+source: Vectofly: our own result for this article | /our-studies#agent-harness-vs-model | Method and result; worked out from public figures on 25 December 2026
 ---
 *A memo to anyone who has spent the last year writing instructions for an AI agent.*
 
@@ -79,6 +80,18 @@ Check the version of the test as well. Terminal-Bench 2.1, 4.0 and 4.1 share a n
 **If you haven't built anything yet.** Start with a ready-made harness and your own tasks. A benchmark can tell you one is five points better on average. It can't tell you which one gets on with your codebase. Build your own only when you can name the thing the ready-made one does wrong.
 
 **How sure are we?** Fairly. The authors built Freehand and ran the comparisons themselves, so we'd like to see someone else repeat them. Scores moved about between rounds, sometimes by several points. A result that holds across eleven settings and five benchmarks is unlikely to be a fluke, but read "about five points" as "a few points, probably".
+
+We did that sum for you. Take 4,000 tokens of rules, resent at each of 40 steps, for a thousand jobs a month, with no caching:
+
+| Model | The rulebook alone, per month |
+|---|---:|
+| GPT-6.3 Astra | $1,280 |
+| Claude Opus 5.6 | $640 |
+| Claude Sonnet 5.6 | $320 |
+| Gemini Helium | $240 |
+| DeepSeek V4.1 Flash 1214 | $24 |
+
+Caching would cut those a good deal. Even so, on the top row, every rule you delete is a small pay rise.
 
 **One small experiment, if you try nothing else.** Pick the ten rules you're proudest of. Run your test cases with them and without them, three times each. Keep the ones whose absence you can actually measure.
 

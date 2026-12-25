@@ -11,6 +11,7 @@ source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-20
 source: Evaluating Open-Ended Decision-Making with LLM-as-Environment | https://arxiv.org/abs/2612.02437 | We worked from a published summary of this paper
 source: EvalOpt: Evolving Evaluators for Open-Ended Tasks | https://arxiv.org/abs/2612.02431 | We worked from a published summary of this paper
 layout: essay
+source: Vectofly: our own result for this article | /our-studies#ai-judgement-gap | Method and result; worked out from public figures on 25 December 2026
 ---
 Everyone quoted the 40 hours. METR's November report said that the best public AI models could finish tasks that take a skilled person a working week, about half the time, and that was the end of most people's reading. The passage worth reading is a shorter one further down, about what happens to the same models when nobody is keeping score.
 
@@ -43,6 +44,8 @@ What does this mean on an ordinary Tuesday? Take a job apart and you can usually
 Everything on the left has a check that doesn't depend on opinion. Everything on the right needs someone who understands why the work is being done. The left-hand items are often most of the hours, and the right-hand items are most of the value. A person who used to spend four days fixing things and one day deciding what to fix can now spend nearly the whole week deciding. Whether that's a promotion or a loss depends a great deal on the person, and on how it's handled.
 
 Try it on something you know well. Take the monthly report that somebody on your team puts together. Pulling the figures, checking them against the ledger, drawing the charts and writing the first draft all sit on the left. Noticing that one figure is odd, and knowing it's odd because of something a customer said in March, sits on the right. In most teams the same person does both, and nobody has ever written down where one ends and the other begins.
+
+We have a small case of our own. On Christmas Day we audited this website. An automatic checker had already been over every page, looking at links, addresses and formatting, and reported no problems. Then we compared the content with its sources. That turned up four prices taken from the wrong kind of seller, two wrong release dates, thirty dates that were incomplete, thirteen licences nobody had confirmed and six missing prices. Fifty-five things, and the checker had seen none of them. Every one was easy to verify once somebody had thought to ask. The thinking-to-ask was the whole job, and it sits firmly in the right-hand column.
 
 There's a cost to this that no benchmark will pick up. Judgement is learned by doing the left-hand work. A junior analyst who has read forty contracts develops a feel for the odd clause in the forty-first. If an agent reads all forty, the junior never gets the feel, and in ten years there's nobody to put in the right-hand column. If you manage people, that's a better thing to worry about than whether the horizon is 40 hours or 60.
 

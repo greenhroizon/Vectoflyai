@@ -15,6 +15,7 @@ source: The Reliability Gap in Benchmark Auditing | https://arxiv.org/abs/2606.0
 source: Portuguese benchmark contamination study, LREC 2026 | https://aclanthology.org/2026.lrec-1.374.pdf | Read in part
 source: Taught Alike, Graded Alike | https://arxiv.org/abs/2612.02380 | Read in part; used for errors in the MMLU answer key
 source: NE2NE contamination study | https://ne2ne.com/research/contamination-paper | Summary page; not peer reviewed as far as we know
+source: Vectofly: our own result for this article | /our-studies#benchmark-contamination-what-we-know | Method and result; worked out from public figures on 25 December 2026
 ---
 This is a short review of what's been published in 2026 on benchmark contamination, which is when test questions turn up in a model's training data. For each finding we give the evidence and how much weight we'd put on it.
 
@@ -63,6 +64,14 @@ This matters because an accusation of contamination is serious. It suggests that
 Researchers at the University of Colorado Boulder looked at 69 questions in MMLU, a widely quoted knowledge test, where twelve leading models all disagreed with the official answer. They could settle 63. In every one of those, the key was wrong and the models were right.
 
 The best model they tested got 169 questions "wrong", and more than half of those had a faulty key. So at the top of an old benchmark, part of what's measured is willingness to repeat other people's mistakes. A contaminated model that had memorised the key would beat an honest one that knew the subject. We tell [the longer version of that story](/research/better-models-same-mistakes) elsewhere.
+
+## Our own test: what would one leaked board do to our ranking?
+
+*Our confidence: high for our table, which is all it covers.*
+
+The study in Finding 2 saw contamination add nearly nine points. So we took each of the 28 ranked models that has an Intelligence Index score, pretended it had gained nine points it didn't deserve, and recalculated everything.
+
+On that board alone, a cheat like that climbs 5.4 places on average and as many as nine. In our combined ranking it climbs 2.9 on average and seven at worst. Using five unlike boards roughly halves the damage. It doesn't remove it, and we'd have no way of knowing it had happened.
 
 ## Which tests hold up better
 

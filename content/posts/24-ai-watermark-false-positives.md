@@ -8,6 +8,7 @@ order: 9.1
 topic: evaluation-science
 alt: A field of small seals in which a few false ones stand out in magenta
 source: Are AI Watermarks Valid? | https://arxiv.org/abs/2611.41706 | Read: main text and key tables
+source: Vectofly: our own result for this article | /our-studies#ai-watermark-false-positives | Method and result; worked out from public figures on 25 December 2026
 ---
 **To whoever runs the AI detector at your university, school or company**
 
@@ -54,6 +55,16 @@ Say you process 20,000 essays a year, all honestly written. At exactly 1%, you'l
 Now say a hundred of the 20,000 really were written by AI, and the detector catches every one. You have about 300 flags on your desk. Two out of three point at someone who did nothing wrong, and the detector is behaving precisely as advertised. "Wrong 1% of the time" was never the same as "99% sure about this student". The same arithmetic applies to medical screening and airport security, and it catches people out every time.
 
 Run the sum with your own numbers before you do anything else. How many pieces of work do you check in a year? What share do you honestly believe were written by a machine? If the second number is small, most of your flags will be mistakes however good the software is. If you've been treating each one as a probable cheat, that means you've already been unfair to somebody.
+
+We've done it for you at a few settings. This is the share of flags that would land on honest writers, assuming the detector catches every machine-written piece.
+
+| Really AI-written | At 1% false alarms | At 1.5% | At 3% |
+|---|---:|---:|---:|
+| 1 in 200 | 67% | 75% | 86% |
+| 1 in 50 | 33% | 42% | 60% |
+| 1 in 10 | 8% | 12% | 21% |
+
+The key you were given moves you from left to right in that table. You can't see it happening.
 
 None of this means that nobody cheats. Some people do, and it's maddening to mark their work. But a tool that can't tell you which of three flagged students did it hasn't solved that problem. It has given you two new ones.
 

@@ -16,6 +16,7 @@ source: Arena leaderboard | https://arena.ai/leaderboard | Agent Arena Index, un
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of Arena's December boards
 faq: Which AI leaderboard should I trust? | Trust the one that measures something close to your own work, and check it against a second board built in a different way. Agreement between unlike boards is stronger evidence than any single rank.
 faq: Why did a ranking change overnight? | Usually because a new model was added, the test version changed or a missing result arrived. Look for a changelog and a version number before you read anything into the move.
+source: Vectofly: our own result for this article | /our-studies#why-ai-leaderboards-disagree | Method and result; worked out from public figures on 25 December 2026
 ---
 If you asked seven well-regarded sources to name the best AI model in the week before Christmas, you'd have come away with four names and a tie.
 
@@ -90,6 +91,14 @@ We wanted to put a number on that, so we took the 17 models in our data that hav
 The agreement falls apart when you bring in public voting. Among the seven models that have both an Intelligence Index score and an Arena Text score, the correlation is only 0.29. With so few models, and all of them strong, that figure is shaky. But it fits everything else we've seen. Capability tests agree with each other far more than they agree with popular taste.
 
 That's the finding we'd carry away. Exams agree with exams. Popularity is [something else](/research/what-arena-votes-measure).
+
+## We tried 2,000 rankings of our own
+
+If a ranking depends on how much weight you give each board, how much would the winner change if you picked the weights out of a hat? We did that with our five boards, 2,000 times.
+
+{{bars Share of 2,000 random weightings in which each model came first | % | GPT-6.3 Astra=69.2, Claude Opus 5.6=28.5, Claude Fable 5.2=2.4}}
+
+Nobody else came first even once. Astra and Opus 5.6 were in the top three every single time, and Fable 5.2 in 98% of them. So the *order* of the leaders is partly a choice made by whoever builds the table, and the *names* hardly are. You can check [how we did it](/our-studies).
 
 ## How to use this next time
 

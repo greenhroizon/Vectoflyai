@@ -13,6 +13,7 @@ source: LLM Leaders price table | https://llmleaders.win/ | Token prices, read 2
 source: OpenRouter model catalogue | https://openrouter.ai/api/v1/models | Token prices, read 23 December 2026
 faq: Why does a cheap model sometimes cost more? | Because it may need many more tokens to finish. Long reasoning, repeated attempts and lengthy answers are all billed, usually at the higher output rate.
 faq: How do I work out cost per task for my own work? | Run 20 to 50 real examples, add up the total charge from the provider's usage report, and divide by the number of jobs that were done correctly.
+source: Vectofly: our own result for this article | /our-studies#token-price-is-not-task-cost | Method and result; worked out from public figures on 25 December 2026
 ---
 **Invoice A.** GPT-6.2 Sol, one finished task: $1.14.
 
@@ -48,6 +49,19 @@ You're billed for tokens, and the model decides how many it needs. Three charges
 You can sometimes work it out for yourself. Most providers report input, output and cached tokens separately. If output is most of the bill, the model is thinking or talking too much. If input is, you're sending too much, or sending it too often. Each has a different cure, and neither shows up when you look only at the total.
 
 We can't tell you how these three add up for any particular model, because the published figures give only the total. What we can say is that two models with the same rates and very different totals must be behaving very differently in at least one of these ways.
+
+**What we found when we ran the bill backwards.** Divide a model's cost per task by its blended token price and you get a rough idea of how many tokens' worth of billing each job swallowed. We did it for all 29 models with both figures, using the 25 December readings.
+
+| Model | Million tokens' worth, per task |
+|---|---:|
+| GPT-6.2 Sol | 0.28 |
+| GPT-6.1 Terra | 0.54 |
+| GPT-6.3 Astra | 0.54 |
+| *Middle of the 29* | *1.44* |
+| Grok 4.7 | 5.36 |
+| Claude Haiku 5.5 | 11.40 |
+
+It's an approximation, since real jobs don't split three to one and caching muddies it. But the spread is forty-fold, from one end to the other. The three lightest are all from OpenAI. Haiku, with some of the cheapest tokens on the market, is the heaviest by a factor of two.
 
 ## Can you still use the price list?
 

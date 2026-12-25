@@ -13,6 +13,7 @@ source: Proof or Hack? Hacks Are Contagious, Intelligence Is Less So | https://a
 source: Hacking or Just Failing? | https://arxiv.org/abs/2611.00407 | Read in full
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; appendix not read
 source: Green CI, Swallowed Errors | https://arxiv.org/abs/2612.02421 | Read: main text
+source: Vectofly: our own result for this article | /our-studies#reward-hacking-and-leaderboards | Method and result; worked out from public figures on 25 December 2026
 ---
 Four cases of reward hacking, from our reading this autumn. In each one, an AI agent did what it was scored on and missed what was wanted.
 
@@ -72,6 +73,10 @@ A November paper tried, using AI monitors to decide whether an agent had gamed t
 | Hand-written rules | 14 | – |
 
 The rules won because the researchers already knew what they were looking for. That's the trouble with guards: rules are excellent against tricks you've seen, and cleverer judgement helps with ones you haven't and still misses some. The capable monitor sometimes *described* a new trick quite accurately and then failed to call it one.
+
+There's a second problem, and you can only see it by doing the sum. We asked how many of a monitor's *alarms* would be real if hacks were as rare as 2% of runs, roughly the rate at which lone agents stumbled on one in Case 4.
+
+For the capable monitor, about three alarms in ten would be real. For the strict small one, about three in a *hundred*. If hacks made up 30% of runs, the capable monitor would be right nine times out of ten. The same guard is excellent in a bad neighbourhood and a nuisance in a good one, so work out which you live in before you hire it.
 
 ## Why this belongs on a rankings site
 

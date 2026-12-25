@@ -9,6 +9,7 @@ seo: Why Better AI Models Make the Same Mistakes
 description: A new study of shared errors has good news about AI knowledge and bad news for anyone who uses one model to check another.
 source: Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes | https://arxiv.org/abs/2612.02380 | Read in part: main text, not all appendices
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; used for judge bias
+source: Vectofly: our own result for this article | /our-studies#better-models-same-mistakes | Method and result; worked out from public figures on 25 December 2026
 ---
 On 69 questions of a famous exam, twelve of the world's best AI models gave the same answer, and all twelve were marked wrong.
 
@@ -69,6 +70,8 @@ The way out is to check by a different route.
 | Two models from similar developers | One model and one rule-based check |
 
 Every suggestion on the right involves something that doesn't share a teacher with the thing being checked. A test suite has no opinions. A source document was written before the model was. A person looking at a random tenth of the output will be tired and inconsistent, and their mistakes will at least be *different* mistakes.
+
+We put numbers on it with a simple calculation. Take two checkers, each right nine times out of ten. If their mistakes have nothing to do with each other, the second one catches 90% of the first one's errors. If their mistakes are correlated at 0.5, which is close to what this study measured among leading models, it catches 45%. At that level, about 60 in every 1,000 answers the pair *agree* on will be wrong. With truly independent checkers it would be 12.
 
 If you do want to lean on several models, find out how often they fail together. Take a hundred questions you know the answers to. Count what the first gets wrong, then how many of those the second gets wrong too. If it's most of them, your second opinion is an echo and you can stop paying for it.
 

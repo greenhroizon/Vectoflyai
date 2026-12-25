@@ -14,6 +14,7 @@ source: Kimi K3.1 Pro: specs, price and open weights | https://www.yottalabs.ai/
 source: MiniMax M4 is called open-weight | https://oneaiapikey.com/resources/blog/minimax-m4-open-weights-status | Used for the status of the MiniMax M4 weights
 source: Moonshot launches Kimi K3.2 Flash | https://opentools.ai/news/kimi-k3-2-flash-pricing-benchmarks-open-weights | Search summary only; used for the status of the weights
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the WebDev board of 22 December 2026
+source: Vectofly: our own result for this article | /our-studies#open-weight-models-gap | Method and result; worked out from public figures on 25 December 2026
 ---
 *Questions about open-weight models, in the order they tend to come up. Figures are from 23 December unless we say otherwise.*
 
@@ -83,6 +84,19 @@ That isn't a safe assumption.
 | GPT-6.2 Sol (closed) | $1.14 | 11.5 | 54 |
 
 These are average costs for the Artificial Analysis tasks, using each model through an API. The closed models in the bottom two rows beat everything above them that scores in the forties, on price and on score. DeepSeek undercuts them by a few cents and gives up nine points or more to do it. The likely reason is that the closed ones [reach an answer with less writing](/research/token-price-is-not-task-cost).
+
+**Is that true across the board, or did you pick awkward examples?**
+
+We checked all of them, using our 25 December data. Eleven open models have an Intelligence Index score, and twenty closed ones do.
+
+| | Open | Closed |
+|---|---:|---:|
+| Median score | 34 | 51.5 |
+| Median cost per task | $1.67 | $3.80 |
+| Median cost per point | 5.1 cents | 9.4 cents |
+| Best score for under $2 a task | 40 | 54 |
+
+So the typical open model *is* cheaper, even for each point it scores. It's the best closed bargains that spoil the picture. If you set a budget of $2 a task, renting gets you 14 more points.
 
 **What if I host it myself?**
 

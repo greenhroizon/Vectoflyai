@@ -12,6 +12,7 @@ source: Why Speculative Decoding Works Better Than Predicted on Sparse MoE Model
 source: The Limits of Speculation | https://arxiv.org/abs/2609.22156 | Title and reference list seen; findings not summarised here
 faq: Should I turn off speculative decoding? | Not automatically. If you run a mixture-of-experts model on your own machine, measure your speed with it on and off, then keep whichever is faster.
 faq: Does this affect models I use through an API? | Only indirectly. The provider chooses and tunes the method. You would see it as faster or slower output.
+source: Vectofly: our own result for this article | /our-studies#speculative-decoding-mixture-of-experts | Method and result; worked out from public figures on 25 December 2026
 ---
 This one starts with something to do, because the answer depends on your computer and not on ours.
 
@@ -56,6 +57,17 @@ In an ordinary model, eight guessed tokens all pass through the same machinery, 
 You can usually tell which kind you've got from the name. "30B-A3B" means 30 billion parameters in total with about 3 billion active at once, which is a mixture of experts. If yours isn't one, most of this article doesn't apply to you and the trick probably works.
 
 You can see now why the kind of text matters too. When the small model guesses badly, the big one has fetched a great many parts to check words it then throws away. When it guesses well, at least the shopping trip produced some shopping. Predictable text softens the penalty. It didn't soften it enough in this study, but your text isn't theirs.
+
+We simulated the shopping. In a layer with 128 experts, where each token uses eight, how many different experts do you have to fetch?
+
+| Tokens checked together | If each picks at random | If half are shared | If 90% are shared |
+|---:|---:|---:|---:|
+| 1 | 1.0× | 1.0× | 1.0× |
+| 2 | 1.9× | 1.5× | 1.1× |
+| 4 | 3.6× | 2.3× | 1.3× |
+| 8 | 6.3× | 4.0× | 1.6× |
+
+Checking eight tokens at random costs over six times the fetching of one, so nearly all the promised saving is gone before you start. If neighbouring tokens mostly want the same experts, the trick works again. Real models fall somewhere in between, which is why you have to measure.
 
 ## The software's share of the blame
 

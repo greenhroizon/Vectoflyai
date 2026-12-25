@@ -11,6 +11,7 @@ source: DiffResearch: Accelerating Deep Research with Diffusion Language Models 
 source: Revisiting the 16x Pretraining Compute Gap | https://arxiv.org/abs/2610.17590 | Read in part: main text, not all appendices
 faq: How is a diffusion language model different from a normal one? | A normal model writes one token after another, from left to right. A diffusion model starts with a rough or blank version of the whole passage and improves all of it over a few steps.
 faq: Are diffusion language models better than normal ones? | They can be much faster at producing long text. In the study described here, quality was about the same. They still cost more to train for the same level of skill.
+source: Vectofly: our own result for this article | /our-studies#diffusion-language-models | Method and result; worked out from public figures on 25 December 2026
 ---
 Diffusion language models have been a laboratory curiosity for years. Two papers this autumn say it's time to take them seriously. We've sorted the claims into three piles.
 
@@ -28,6 +29,8 @@ A group at ITMO University in St Petersburg and a Moscow company called AXXX bui
 | Slow job (90th percentile) | 111.9 s | 16.1 s |
 
 The gain came where a lot of text gets produced. Planning was about 10.7 times faster and writing about 11.7. A long report is the worst case for a typist, since a thousand words means well over a thousand separate steps. A diffusion model handles the whole passage in each pass and doesn't need very many.
+
+Will you see six-fold? Only if you write as much as this system does. We worked backwards from the authors' figures and found that about 92% of the ordinary version's time must have been spent producing text. Then we asked what happens when it isn't. If writing is 80% of your job, the same technology makes it 3.7 times faster. At 60%, 2.2 times. At 20%, only 1.2, and you'd barely notice.
 
 **The reports didn't get worse.** They were marked from 0 to 1. The ordinary model scored 0.390, and the two diffusion settings 0.390 and 0.397. Those differences are too small to mean anything, as the authors say themselves.
 

@@ -54,3 +54,7 @@ Without them, the default images are used. The drawings for the first 25 article
 ## Check before you publish
 
 `npm run check` builds the site and tests every internal link, title, description and block of structured data.
+
+## Our own studies
+
+`python3 studies/run.py` recalculates the results behind the articles and writes `data/studies.json`. The list shown at `/our-studies` is in `studies/about.json`. After a data update, run it again and check the figures quoted in the articles.

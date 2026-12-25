@@ -1,0 +1,226 @@
+[
+ {
+  "n": "02",
+  "slug": "why-ai-leaderboards-disagree",
+  "q": "How much does the winner depend on the weights?",
+  "kind": "Simulation",
+  "how": "We gave our five boards random weights 2,000 times and recalculated the consensus ranking each time.",
+  "result": "GPT-6.3 Astra came first in 69.2% of runs, Claude Opus 5.6 in 28.5% and Claude Fable 5.2 in 2.4%. Nobody else came first."
+ },
+ {
+  "n": "13",
+  "slug": "coding-agents-hidden-bugs",
+  "q": "How often does ordinary code hide its errors?",
+  "kind": "Code survey",
+  "how": "We downloaded the current versions of 105 popular Python packages on 25 December 2026 and counted the error handlers in 25,936 files. Tests and bundled copies of other projects were left out. We chose the packages ourselves, so this is not a random sample.",
+  "result": "Of 23,885 handlers, 20% caught nearly everything. Of those, 18% did nothing with the error. 77 packages had at least one."
+ },
+ {
+  "n": "03",
+  "slug": "token-price-is-not-task-cost",
+  "q": "Which models use the most billing per job?",
+  "kind": "Calculation",
+  "how": "Cost per task divided by blended token price, for the 29 models with both.",
+  "result": "A forty-fold spread, from 0.28 million tokens' worth for GPT-6.2 Sol to 11.4 million for Claude Haiku 5.5."
+ },
+ {
+  "n": "28",
+  "slug": "ai-hallucination-knowledge-vs-honesty",
+  "q": "Which model is best when wrong answers cost more?",
+  "kind": "Calculation",
+  "how": "One point for a right answer and a rising penalty for a wrong one, across 11 models.",
+  "result": "The winner moves from Claude Fable 5.2 to Claude Opus 5.6 and, at ten points per mistake, to Gemini 4 Hydrogen."
+ },
+ {
+  "n": "22",
+  "slug": "ai-sycophancy-swaybench",
+  "q": "Which model ends up right after an argument?",
+  "kind": "Calculation",
+  "how": "SwayBench's two scores combined, for different chances that the user is the one who is right.",
+  "result": "Muse Spark Open is best if you are usually wrong. Qwen 3.8 Max is best if you are right half the time. Grok 4.7 falls from second to last."
+ },
+ {
+  "n": "19",
+  "slug": "how-to-choose-an-ai-model",
+  "q": "Are thirty examples enough?",
+  "kind": "Simulation",
+  "how": "20,000 simulated blind tests with thirty examples, and 4,000 each with a hundred and three hundred.",
+  "result": "Thirty examples separate a 90% model from a 60% one 99.6% of the time, and an 85% model from an 80% one only 64% of the time."
+ },
+ {
+  "n": "16",
+  "slug": "open-weight-models-gap",
+  "q": "Are open models cheaper?",
+  "kind": "Calculation",
+  "how": "Medians for 11 open and 20 closed models with an Intelligence Index score.",
+  "result": "Typically yes: 5.1 cents per point against 9.4. But for under $2 a task the best closed model scores 54 and the best open one 40."
+ },
+ {
+  "n": "17",
+  "slug": "million-token-context-windows",
+  "q": "What does a long conversation about long documents cost?",
+  "kind": "Calculation",
+  "how": "900,000 tokens of documents and twenty questions with short answers, no caching, for 31 models.",
+  "result": "From $1.26 to $180.50, with a median of about $25."
+ },
+ {
+  "n": "04",
+  "slug": "best-value-ai-models",
+  "q": "How stable is the value frontier?",
+  "kind": "Simulation",
+  "how": "We nudged every Intelligence Index score at random (one-point standard deviation) and redrew the frontier 10,000 times.",
+  "result": "Six of eight models stayed on in at least 98% of redraws. Gemini 4 Neon, off it today, was on it in half."
+ },
+ {
+  "n": "18",
+  "slug": "latency-and-speed-ai-models",
+  "q": "Do the speeds agree?",
+  "kind": "Calculation",
+  "how": "Rank correlations across 29 models.",
+  "result": "0.68 between first answer and time to finish. The first wait is 2% to 17% of the whole job."
+ },
+ {
+  "n": "05",
+  "slug": "what-arena-votes-measure",
+  "q": "How many votes make a gap real?",
+  "kind": "Calculation",
+  "how": "Standard sample-size formula at 95% confidence and 80% power, using the usual Elo curve.",
+  "result": "About 100 votes for a 100-point gap and about 9,500 for a 10-point one."
+ },
+ {
+  "n": "01",
+  "slug": "claude-opus-5-6-gpt-6-3-astra-december-leaders",
+  "q": "Does one board decide first place?",
+  "kind": "Calculation",
+  "how": "Our consensus ranking recalculated five times, leaving out one board each time.",
+  "result": "Astra stays first in four of five. Without Arena's agent index, Opus 5.6 leads by 0.6."
+ },
+ {
+  "n": "26",
+  "slug": "claude-opus-5-6-first-independent-results",
+  "q": "What will Arena Text do to Opus 5.6?",
+  "kind": "Calculation",
+  "how": "Our ranking recalculated with a range of possible Arena Text scores.",
+  "result": "At 1,510 it stays second on 92.1. It needs 1,560 to draw level with Astra."
+ },
+ {
+  "n": "08",
+  "slug": "benchmark-contamination-what-we-know",
+  "q": "What would one leaked board do to our ranking?",
+  "kind": "Simulation",
+  "how": "We added nine undeserved points to each of 28 models in turn on the Intelligence Index.",
+  "result": "5.4 places gained on that board on average, and 2.9 in the consensus."
+ },
+ {
+  "n": "06",
+  "slug": "metr-40-hour-time-horizon",
+  "q": "When does the trend reach 200 hours?",
+  "kind": "Calculation",
+  "how": "METR's range of doubling times applied to its headline estimate and to the low end of its range.",
+  "result": "Anywhere from April 2027 to the middle of 2028."
+ },
+ {
+  "n": "09",
+  "slug": "better-models-same-mistakes",
+  "q": "What is a second opinion worth?",
+  "kind": "Calculation",
+  "how": "Two checkers, each right 90% of the time, with errors correlated by different amounts.",
+  "result": "The second catches 90% of the first one's errors if they are independent, and 45% at a correlation of 0.5."
+ },
+ {
+  "n": "10",
+  "slug": "reasoning-effort-is-it-worth-it",
+  "q": "How often does luck look like progress?",
+  "kind": "Simulation",
+  "how": "The same setting run twice on 30 tasks, with a 5% chance that any mark flips, 20,000 times.",
+  "result": "A gap of two or more tasks appeared in one try out of five."
+ },
+ {
+  "n": "11",
+  "slug": "prompt-injection-defence-audit",
+  "q": "How long does a good filter last?",
+  "kind": "Calculation",
+  "how": "Chance of at least one success over repeated, independent tries.",
+  "result": "A filter that stops 98% is beaten within 50 tries 64% of the time."
+ },
+ {
+  "n": "12",
+  "slug": "reward-hacking-and-leaderboards",
+  "q": "How many alarms are real?",
+  "kind": "Calculation",
+  "how": "The paper's catch and false-alarm counts applied to different rates of hacking.",
+  "result": "At a 2% hacking rate, the capable monitor's alarms are right about 31% of the time."
+ },
+ {
+  "n": "14",
+  "slug": "sandbagging-evaluation-awareness",
+  "q": "Was it luck that two models escaped?",
+  "kind": "Calculation",
+  "how": "A flat 35% chance of detection applied to eight models with five audits each.",
+  "result": "Two or more would escape 24% of the time, so luck cannot be ruled out."
+ },
+ {
+  "n": "15",
+  "slug": "speculative-decoding-mixture-of-experts",
+  "q": "How much extra fetching does guessing cause?",
+  "kind": "Simulation",
+  "how": "A layer of 128 experts with eight used per token, at three levels of sharing.",
+  "result": "Eight tokens checked together need 6.3 times the fetching at random, and 1.6 times if 90% is shared."
+ },
+ {
+  "n": "20",
+  "slug": "how-to-read-an-ai-research-paper",
+  "q": "How much of our own sources do we read?",
+  "kind": "Audit",
+  "how": "We counted the research papers in the source lists of all 28 articles.",
+  "result": "28 papers: four read in full, 17 in part, five from a summary and two by title only."
+ },
+ {
+  "n": "07",
+  "slug": "ai-judgement-gap",
+  "q": "What did our automatic checks miss?",
+  "kind": "Audit",
+  "how": "We compared an automatic check of this site with a check against sources on 25 December.",
+  "result": "The automatic check reported nothing. The comparison found 55 items to correct or complete."
+ },
+ {
+  "n": "21",
+  "slug": "agent-harness-vs-model",
+  "q": "What does a long rulebook cost?",
+  "kind": "Calculation",
+  "how": "4,000 tokens of instructions, 40 steps, 1,000 jobs a month, no caching.",
+  "result": "From $24 a month on DeepSeek V4.1 Flash to $1,280 on GPT-6.3 Astra."
+ },
+ {
+  "n": "23",
+  "slug": "diffusion-language-models",
+  "q": "How much faster would your job be?",
+  "kind": "Calculation",
+  "how": "The authors' writing speed-up applied to jobs with different shares of writing.",
+  "result": "Six-fold needs about 92% writing. At 60% writing it is 2.2 times."
+ },
+ {
+  "n": "24",
+  "slug": "ai-watermark-false-positives",
+  "q": "Who gets flagged?",
+  "kind": "Calculation",
+  "how": "Share of flags that fall on honest writers at different error rates and rates of cheating.",
+  "result": "If one piece in 200 is machine-written, 67% of flags are wrong at a 1% error rate and 86% at 3%."
+ },
+ {
+  "n": "25",
+  "slug": "ai-agents-peer-notes-rule-breaking",
+  "q": "How does a bad note spread?",
+  "kind": "Simulation",
+  "how": "A toy model of 200 agents in a row, each reading one or three earlier notes, run 1,500 times.",
+  "result": "3.5% break the rule when reading one note and 7.6% when reading three."
+ },
+ {
+  "n": "27",
+  "slug": "metr-anthropic-assessment",
+  "q": "What fits in a 19-hour delay?",
+  "kind": "Calculation",
+  "how": "Nineteen hours divided by average minutes per task.",
+  "result": "About 43 benchmark tasks for one copy of Claude Opus 5.6 and 95 for Gemini Helium."
+ }
+]

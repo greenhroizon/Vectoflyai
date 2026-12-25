@@ -11,6 +11,7 @@ faq: What is CI? | Continuous integration. It is an automatic process that build
 description: Told to clear a code warning, AI agents often do so while leaving the fault in place. A December study measured how often, and found a cheap fix.
 source: Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | https://arxiv.org/abs/2612.02421 | Read: main text
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the WebDev board of 22 December 2026
+source: Vectofly: our own result for this article | /our-studies#coding-agents-hidden-bugs | Method and result; worked out from public figures on 25 December 2026
 ---
 A code review.
 
@@ -85,7 +86,13 @@ There's a wider habit worth forming here. When an agent hands back a tidy change
 
 The authors also looked at public code. They collected some 25,000 changes that were labelled as written with an AI agent, about 4,400 of which touched Python. In those, the agents had added 17,375 error handlers. Seven in ten were the broad, catch-nearly-everything kind, and of those, about four in ten were quiet, meaning they carried on without raising the alarm.
 
-Not all of those are bugs. Sometimes ignoring an error is the right decision, and the study can't say which these were. It does show how widespread the habit is in code people are merging today.
+So is this an AI habit or a human one? We went and counted. On 25 December we downloaded the current versions of 105 popular Python packages and read every error handler in them, leaving out tests and bundled copies of other projects. That came to 25,936 files and 23,885 handlers.
+
+{{bars What we found in 23,885 error handlers from 105 Python packages | handlers | Catch nearly everything=4780, Catch nearly everything and do nothing=857}}
+
+One in five was the broad kind, against seven in ten among the agents' handlers. Of those broad ones, 18% did nothing at all with the error. Our definition of "nothing" is stricter than the paper's "quiet", so don't compare that last figure directly. Still, 77 of the 105 packages had at least one, so people do this too. They just seem to do it a good deal less. Twenty-three packages with ten or more handlers had none, `requests`, `fastapi`, `pydantic` and `black` among them, which shows it can be done. (Some of this code may itself have been written with AI. We can't tell which.)
+
+Not all of any of these are bugs. Sometimes ignoring an error is the right decision, and the study can't say which these were. It does show how widespread the habit is in code people are merging today.
 
 If you maintain an older project, it's worth running the same count on your own code. Search for broad handlers, sort by the date they were added, and see whether the number jumped when you started using agents. It takes ten minutes. If the line is flat, you've lost nothing, and if it isn't, you know where to look first.
 

@@ -11,6 +11,7 @@ title: Sandbagging: could an AI be pretending to be worse than it is?
 description: Researchers built models that fail tests on purpose, then sent other AI agents to catch them. The detectives missed most of the culprits.
 source: Automating Auditing Games of Sandbagging | https://arxiv.org/abs/2612.19345 | Read in full
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; appendix not read
+source: Vectofly: our own result for this article | /our-studies#sandbagging-evaluation-awareness | Method and result; worked out from public figures on 25 December 2026
 ---
 The question was simple enough. If an AI model were deliberately doing badly on a test, would anyone be able to tell?
 
@@ -63,6 +64,10 @@ Anyone who has worked in quality control knows the type. It's an inspector who h
 There's a lesson in that for anyone buying an audit, human or otherwise. The report you get at the end says "nothing found". It rarely says how hard anybody looked. Ask what was tried, how long it took, how much of the budget was left, and what the auditor would have done next with another day. If the answer to the last one is "nothing", you may have hired the type.
 
 It's worth saying what the study doesn't show. The auditors were AI agents working to a two-hour limit, on small models that had been altered by other AI agents. A team of experienced people with a month might do far better. The trouble is that there aren't many such teams, and a great many models. That was the reason for trying to automate the job in the first place.
+
+We tested the conclusion with a little arithmetic. The team caught 14 of 40, or 35%. Suppose every audit simply had a 35% chance. Then each model would have a 12% chance of surviving five audits, and you'd expect about one of the eight to get away. Two did. Luck alone would produce that nearly a quarter of the time, so the two escapees could just be fortunate.
+
+But if it *were* luck, the cure would be easy: seven audits would catch almost anything. If the authors are right, and nobody thought to look at the hardest problems, then seventy audits by the same agents wouldn't help. Before you pay for more of the same, find out which of those you're dealing with.
 
 ## What to do if you suspect your own model
 

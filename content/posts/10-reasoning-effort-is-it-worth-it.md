@@ -13,6 +13,7 @@ source: Arena leaderboard | https://arena.ai/leaderboard | Agent Arena Index by 
 source: BenchLeader | https://www.benchleader.com/ | First-answer times at xhigh and medium effort, read 22 December 2026
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | First-answer times at max effort, read 23 December 2026
 source: When Budget Forcing Fails | https://arxiv.org/abs/2612.02436 | Read in full
+source: Vectofly: our own result for this article | /our-studies#reasoning-effort-is-it-worth-it | Method and result; worked out from public figures on 25 December 2026
 ---
 Most leading models now have a dial for how long they think. Here's each setting in turn, from the bottom up: what it's for, what it costs you in waiting, and when to move off it.
 
@@ -94,5 +95,7 @@ What carries over is the general lesson about room and luck. Give the model enou
 4. Count what each step rescued.
 
 Step two is the one people leave out, and it's the most important. Without it, every lucky second attempt gets credited to the higher setting, and you'll end up paying for thinking when all you needed was another go.
+
+How often would luck fool you? We simulated it. Take 30 tasks, run them twice at exactly the *same* setting, and let one mark in twenty flip by chance, which is within the range Leal measured. In one try out of five, one run beats the other by two tasks or more. That's the same size of gain, two problems in 30, that made "Wait" famous.
 
 If medium handled 24, high rescued four and max rescued one, you know exactly what the last notch is buying you. Many teams turn that test into a rule: begin at medium, check automatically, go up only when the check fails.

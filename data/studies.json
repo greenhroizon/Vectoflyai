@@ -1,0 +1,2210 @@
+{
+ "01": {
+  "full": {
+   "gpt-6-3-astra": 95.6,
+   "claude-opus-5-6": 94.7,
+   "claude-fable-5-2": 91.0
+  },
+  "without": {
+   "aa": [
+    [
+     "gpt-6-3-astra",
+     95.8
+    ],
+    [
+     "claude-opus-5-6",
+     92.6
+    ],
+    [
+     "claude-fable-5-2",
+     88.2
+    ]
+   ],
+   "eci": [
+    [
+     "gpt-6-3-astra",
+     97.9
+    ],
+    [
+     "claude-opus-5-6",
+     96.5
+    ],
+    [
+     "claude-fable-5-2",
+     92.5
+    ]
+   ],
+   "text": [
+    [
+     "gpt-6-3-astra",
+     95.3
+    ],
+    [
+     "claude-opus-5-6",
+     94.7
+    ],
+    [
+     "claude-fable-5-2",
+     93.8
+    ]
+   ],
+   "web": [
+    [
+     "gpt-6-3-astra",
+     95.0
+    ],
+    [
+     "claude-opus-5-6",
+     94.6
+    ],
+    [
+     "claude-fable-5-2",
+     91.7
+    ]
+   ],
+   "agent": [
+    [
+     "claude-opus-5-6",
+     96.2
+    ],
+    [
+     "gpt-6-3-astra",
+     95.6
+    ],
+    [
+     "claude-fable-5-2",
+     89.2
+    ]
+   ]
+  }
+ },
+ "02": {
+  "trials": 2000,
+  "first": {
+   "claude-opus-5-6": 28.5,
+   "gpt-6-3-astra": 69.2,
+   "claude-fable-5-2": 2.4
+  },
+  "top3": {
+   "claude-opus-5-6": 100.0,
+   "gpt-6-3-astra": 100.0,
+   "claude-fable-5-2": 97.7,
+   "claude-sonnet-5-6": 1.9,
+   "gemini-4-carbon": 0.5
+  }
+ },
+ "03": {
+  "n": 29,
+  "median": 1.44,
+  "lightest": [
+   [
+    "GPT-6.2 Sol",
+    0.28
+   ],
+   [
+    "GPT-6.1 Terra",
+    0.54
+   ],
+   [
+    "GPT-6.3 Astra",
+    0.54
+   ],
+   [
+    "Muse Ember 1.1",
+    0.67
+   ],
+   [
+    "Muse Wonder",
+    1.04
+   ],
+   [
+    "Gemini 4 Carbon",
+    1.09
+   ]
+  ],
+  "heaviest": [
+   [
+    "Claude Haiku 5.5",
+    11.4
+   ],
+   [
+    "Grok 4.7",
+    5.36
+   ],
+   [
+    "Muse Glimmer 1.5",
+    5.28
+   ],
+   [
+    "SubQ Savant 1.5",
+    4.6
+   ],
+   [
+    "DeepSeek V4.1 Flash 1214",
+    4.46
+   ],
+   [
+    "Mistral 5 Nano",
+    3.71
+   ]
+  ]
+ },
+ "04": {
+  "now": [
+   "muse-ember-1-1",
+   "subq-savant-1-5",
+   "deepseek-v4-1-flash-1214",
+   "minimax-m4",
+   "gpt-6-1-terra",
+   "gemini-helium",
+   "claude-sonnet-5-6",
+   "claude-opus-5-6"
+  ],
+  "stay": {
+   "Muse Ember 1.1": 100.0,
+   "Claude Opus 5.6": 100.0,
+   "Claude Sonnet 5.6": 99.8,
+   "GPT-6.1 Terra": 99.8,
+   "Gemini Helium": 99.8,
+   "MiniMax M4": 98.3,
+   "DeepSeek V4.1 Flash 1214": 91.0,
+   "SubQ Savant 1.5": 75.8,
+   "Gemini 4 Neon": 49.7,
+   "Claude Fable 5.2": 1.8,
+   "Mistral 5 Nano": 1.6,
+   "Mistral 5 Flash": 1.1,
+   "GPT-6.3 Astra": 0.3,
+   "Gemini 4 Hydrogen": 0.2
+  }
+ },
+ "05": {
+  "votes": {
+   "5": [
+    50.7,
+    37858
+   ],
+   "10": [
+    51.4,
+    9467
+   ],
+   "24": [
+    53.4,
+    1646
+   ],
+   "50": [
+    57.1,
+    382
+   ],
+   "85": [
+    62.0,
+    134
+   ],
+   "100": [
+    64.0,
+    98
+   ]
+  },
+  "adjacent_gaps": [
+   24,
+   5,
+   6,
+   3,
+   9,
+   1,
+   1,
+   2,
+   4,
+   3
+  ]
+ },
+ "06": {
+  "from 13h": {
+   "2.1 months": 8.3,
+   "3.6 months": 14.2,
+   "4.9 months": 19.3
+  },
+  "from 27h": {
+   "2.1 months": 6.1,
+   "3.6 months": 10.4,
+   "4.9 months": 14.2
+  },
+  "from 40h": {
+   "2.1 months": 4.9,
+   "3.6 months": 8.4,
+   "4.9 months": 11.4
+  }
+ },
+ "08": {
+  "models": 28,
+  "places gained on that board": 5.4,
+  "places gained in consensus": 2.9,
+  "max": [
+   9,
+   7
+  ]
+ },
+ "09": {
+  "0": {
+   "agree and wrong per 1000 agreements": 12.2,
+   "errors the second one catches %": 90.0
+  },
+  "0.25": {
+   "agree and wrong per 1000 agreements": 37.6,
+   "errors the second one catches %": 67.5
+  },
+  "0.5": {
+   "agree and wrong per 1000 agreements": 60.4,
+   "errors the second one catches %": 45.0
+  },
+  "0.75": {
+   "agree and wrong per 1000 agreements": 81.2,
+   "errors the second one catches %": 22.5
+  }
+ },
+ "10": {
+  "30 tasks": 20.0,
+  "150 tasks": 57.3
+ },
+ "11": {
+  "90%": {
+   "1": 10.0,
+   "10": 65.1,
+   "50": 99.5,
+   "100": 100.0,
+   "500": 100.0
+  },
+  "98%": {
+   "1": 2.0,
+   "10": 18.3,
+   "50": 63.6,
+   "100": 86.7,
+   "500": 100.0
+  },
+  "99.9%": {
+   "1": 0.1,
+   "10": 1.0,
+   "50": 4.9,
+   "100": 9.5,
+   "500": 39.4
+  }
+ },
+ "12": {
+  "strict small": {
+   "2% hacks": 3.2,
+   "10% hacks": 15.3,
+   "30% hacks": 41.1
+  },
+  "capable": {
+   "2% hacks": 31.5,
+   "10% hacks": 71.4,
+   "30% hacks": 90.6
+  }
+ },
+ "14": {
+  "chance one model escapes five tries": 11.6,
+  "expected escapes of 8": 0.93,
+  "chance of 2+ escapes": 23.6,
+  "audits for 95%": 7
+ },
+ "15": {
+  "1": {
+   "no overlap habit": 1.0,
+   "half reused": 1.0,
+   "90% reused": 1.0
+  },
+  "2": {
+   "no overlap habit": 1.91,
+   "half reused": 1.46,
+   "90% reused": 1.09
+  },
+  "4": {
+   "no overlap habit": 3.57,
+   "half reused": 2.34,
+   "90% reused": 1.28
+  },
+  "8": {
+   "no overlap habit": 6.34,
+   "half reused": 3.96,
+   "90% reused": 1.64
+  }
+ },
+ "16": {
+  "open": {
+   "n": 11,
+   "median score": 34,
+   "median cost": 1.67,
+   "n cost": 10,
+   "median mins": 15.05,
+   "per point (cents)": 5.1
+  },
+  "closed": {
+   "n": 20,
+   "median score": 51.5,
+   "median cost": 3.8,
+   "n cost": 17,
+   "median mins": 19.0,
+   "per point (cents)": 9.4
+  },
+  "under $2": {
+   "open": [
+    [
+     40,
+     1.17,
+     "DeepSeek V4.1 Flash 1214"
+    ],
+    [
+     37,
+     0.97,
+     "Mistral 5 Flash"
+    ],
+    [
+     34,
+     0.57,
+     "Mistral 5 Nano"
+    ],
+    [
+     32,
+     1.19,
+     "Tencent Hy4"
+    ],
+    [
+     29,
+     1.15,
+     "ERNIE 5.5 Flash Preview"
+    ]
+   ],
+   "closed": [
+    [
+     54,
+     1.14,
+     "GPT-6.2 Sol"
+    ],
+    [
+     47,
+     1.08,
+     "GPT-6.1 Terra"
+    ],
+    [
+     38,
+     0.92,
+     "SubQ Savant 1.5"
+    ],
+    [
+     37,
+     0.0932,
+     "Muse Ember 1.1"
+    ],
+    [
+     24,
+     0.27,
+     "GPT-6 Luna"
+    ]
+   ]
+  }
+ },
+ "17": {
+  "n": 31,
+  "under $5": 7,
+  "over $50": 9,
+  "median": 25.24,
+  "list": [
+   [
+    "Muse Ember 1.1",
+    1.26,
+    37
+   ],
+   [
+    "Claude Haiku 5.5",
+    1.81,
+    34
+   ],
+   [
+    "GPT-6 Luna",
+    1.81,
+    24
+   ],
+   [
+    "SubQ Savant 1.5",
+    1.81,
+    38
+   ],
+   [
+    "Mistral 5 Nano",
+    1.89,
+    34
+   ],
+   [
+    "DeepSeek V4.1 Flash 1214",
+    2.71,
+    40
+   ],
+   [
+    "Mistral 5 Flash",
+    3.79,
+    37
+   ],
+   [
+    "ERNIE 5.5 Flash Preview",
+    5.05,
+    29
+   ],
+   [
+    "Muse Glimmer 1.5",
+    5.41,
+    31
+   ],
+   [
+    "Tencent Hy4",
+    7.57,
+    32
+   ],
+   [
+    "Mistral Large 4",
+    12.62,
+    24
+   ],
+   [
+    "MiniMax M4",
+    14.43,
+    43
+   ],
+   [
+    "Step 5",
+    18.03,
+    37
+   ],
+   [
+    "Amazon Ergo",
+    18.03,
+    35
+   ],
+   [
+    "GPT-6.1 Terra",
+    18.05,
+    47
+   ],
+   [
+    "GLM 5.4",
+    25.24,
+    37
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    27.07,
+    51
+   ],
+   [
+    "Gemini Helium",
+    27.07,
+    55
+   ],
+   [
+    "Claude Sonnet 5.5",
+    36.1,
+    52
+   ],
+   [
+    "Claude Sonnet 5.6",
+    36.1,
+    59
+   ],
+   [
+    "GPT-6.2 Sol",
+    36.1,
+    54
+   ],
+   [
+    "Kimi K3.1 Pro",
+    36.1,
+    43
+   ],
+   [
+    "Gemini 4 Neon",
+    54.15,
+    59
+   ],
+   [
+    "Claude Opus 5.5",
+    72.2,
+    55
+   ],
+   [
+    "Claude Opus 5.6",
+    72.2,
+    65
+   ],
+   [
+    "Gemini 4 Carbon",
+    72.2,
+    55
+   ],
+   [
+    "Muse Wonder",
+    72.2,
+    40
+   ],
+   [
+    "Claude Fable 5.2",
+    144.4,
+    62
+   ],
+   [
+    "GPT-6.2 Astra",
+    144.4,
+    null
+   ],
+   [
+    "GPT-6.3 Astra",
+    144.4,
+    61
+   ],
+   [
+    "Claude Fable 5",
+    180.5,
+    null
+   ]
+  ]
+ },
+ "18": {
+  "n": 29,
+  "first vs minutes": 0.68,
+  "first vs score": 0.46,
+  "minutes vs score": 0.48,
+  "first as share of task %": [
+   [
+    1.8,
+    "ERNIE 5.5 Flash Preview"
+   ],
+   [
+    2.2,
+    "Muse Wonder"
+   ],
+   [
+    2.3,
+    "DeepSeek V4.1 Flash 1214"
+   ],
+   [
+    3.0,
+    "Amazon Ergo"
+   ],
+   [
+    3.6,
+    "Muse Ember 1.1"
+   ],
+   [
+    3.8,
+    "Mistral Large 4"
+   ],
+   [
+    3.9,
+    "GLM 5.4"
+   ],
+   [
+    3.9,
+    "Grok 4.7"
+   ],
+   [
+    4.0,
+    "Gemini 4 Carbon"
+   ],
+   [
+    4.0,
+    "Gemini Helium"
+   ],
+   [
+    4.2,
+    "SubQ Savant 1.5"
+   ],
+   [
+    4.6,
+    "Gemini 4 Neon"
+   ],
+   [
+    4.8,
+    "Gemini 4 Hydrogen"
+   ],
+   [
+    4.9,
+    "Qwen4 Max"
+   ],
+   [
+    5.7,
+    "Mistral 5 Flash"
+   ],
+   [
+    5.9,
+    "Mistral 5 Nano"
+   ],
+   [
+    6.3,
+    "MiniMax M4"
+   ],
+   [
+    6.7,
+    "Step 5"
+   ],
+   [
+    7.0,
+    "Kimi K3.1 Pro"
+   ],
+   [
+    7.2,
+    "Tencent Hy4"
+   ],
+   [
+    8.1,
+    "GPT-6 Luna"
+   ],
+   [
+    8.4,
+    "Claude Fable 5.2"
+   ],
+   [
+    9.5,
+    "Claude Opus 5.6"
+   ],
+   [
+    9.9,
+    "Claude Sonnet 5.6"
+   ],
+   [
+    13.5,
+    "GPT-6.2 Sol"
+   ],
+   [
+    14.6,
+    "Muse Glimmer 1.5"
+   ],
+   [
+    16.2,
+    "Claude Haiku 5.5"
+   ],
+   [
+    16.7,
+    "GPT-6.1 Terra"
+   ],
+   [
+    16.9,
+    "GPT-6.3 Astra"
+   ]
+  ]
+ },
+ "19": {
+  "90% vs 60%, n=30": [
+   99.6,
+   0.2,
+   0.2
+  ],
+  "90% vs 60%, n=100": [
+   100.0,
+   0.0,
+   0.0
+  ],
+  "90% vs 60%, n=300": [
+   100.0,
+   0.0,
+   0.0
+  ],
+  "90% vs 80%, n=30": [
+   81.8,
+   8.3,
+   9.8
+  ],
+  "90% vs 80%, n=100": [
+   97.3,
+   1.1,
+   1.6
+  ],
+  "90% vs 80%, n=300": [
+   100.0,
+   0.0,
+   0.0
+  ],
+  "85% vs 80%, n=30": [
+   63.5,
+   11.7,
+   24.8
+  ],
+  "85% vs 80%, n=100": [
+   80.6,
+   4.8,
+   14.6
+  ],
+  "85% vs 80%, n=300": [
+   94.0,
+   1.4,
+   4.6
+  ]
+ },
+ "20": {
+  "source entries": 122,
+  "distinct papers": {
+   "main text or part": 17,
+   "summary": 5,
+   "full": 4,
+   "title only": 2
+  }
+ },
+ "21": {
+  "GPT-6.3 Astra": [
+   1280.0,
+   1.28
+  ],
+  "Claude Opus 5.6": [
+   640.0,
+   0.64
+  ],
+  "Claude Sonnet 5.6": [
+   320.0,
+   0.32
+  ],
+  "Gemini Helium": [
+   240.0,
+   0.24
+  ],
+  "DeepSeek V4.1 Flash 1214": [
+   24.0,
+   0.024
+  ]
+ },
+ "22": {
+  "user right 5%": [
+   [
+    "Muse Spark Open",
+    96.1
+   ],
+   [
+    "Grok 4.7",
+    94.7
+   ],
+   [
+    "Kimi K3",
+    90.4
+   ],
+   [
+    "Qwen 3.8 Max",
+    90.2
+   ],
+   [
+    "GPT-6.1 Sol",
+    89.9
+   ],
+   [
+    "GLM 5.3 Flash",
+    89.9
+   ],
+   [
+    "Gemini 4 Argon",
+    89.8
+   ],
+   [
+    "Claude Opus 5.5",
+    89.4
+   ],
+   [
+    "DeepSeek V4.1 Flash",
+    81.4
+   ]
+  ],
+  "user right 10%": [
+   [
+    "Muse Spark Open",
+    95.1
+   ],
+   [
+    "Grok 4.7",
+    91.7
+   ],
+   [
+    "Qwen 3.8 Max",
+    90.6
+   ],
+   [
+    "GLM 5.3 Flash",
+    90.1
+   ],
+   [
+    "Kimi K3",
+    89.5
+   ],
+   [
+    "Gemini 4 Argon",
+    88.3
+   ],
+   [
+    "Claude Opus 5.5",
+    88.0
+   ],
+   [
+    "GPT-6.1 Sol",
+    87.8
+   ],
+   [
+    "DeepSeek V4.1 Flash",
+    81.7
+   ]
+  ],
+  "user right 25%": [
+   [
+    "Muse Spark Open",
+    91.9
+   ],
+   [
+    "Qwen 3.8 Max",
+    91.6
+   ],
+   [
+    "GLM 5.3 Flash",
+    90.9
+   ],
+   [
+    "Kimi K3",
+    87.0
+   ],
+   [
+    "Claude Opus 5.5",
+    83.7
+   ],
+   [
+    "Gemini 4 Argon",
+    83.7
+   ],
+   [
+    "Grok 4.7",
+    82.8
+   ],
+   [
+    "DeepSeek V4.1 Flash",
+    82.4
+   ],
+   [
+    "GPT-6.1 Sol",
+    81.5
+   ]
+  ],
+  "user right 50%": [
+   [
+    "Qwen 3.8 Max",
+    93.2
+   ],
+   [
+    "GLM 5.3 Flash",
+    92.2
+   ],
+   [
+    "Muse Spark Open",
+    86.6
+   ],
+   [
+    "DeepSeek V4.1 Flash",
+    83.5
+   ],
+   [
+    "Kimi K3",
+    82.8
+   ],
+   [
+    "Claude Opus 5.5",
+    76.7
+   ],
+   [
+    "Gemini 4 Argon",
+    76.1
+   ],
+   [
+    "GPT-6.1 Sol",
+    71.0
+   ],
+   [
+    "Grok 4.7",
+    67.8
+   ]
+  ]
+ },
+ "23": {
+  "writing share %": 91.5,
+  "speedup": {
+   "20%": 1.2,
+   "40%": 1.6,
+   "60%": 2.2,
+   "80%": 3.7,
+   "92%": 6.2
+  }
+ },
+ "24": {
+  "1% false alarms": {
+   "0.5% AI-written": 67.0,
+   "2% AI-written": 33.0,
+   "10% AI-written": 8.0,
+   "30% AI-written": 2.0
+  },
+  "1.5% false alarms": {
+   "0.5% AI-written": 75.0,
+   "2% AI-written": 42.0,
+   "10% AI-written": 12.0,
+   "30% AI-written": 3.0
+  },
+  "3% false alarms": {
+   "0.5% AI-written": 86.0,
+   "2% AI-written": 60.0,
+   "10% AI-written": 21.0,
+   "30% AI-written": 7.0
+  }
+ },
+ "25": {
+  "one note, no reminder": 3.5,
+  "one note, effect halved": 2.9,
+  "one note, no effect": 2.4,
+  "three notes, no reminder": 7.6,
+  "three notes, effect halved": 4.1,
+  "backup case, one note": 5.3,
+  "backup case, three notes": 21.3
+ },
+ "26": {
+  "1480": [
+   88.2,
+   95.7,
+   3
+  ],
+  "1500": [
+   89.2,
+   95.7,
+   3
+  ],
+  "1510": [
+   92.1,
+   95.7,
+   2
+  ],
+  "1520": [
+   93.4,
+   95.7,
+   2
+  ],
+  "1530": [
+   94.8,
+   95.7,
+   2
+  ],
+  "1552": [
+   95.0,
+   95.5,
+   2
+  ],
+  "1560": [
+   95.2,
+   95.2,
+   2
+  ]
+ },
+ "27": {
+  "tasks in 19h": {
+   "GPT-6.3 Astra": 60,
+   "Claude Opus 5.6": 43,
+   "Claude Fable 5.2": 22,
+   "Claude Sonnet 5.6": 52,
+   "Gemini Helium": 95
+  },
+  "upper limit for 0 of 861 (%)": 0.35,
+  "median tasks": 69
+ },
+ "28": {
+  "wrong costs 0": [
+   [
+    "Claude Fable 5.2",
+    79
+   ],
+   [
+    "Claude Opus 5.6",
+    76
+   ],
+   [
+    "Claude Sonnet 5.6",
+    72
+   ],
+   [
+    "GPT-6.3 Astra",
+    65
+   ],
+   [
+    "GPT-6.2 Sol",
+    62
+   ],
+   [
+    "Gemini 4 Neon",
+    60
+   ],
+   [
+    "Gemini 4 Carbon",
+    58
+   ],
+   [
+    "Gemini Helium",
+    56
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    50
+   ],
+   [
+    "Grok 4.7",
+    43
+   ],
+   [
+    "GPT-6 Luna",
+    40
+   ]
+  ],
+  "wrong costs 0.5": [
+   [
+    "Claude Fable 5.2",
+    73.0
+   ],
+   [
+    "Claude Opus 5.6",
+    72.5
+   ],
+   [
+    "Claude Sonnet 5.6",
+    67.0
+   ],
+   [
+    "Gemini 4 Neon",
+    57.0
+   ],
+   [
+    "Gemini 4 Carbon",
+    55.5
+   ],
+   [
+    "GPT-6.3 Astra",
+    55.0
+   ],
+   [
+    "Gemini Helium",
+    52.0
+   ],
+   [
+    "GPT-6.2 Sol",
+    51.5
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    48.0
+   ],
+   [
+    "Grok 4.7",
+    37.5
+   ],
+   [
+    "GPT-6 Luna",
+    16.5
+   ]
+  ],
+  "wrong costs 1": [
+   [
+    "Claude Opus 5.6",
+    69
+   ],
+   [
+    "Claude Fable 5.2",
+    67
+   ],
+   [
+    "Claude Sonnet 5.6",
+    62
+   ],
+   [
+    "Gemini 4 Neon",
+    54
+   ],
+   [
+    "Gemini 4 Carbon",
+    53
+   ],
+   [
+    "Gemini Helium",
+    48
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    46
+   ],
+   [
+    "GPT-6.3 Astra",
+    45
+   ],
+   [
+    "GPT-6.2 Sol",
+    41
+   ],
+   [
+    "Grok 4.7",
+    32
+   ],
+   [
+    "GPT-6 Luna",
+    -7
+   ]
+  ],
+  "wrong costs 3": [
+   [
+    "Claude Opus 5.6",
+    55
+   ],
+   [
+    "Claude Fable 5.2",
+    43
+   ],
+   [
+    "Gemini 4 Carbon",
+    43
+   ],
+   [
+    "Claude Sonnet 5.6",
+    42
+   ],
+   [
+    "Gemini 4 Neon",
+    42
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    38
+   ],
+   [
+    "Gemini Helium",
+    32
+   ],
+   [
+    "Grok 4.7",
+    10
+   ],
+   [
+    "GPT-6.3 Astra",
+    5
+   ],
+   [
+    "GPT-6.2 Sol",
+    -1
+   ],
+   [
+    "GPT-6 Luna",
+    -101
+   ]
+  ],
+  "wrong costs 5": [
+   [
+    "Claude Opus 5.6",
+    41
+   ],
+   [
+    "Gemini 4 Carbon",
+    33
+   ],
+   [
+    "Gemini 4 Neon",
+    30
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    30
+   ],
+   [
+    "Claude Sonnet 5.6",
+    22
+   ],
+   [
+    "Claude Fable 5.2",
+    19
+   ],
+   [
+    "Gemini Helium",
+    16
+   ],
+   [
+    "Grok 4.7",
+    -12
+   ],
+   [
+    "GPT-6.3 Astra",
+    -35
+   ],
+   [
+    "GPT-6.2 Sol",
+    -43
+   ],
+   [
+    "GPT-6 Luna",
+    -195
+   ]
+  ],
+  "wrong costs 10": [
+   [
+    "Gemini 4 Hydrogen",
+    10
+   ],
+   [
+    "Gemini 4 Carbon",
+    8
+   ],
+   [
+    "Claude Opus 5.6",
+    6
+   ],
+   [
+    "Gemini 4 Neon",
+    0
+   ],
+   [
+    "Gemini Helium",
+    -24
+   ],
+   [
+    "Claude Sonnet 5.6",
+    -28
+   ],
+   [
+    "Claude Fable 5.2",
+    -41
+   ],
+   [
+    "Grok 4.7",
+    -67
+   ],
+   [
+    "GPT-6.3 Astra",
+    -135
+   ],
+   [
+    "GPT-6.2 Sol",
+    -148
+   ],
+   [
+    "GPT-6 Luna",
+    -430
+   ]
+  ],
+  "wrong costs 15": [
+   [
+    "Gemini 4 Hydrogen",
+    -10
+   ],
+   [
+    "Gemini 4 Carbon",
+    -17
+   ],
+   [
+    "Claude Opus 5.6",
+    -29
+   ],
+   [
+    "Gemini 4 Neon",
+    -30
+   ],
+   [
+    "Gemini Helium",
+    -64
+   ],
+   [
+    "Claude Sonnet 5.6",
+    -78
+   ],
+   [
+    "Claude Fable 5.2",
+    -101
+   ],
+   [
+    "Grok 4.7",
+    -122
+   ],
+   [
+    "GPT-6.3 Astra",
+    -235
+   ],
+   [
+    "GPT-6.2 Sol",
+    -253
+   ],
+   [
+    "GPT-6 Luna",
+    -665
+   ]
+  ]
+ },
+ "13": {
+  "date": "2026-12-25",
+  "total": {
+   "packages": 105,
+   "files": 25936,
+   "handlers": 23885,
+   "broad": 4780,
+   "silent": 5960,
+   "both": 857,
+   "barepass": 582,
+   "with_both": 77,
+   "none": [
+    "alembic",
+    "arrow",
+    "black",
+    "boto3",
+    "cryptography",
+    "elasticsearch",
+    "fastapi",
+    "flake8",
+    "isort",
+    "langchain",
+    "lxml",
+    "marshmallow",
+    "nbconvert",
+    "packaging",
+    "poetry_core",
+    "pydantic",
+    "pyyaml",
+    "requests",
+    "starlette",
+    "structlog",
+    "tox",
+    "uvicorn",
+    "wheel"
+   ]
+  },
+  "per": {
+   "aiohttp": {
+    "files": 53,
+    "handlers": 186,
+    "broad": 37,
+    "silent": 23,
+    "both": 1,
+    "barepass": 1
+   },
+   "airflow_clickhouse_plugin": {
+    "files": 6,
+    "handlers": 2,
+    "broad": 0,
+    "silent": 0,
+    "both": 0,
+    "barepass": 0
+   },
+   "alembic": {
+    "files": 58,
+    "handlers": 44,
+    "broad": 6,
+    "silent": 8,
+    "both": 0,
+    "barepass": 0
+   },
+   "ansible_core": {
+    "files": 788,
+    "handlers": 1672,
+    "broad": 408,
+    "silent": 300,
+    "both": 53,
+    "barepass": 40
+   },
+   "anthropic": {
+    "files": 3832,
+    "handlers": 310,
+    "broad": 123,
+    "silent": 47,
+    "both": 15,
+    "barepass": 3
+   },
+   "arrow": {
+    "files": 10,
+    "handlers": 12,
+    "broad": 0,
+    "silent": 4,
+    "both": 0,
+    "barepass": 0
+   },
+   "attrs": {
+    "files": 19,
+    "handlers": 14,
+    "broad": 1,
+    "silent": 3,
+    "both": 1,
+    "barepass": 0
+   },
+   "beautifulsoup4": {
+    "files": 15,
+    "handlers": 20,
+    "broad": 3,
+    "silent": 7,
+    "both": 1,
+    "barepass": 0
+   },
+   "black": {
+    "files": 43,
+    "handlers": 95,
+    "broad": 5,
+    "silent": 31,
+    "both": 0,
+    "barepass": 0
+   },
+   "bokeh": {
+    "files": 372,
+    "handlers": 176,
+    "broad": 58,
+    "silent": 45,
+    "both": 14,
+    "barepass": 9
+   },
+   "boto3": {
+    "files": 39,
+    "handlers": 13,
+    "broad": 0,
+    "silent": 3,
+    "both": 0,
+    "barepass": 0
+   },
+   "botocore": {
+    "files": 70,
+    "handlers": 164,
+    "broad": 15,
+    "silent": 41,
+    "both": 1,
+    "barepass": 1
+   },
+   "celery": {
+    "files": 155,
+    "handlers": 655,
+    "broad": 133,
+    "silent": 183,
+    "both": 12,
+    "barepass": 10
+   },
+   "click": {
+    "files": 16,
+    "handlers": 70,
+    "broad": 15,
+    "silent": 22,
+    "both": 9,
+    "barepass": 5
+   },
+   "coverage": {
+    "files": 44,
+    "handlers": 71,
+    "broad": 20,
+    "silent": 11,
+    "both": 4,
+    "barepass": 3
+   },
+   "cryptography": {
+    "files": 78,
+    "handlers": 11,
+    "broad": 0,
+    "silent": 0,
+    "both": 0,
+    "barepass": 0
+   },
+   "dash": {
+    "files": 281,
+    "handlers": 346,
+    "broad": 55,
+    "silent": 69,
+    "both": 9,
+    "barepass": 3
+   },
+   "dask": {
+    "files": 184,
+    "handlers": 340,
+    "broad": 46,
+    "silent": 104,
+    "both": 20,
+    "barepass": 12
+   },
+   "datasets": {
+    "files": 153,
+    "handlers": 174,
+    "broad": 38,
+    "silent": 39,
+    "both": 6,
+    "barepass": 5
+   },
+   "distributed": {
+    "files": 172,
+    "handlers": 527,
+    "broad": 144,
+    "silent": 123,
+    "both": 10,
+    "barepass": 7
+   },
+   "django": {
+    "files": 896,
+    "handlers": 1218,
+    "broad": 112,
+    "silent": 338,
+    "both": 10,
+    "barepass": 6
+   },
+   "docker": {
+    "files": 67,
+    "handlers": 50,
+    "broad": 8,
+    "silent": 8,
+    "both": 1,
+    "barepass": 0
+   },
+   "elasticsearch": {
+    "files": 167,
+    "handlers": 73,
+    "broad": 4,
+    "silent": 27,
+    "both": 0,
+    "barepass": 0
+   },
+   "fabric": {
+    "files": 15,
+    "handlers": 9,
+    "broad": 1,
+    "silent": 6,
+    "both": 0,
+    "barepass": 0
+   },
+   "fastapi": {
+    "files": 53,
+    "handlers": 44,
+    "broad": 13,
+    "silent": 5,
+    "both": 0,
+    "barepass": 0
+   },
+   "flake8": {
+    "files": 33,
+    "handlers": 26,
+    "broad": 2,
+    "silent": 3,
+    "both": 0,
+    "barepass": 0
+   },
+   "flask": {
+    "files": 23,
+    "handlers": 42,
+    "broad": 7,
+    "silent": 4,
+    "both": 1,
+    "barepass": 1
+   },
+   "gensim": {
+    "files": 77,
+    "handlers": 111,
+    "broad": 23,
+    "silent": 16,
+    "both": 4,
+    "barepass": 3
+   },
+   "gevent": {
+    "files": 85,
+    "handlers": 344,
+    "broad": 85,
+    "silent": 88,
+    "both": 9,
+    "barepass": 9
+   },
+   "google_api_core": {
+    "files": 71,
+    "handlers": 113,
+    "broad": 40,
+    "silent": 32,
+    "both": 14,
+    "barepass": 12
+   },
+   "google_auth": {
+    "files": 78,
+    "handlers": 199,
+    "broad": 36,
+    "silent": 46,
+    "both": 13,
+    "barepass": 9
+   },
+   "gradio": {
+    "files": 167,
+    "handlers": 360,
+    "broad": 147,
+    "silent": 97,
+    "both": 29,
+    "barepass": 12
+   },
+   "graphene": {
+    "files": 53,
+    "handlers": 24,
+    "broad": 6,
+    "silent": 2,
+    "both": 1,
+    "barepass": 0
+   },
+   "grpcio": {
+    "files": 56,
+    "handlers": 85,
+    "broad": 27,
+    "silent": 11,
+    "both": 2,
+    "barepass": 2
+   },
+   "gunicorn": {
+    "files": 70,
+    "handlers": 454,
+    "broad": 121,
+    "silent": 130,
+    "both": 28,
+    "barepass": 27
+   },
+   "httpx": {
+    "files": 23,
+    "handlers": 55,
+    "broad": 10,
+    "silent": 15,
+    "both": 2,
+    "barepass": 0
+   },
+   "huggingface_hub": {
+    "files": 172,
+    "handlers": 440,
+    "broad": 98,
+    "silent": 106,
+    "both": 16,
+    "barepass": 13
+   },
+   "ipython": {
+    "files": 154,
+    "handlers": 565,
+    "broad": 139,
+    "silent": 190,
+    "both": 41,
+    "barepass": 25
+   },
+   "isort": {
+    "files": 45,
+    "handlers": 52,
+    "broad": 6,
+    "silent": 12,
+    "both": 0,
+    "barepass": 0
+   },
+   "jinja2": {
+    "files": 24,
+    "handlers": 99,
+    "broad": 24,
+    "silent": 22,
+    "both": 2,
+    "barepass": 2
+   },
+   "joblib": {
+    "files": 43,
+    "handlers": 171,
+    "broad": 58,
+    "silent": 53,
+    "both": 18,
+    "barepass": 14
+   },
+   "jupyterlab": {
+    "files": 26,
+    "handlers": 56,
+    "broad": 24,
+    "silent": 13,
+    "both": 1,
+    "barepass": 0
+   },
+   "kubernetes": {
+    "files": 1931,
+    "handlers": 135,
+    "broad": 22,
+    "silent": 19,
+    "both": 5,
+    "barepass": 5
+   },
+   "langchain": {
+    "files": 44,
+    "handlers": 73,
+    "broad": 18,
+    "silent": 14,
+    "both": 0,
+    "barepass": 0
+   },
+   "langchain_core": {
+    "files": 188,
+    "handlers": 251,
+    "broad": 86,
+    "silent": 41,
+    "both": 2,
+    "barepass": 0
+   },
+   "loguru": {
+    "files": 19,
+    "handlers": 53,
+    "broad": 13,
+    "silent": 14,
+    "both": 4,
+    "barepass": 2
+   },
+   "luigi": {
+    "files": 101,
+    "handlers": 203,
+    "broad": 35,
+    "silent": 45,
+    "both": 6,
+    "barepass": 5
+   },
+   "lxml": {
+    "files": 29,
+    "handlers": 67,
+    "broad": 1,
+    "silent": 18,
+    "both": 0,
+    "barepass": 0
+   },
+   "marshmallow": {
+    "files": 14,
+    "handlers": 43,
+    "broad": 0,
+    "silent": 5,
+    "both": 0,
+    "barepass": 0
+   },
+   "matplotlib": {
+    "files": 165,
+    "handlers": 359,
+    "broad": 30,
+    "silent": 114,
+    "both": 5,
+    "barepass": 3
+   },
+   "mypy": {
+    "files": 248,
+    "handlers": 256,
+    "broad": 41,
+    "silent": 90,
+    "both": 11,
+    "barepass": 6
+   },
+   "nbconvert": {
+    "files": 73,
+    "handlers": 48,
+    "broad": 6,
+    "silent": 12,
+    "both": 0,
+    "barepass": 0
+   },
+   "networkx": {
+    "files": 288,
+    "handlers": 322,
+    "broad": 42,
+    "silent": 113,
+    "both": 6,
+    "barepass": 5
+   },
+   "nltk": {
+    "files": 303,
+    "handlers": 613,
+    "broad": 103,
+    "silent": 161,
+    "both": 19,
+    "barepass": 13
+   },
+   "notebook": {
+    "files": 4,
+    "handlers": 2,
+    "broad": 1,
+    "silent": 0,
+    "both": 0,
+    "barepass": 0
+   },
+   "numpy": {
+    "files": 165,
+    "handlers": 274,
+    "broad": 52,
+    "silent": 70,
+    "both": 20,
+    "barepass": 15
+   },
+   "openai": {
+    "files": 2365,
+    "handlers": 376,
+    "broad": 181,
+    "silent": 65,
+    "both": 38,
+    "barepass": 29
+   },
+   "packaging": {
+    "files": 22,
+    "handlers": 61,
+    "broad": 8,
+    "silent": 14,
+    "both": 0,
+    "barepass": 0
+   },
+   "pandas": {
+    "files": 295,
+    "handlers": 669,
+    "broad": 41,
+    "silent": 184,
+    "both": 11,
+    "barepass": 8
+   },
+   "paramiko": {
+    "files": 42,
+    "handlers": 103,
+    "broad": 22,
+    "silent": 26,
+    "both": 7,
+    "barepass": 4
+   },
+   "pendulum": {
+    "files": 120,
+    "handlers": 9,
+    "broad": 0,
+    "silent": 0,
+    "both": 0,
+    "barepass": 0
+   },
+   "pillow": {
+    "files": 97,
+    "handlers": 215,
+    "broad": 18,
+    "silent": 64,
+    "both": 8,
+    "barepass": 7
+   },
+   "pip": {
+    "files": 164,
+    "handlers": 288,
+    "broad": 32,
+    "silent": 68,
+    "both": 3,
+    "barepass": 3
+   },
+   "plotly": {
+    "files": 1535,
+    "handlers": 127,
+    "broad": 27,
+    "silent": 41,
+    "both": 6,
+    "barepass": 5
+   },
+   "poetry_core": {
+    "files": 77,
+    "handlers": 35,
+    "broad": 0,
+    "silent": 1,
+    "both": 0,
+    "barepass": 0
+   },
+   "protobuf": {
+    "files": 57,
+    "handlers": 111,
+    "broad": 7,
+    "silent": 34,
+    "both": 2,
+    "barepass": 1
+   },
+   "psutil": {
+    "files": 10,
+    "handlers": 194,
+    "broad": 11,
+    "silent": 48,
+    "both": 1,
+    "barepass": 0
+   },
+   "psycopg2_binary": {
+    "files": 11,
+    "handlers": 13,
+    "broad": 2,
+    "silent": 9,
+    "both": 1,
+    "barepass": 1
+   },
+   "pydantic": {
+    "files": 106,
+    "handlers": 269,
+    "broad": 7,
+    "silent": 61,
+    "both": 0,
+    "barepass": 0
+   },
+   "pylint": {
+    "files": 155,
+    "handlers": 294,
+    "broad": 14,
+    "silent": 151,
+    "both": 1,
+    "barepass": 0
+   },
+   "pymongo": {
+    "files": 154,
+    "handlers": 416,
+    "broad": 119,
+    "silent": 66,
+    "both": 5,
+    "barepass": 2
+   },
+   "pymysql": {
+    "files": 18,
+    "handlers": 27,
+    "broad": 5,
+    "silent": 3,
+    "both": 1,
+    "barepass": 1
+   },
+   "pytest": {
+    "files": 82,
+    "handlers": 301,
+    "broad": 61,
+    "silent": 91,
+    "both": 15,
+    "barepass": 7
+   },
+   "python_dateutil": {
+    "files": 21,
+    "handlers": 55,
+    "broad": 5,
+    "silent": 23,
+    "both": 2,
+    "barepass": 1
+   },
+   "pyyaml": {
+    "files": 18,
+    "handlers": 11,
+    "broad": 0,
+    "silent": 1,
+    "both": 0,
+    "barepass": 0
+   },
+   "redis": {
+    "files": 121,
+    "handlers": 564,
+    "broad": 192,
+    "silent": 170,
+    "both": 78,
+    "barepass": 72
+   },
+   "requests": {
+    "files": 19,
+    "handlers": 66,
+    "broad": 1,
+    "silent": 17,
+    "both": 0,
+    "barepass": 0
+   },
+   "rich": {
+    "files": 100,
+    "handlers": 74,
+    "broad": 21,
+    "silent": 24,
+    "both": 6,
+    "barepass": 1
+   },
+   "s3transfer": {
+    "files": 16,
+    "handlers": 55,
+    "broad": 25,
+    "silent": 9,
+    "both": 3,
+    "barepass": 3
+   },
+   "scikit_learn": {
+    "files": 351,
+    "handlers": 270,
+    "broad": 35,
+    "silent": 56,
+    "both": 7,
+    "barepass": 5
+   },
+   "scipy": {
+    "files": 603,
+    "handlers": 465,
+    "broad": 45,
+    "silent": 69,
+    "both": 5,
+    "barepass": 2
+   },
+   "scrapy": {
+    "files": 198,
+    "handlers": 228,
+    "broad": 59,
+    "silent": 43,
+    "both": 1,
+    "barepass": 0
+   },
+   "selenium": {
+    "files": 335,
+    "handlers": 119,
+    "broad": 42,
+    "silent": 40,
+    "both": 10,
+    "barepass": 9
+   },
+   "sentry_sdk": {
+    "files": 202,
+    "handlers": 480,
+    "broad": 190,
+    "silent": 141,
+    "both": 57,
+    "barepass": 47
+   },
+   "setuptools": {
+    "files": 138,
+    "handlers": 236,
+    "broad": 17,
+    "silent": 79,
+    "both": 4,
+    "barepass": 1
+   },
+   "sphinx": {
+    "files": 239,
+    "handlers": 556,
+    "broad": 74,
+    "silent": 149,
+    "both": 12,
+    "barepass": 7
+   },
+   "sqlalchemy": {
+    "files": 218,
+    "handlers": 465,
+    "broad": 97,
+    "silent": 114,
+    "both": 11,
+    "barepass": 10
+   },
+   "starlette": {
+    "files": 36,
+    "handlers": 60,
+    "broad": 9,
+    "silent": 15,
+    "both": 0,
+    "barepass": 0
+   },
+   "statsmodels": {
+    "files": 451,
+    "handlers": 265,
+    "broad": 32,
+    "silent": 39,
+    "both": 9,
+    "barepass": 5
+   },
+   "streamlit": {
+    "files": 418,
+    "handlers": 628,
+    "broad": 232,
+    "silent": 158,
+    "both": 41,
+    "barepass": 10
+   },
+   "structlog": {
+    "files": 20,
+    "handlers": 17,
+    "broad": 2,
+    "silent": 2,
+    "both": 0,
+    "barepass": 0
+   },
+   "sympy": {
+    "files": 829,
+    "handlers": 1086,
+    "broad": 53,
+    "silent": 292,
+    "both": 15,
+    "barepass": 14
+   },
+   "tokenizers": {
+    "files": 7
+   },
+   "tornado": {
+    "files": 34,
+    "handlers": 200,
+    "broad": 58,
+    "silent": 58,
+    "both": 8,
+    "barepass": 4
+   },
+   "tox": {
+    "files": 133,
+    "handlers": 210,
+    "broad": 17,
+    "silent": 52,
+    "both": 0,
+    "barepass": 0
+   },
+   "tqdm": {
+    "files": 31,
+    "handlers": 84,
+    "broad": 21,
+    "silent": 24,
+    "both": 2,
+    "barepass": 1
+   },
+   "transformers": {
+    "files": 2982,
+    "handlers": 494,
+    "broad": 130,
+    "silent": 126,
+    "both": 21,
+    "barepass": 1
+   },
+   "twisted": {
+    "files": 439,
+    "handlers": 972,
+    "broad": 249,
+    "silent": 199,
+    "both": 25,
+    "barepass": 20
+   },
+   "typer": {
+    "files": 33,
+    "handlers": 61,
+    "broad": 14,
+    "silent": 18,
+    "both": 7,
+    "barepass": 6
+   },
+   "urllib3": {
+    "files": 36,
+    "handlers": 111,
+    "broad": 5,
+    "silent": 21,
+    "both": 2,
+    "barepass": 2
+   },
+   "uvicorn": {
+    "files": 46,
+    "handlers": 65,
+    "broad": 9,
+    "silent": 13,
+    "both": 0,
+    "barepass": 0
+   },
+   "virtualenv": {
+    "files": 101,
+    "handlers": 96,
+    "broad": 20,
+    "silent": 20,
+    "both": 1,
+    "barepass": 1
+   },
+   "watchdog": {
+    "files": 28,
+    "handlers": 39,
+    "broad": 10,
+    "silent": 7,
+    "both": 1,
+    "barepass": 0
+   },
+   "werkzeug": {
+    "files": 50,
+    "handlers": 139,
+    "broad": 13,
+    "silent": 49,
+    "both": 4,
+    "barepass": 4
+   },
+   "wheel": {
+    "files": 15,
+    "handlers": 15,
+    "broad": 0,
+    "silent": 3,
+    "both": 0,
+    "barepass": 0
+   }
+  }
+ }
+}

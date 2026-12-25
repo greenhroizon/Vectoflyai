@@ -13,6 +13,7 @@ source: Der KI-Auditor: What METR time horizons show | https://der-ki-auditor.de
 source: N Globe: METR update on week-long tasks | https://nglobenews.com/en/article/us-metr-ai-time-horizon-40-hours-2026-11-22 | Used for the comparison with six months earlier
 faq: Does a 40-hour time horizon mean AI can do a week of my work? | No. It means a model is estimated to finish about half of a certain kind of task that takes skilled people around 40 hours. The tasks are mostly software, optimisation and machine learning, with clear goals.
 faq: How fast is the time horizon growing? | METR's November 2026 estimate is a doubling about every 3.6 months, with a 95% range from 2.1 to 4.9 months.
+source: Vectofly: our own result for this article | /our-studies#metr-40-hour-time-horizon | Method and result; worked out from public figures on 25 December 2026
 ---
 **40 hours.**
 
@@ -58,6 +59,8 @@ In March 2025, the first time METR published this measure, the doubling time was
 Why do we prefer this number? Because the errors that make a single estimate shaky mostly apply to every estimate in the same way. If METR's researchers tend to overstate how long a task takes, they'll have overstated it last year as well, and the growth between the two is still informative. A bathroom scale that reads two kilos heavy will still tell you whether you're losing weight.
 
 You can lay a ruler along that trend and see where it goes. METR does, and arrives at 200 hours, the longest task in its collection, in about July 2027. It also calls the exercise naive. Trends of this sort hold until they don't. What's fair to say is that nothing in the current data shows this one slowing.
+
+We laid the ruler ourselves, using the whole range and not just the middle of it. If you begin at 40 hours and take METR's fast and slow doubling times, the 200-hour mark arrives anywhere from the middle of April to early November 2027. Begin at 13 hours, the bottom of the range, with the slow pace, and it's the middle of 2028. All of those dates are consistent with what METR published. That's more than a year of difference from one honest set of numbers.
 
 (On the new machine-marked tasks alone the doubling time comes out at 1.65 months. METR calls that noisy, and we'd leave it alone.)
 

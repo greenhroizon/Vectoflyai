@@ -10,6 +10,7 @@ topic: cost-and-speed
 alt: Three racing lanes with a different marker leading in each
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Minutes per task and first-answer time at the tested effort, read 23 December 2026
 source: BenchLeader | https://www.benchleader.com/ | Output tokens per second, read 22 December 2026
+source: Vectofly: our own result for this article | /our-studies#latency-and-speed-ai-models | Method and result; worked out from public figures on 25 December 2026
 ---
 **The short answer:** [Gemini Helium](/models/gemini-helium). It starts answering in about 26 seconds even at a high setting, writes at 240 tokens a second, finishes a task in under twelve minutes and scores 55 on the Intelligence Index. It isn't the cleverest model available. For most things where time matters, it's the one we'd try first.
 
@@ -59,6 +60,12 @@ Put it beside the last chart. Astra was the slowest writer of the eight, yet it 
 It works the other way too. Kimi K3.1 Pro took an average of 40.5 minutes and scored 43. GPT-6.1 Terra took 17.3 and scored 47, for less per token. Nothing on either price list hints at it.
 
 If you'd picked Kimi for an overnight job with a couple of dozen tasks run one after another, you'd have come in the next morning to find a good part of the list still waiting. That's the kind of surprise this third number exists to prevent. When a provider doesn't publish it, time ten of your own jobs from start to finish with a stopwatch. It's crude, and it's better than either of the other two figures.
+
+## Can you guess one speed from another?
+
+We checked, with the 29 models that have both a start time and a finish time. The two are related, with a rank correlation of 0.68, and there are plenty of exceptions. A better surprise is how little of the job the first wait accounts for. For GPT-6.3 Astra it's 17% of the total, the most of any model. For Muse Wonder and ERNIE 5.5 Flash it's about 2%.
+
+Quality costs time as well, though less strictly than you'd think. The correlation between score and minutes per task is only 0.48. Slow and clever often go together. They don't have to.
 
 ## Which one is yours?
 

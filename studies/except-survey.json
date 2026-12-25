@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-25",
+ "total": {
+  "packages": 105,
+  "files": 25936,
+  "handlers": 23885,
+  "broad": 4780,
+  "silent": 5960,
+  "both": 857,
+  "barepass": 582,
+  "with_both": 77,
+  "none": [
+   "alembic",
+   "arrow",
+   "black",
+   "boto3",
+   "cryptography",
+   "elasticsearch",
+   "fastapi",
+   "flake8",
+   "isort",
+   "langchain",
+   "lxml",
+   "marshmallow",
+   "nbconvert",
+   "packaging",
+   "poetry_core",
+   "pydantic",
+   "pyyaml",
+   "requests",
+   "starlette",
+   "structlog",
+   "tox",
+   "uvicorn",
+   "wheel"
+  ]
+ },
+ "per": {
+  "aiohttp": {
+   "files": 53,
+   "handlers": 186,
+   "broad": 37,
+   "silent": 23,
+   "both": 1,
+   "barepass": 1
+  },
+  "airflow_clickhouse_plugin": {
+   "files": 6,
+   "handlers": 2,
+   "broad": 0,
+   "silent": 0,
+   "both": 0,
+   "barepass": 0
+  },
+  "alembic": {
+   "files": 58,
+   "handlers": 44,
+   "broad": 6,
+   "silent": 8,
+   "both": 0,
+   "barepass": 0
+  },
+  "ansible_core": {
+   "files": 788,
+   "handlers": 1672,
+   "broad": 408,
+   "silent": 300,
+   "both": 53,
+   "barepass": 40
+  },
+  "anthropic": {
+   "files": 3832,
+   "handlers": 310,
+   "broad": 123,
+   "silent": 47,
+   "both": 15,
+   "barepass": 3
+  },
+  "arrow": {
+   "files": 10,
+   "handlers": 12,
+   "broad": 0,
+   "silent": 4,
+   "both": 0,
+   "barepass": 0
+  },
+  "attrs": {
+   "files": 19,
+   "handlers": 14,
+   "broad": 1,
+   "silent": 3,
+   "both": 1,
+   "barepass": 0
+  },
+  "beautifulsoup4": {
+   "files": 15,
+   "handlers": 20,
+   "broad": 3,
+   "silent": 7,
+   "both": 1,
+   "barepass": 0
+  },
+  "black": {
+   "files": 43,
+   "handlers": 95,
+   "broad": 5,
+   "silent": 31,
+   "both": 0,
+   "barepass": 0
+  },
+  "bokeh": {
+   "files": 372,
+   "handlers": 176,
+   "broad": 58,
+   "silent": 45,
+   "both": 14,
+   "barepass": 9
+  },
+  "boto3": {
+   "files": 39,
+   "handlers": 13,
+   "broad": 0,
+   "silent": 3,
+   "both": 0,
+   "barepass": 0
+  },
+  "botocore": {
+   "files": 70,
+   "handlers": 164,
+   "broad": 15,
+   "silent": 41,
+   "both": 1,
+   "barepass": 1
+  },
+  "celery": {
+   "files": 155,
+   "handlers": 655,
+   "broad": 133,
+   "silent": 183,
+   "both": 12,
+   "barepass": 10
+  },
+  "click": {
+   "files": 16,
+   "handlers": 70,
+   "broad": 15,
+   "silent": 22,
+   "both": 9,
+   "barepass": 5
+  },
+  "coverage": {
+   "files": 44,
+   "handlers": 71,
+   "broad": 20,
+   "silent": 11,
+   "both": 4,
+   "barepass": 3
+  },
+  "cryptography": {
+   "files": 78,
+   "handlers": 11,
+   "broad": 0,
+   "silent": 0,
+   "both": 0,
+   "barepass": 0
+  },
+  "dash": {
+   "files": 281,
+   "handlers": 346,
+   "broad": 55,
+   "silent": 69,
+   "both": 9,
+   "barepass": 3
+  },
+  "dask": {
+   "files": 184,
+   "handlers": 340,
+   "broad": 46,
+   "silent": 104,
+   "both": 20,
+   "barepass": 12
+  },
+  "datasets": {
+   "files": 153,
+   "handlers": 174,
+   "broad": 38,
+   "silent": 39,
+   "both": 6,
+   "barepass": 5
+  },
+  "distributed": {
+   "files": 172,
+   "handlers": 527,
+   "broad": 144,
+   "silent": 123,
+   "both": 10,
+   "barepass": 7
+  },
+  "django": {
+   "files": 896,
+   "handlers": 1218,
+   "broad": 112,
+   "silent": 338,
+   "both": 10,
+   "barepass": 6
+  },
+  "docker": {
+   "files": 67,
+   "handlers": 50,
+   "broad": 8,
+   "silent": 8,
+   "both": 1,
+   "barepass": 0
+  },
+  "elasticsearch": {
+   "files": 167,
+   "handlers": 73,
+   "broad": 4,
+   "silent": 27,
+   "both": 0,
+   "barepass": 0
+  },
+  "fabric": {
+   "files": 15,
+   "handlers": 9,
+   "broad": 1,
+   "silent": 6,
+   "both": 0,
+   "barepass": 0
+  },
+  "fastapi": {
+   "files": 53,
+   "handlers": 44,
+   "broad": 13,
+   "silent": 5,
+   "both": 0,
+   "barepass": 0
+  },
+  "flake8": {
+   "files": 33,
+   "handlers": 26,
+   "broad": 2,
+   "silent": 3,
+   "both": 0,
+   "barepass": 0
+  },
+  "flask": {
+   "files": 23,
+   "handlers": 42,
+   "broad": 7,
+   "silent": 4,
+   "both": 1,
+   "barepass": 1
+  },
+  "gensim": {
+   "files": 77,
+   "handlers": 111,
+   "broad": 23,
+   "silent": 16,
+   "both": 4,
+   "barepass": 3
+  },
+  "gevent": {
+   "files": 85,
+   "handlers": 344,
+   "broad": 85,
+   "silent": 88,
+   "both": 9,
+   "barepass": 9
+  },
+  "google_api_core": {
+   "files": 71,
+   "handlers": 113,
+   "broad": 40,
+   "silent": 32,
+   "both": 14,
+   "barepass": 12
+  },
+  "google_auth": {
+   "files": 78,
+   "handlers": 199,
+   "broad": 36,
+   "silent": 46,
+   "both": 13,
+   "barepass": 9
+  },
+  "gradio": {
+   "files": 167,
+   "handlers": 360,
+   "broad": 147,
+   "silent": 97,
+   "both": 29,
+   "barepass": 12
+  },
+  "graphene": {
+   "files": 53,
+   "handlers": 24,
+   "broad": 6,
+   "silent": 2,
+   "both": 1,
+   "barepass": 0
+  },
+  "grpcio": {
+   "files": 56,
+   "handlers": 85,
+   "broad": 27,
+   "silent": 11,
+   "both": 2,
+   "barepass": 2
+  },
+  "gunicorn": {
+   "files": 70,
+   "handlers": 454,
+   "broad": 121,
+   "silent": 130,
+   "both": 28,
+   "barepass": 27
+  },
+  "httpx": {
+   "files": 23,
+   "handlers": 55,
+   "broad": 10,
+   "silent": 15,
+   "both": 2,
+   "barepass": 0
+  },
+  "huggingface_hub": {
+   "files": 172,
+   "handlers": 440,
+   "broad": 98,
+   "silent": 106,
+   "both": 16,
+   "barepass": 13
+  },
+  "ipython": {
+   "files": 154,
+   "handlers": 565,
+   "broad": 139,
+   "silent": 190,
+   "both": 41,
+   "barepass": 25
+  },
+  "isort": {
+   "files": 45,
+   "handlers": 52,
+   "broad": 6,
+   "silent": 12,
+   "both": 0,
+   "barepass": 0
+  },
+  "jinja2": {
+   "files": 24,
+   "handlers": 99,
+   "broad": 24,
+   "silent": 22,
+   "both": 2,
+   "barepass": 2
+  },
+  "joblib": {
+   "files": 43,
+   "handlers": 171,
+   "broad": 58,
+   "silent": 53,
+   "both": 18,
+   "barepass": 14
+  },
+  "jupyterlab": {
+   "files": 26,
+   "handlers": 56,
+   "broad": 24,
+   "silent": 13,
+   "both": 1,
+   "barepass": 0
+  },
+  "kubernetes": {
+   "files": 1931,
+   "handlers": 135,
+   "broad": 22,
+   "silent": 19,
+   "both": 5,
+   "barepass": 5
+  },
+  "langchain": {
+   "files": 44,
+   "handlers": 73,
+   "broad": 18,
+   "silent": 14,
+   "both": 0,
+   "barepass": 0
+  },
+  "langchain_core": {
+   "files": 188,
+   "handlers": 251,
+   "broad": 86,
+   "silent": 41,
+   "both": 2,
+   "barepass": 0
+  },
+  "loguru": {
+   "files": 19,
+   "handlers": 53,
+   "broad": 13,
+   "silent": 14,
+   "both": 4,
+   "barepass": 2
+  },
+  "luigi": {
+   "files": 101,
+   "handlers": 203,
+   "broad": 35,
+   "silent": 45,
+   "both": 6,
+   "barepass": 5
+  },
+  "lxml": {
+   "files": 29,
+   "handlers": 67,
+   "broad": 1,
+   "silent": 18,
+   "both": 0,
+   "barepass": 0
+  },
+  "marshmallow": {
+   "files": 14,
+   "handlers": 43,
+   "broad": 0,
+   "silent": 5,
+   "both": 0,
+   "barepass": 0
+  },
+  "matplotlib": {
+   "files": 165,
+   "handlers": 359,
+   "broad": 30,
+   "silent": 114,
+   "both": 5,
+   "barepass": 3
+  },
+  "mypy": {
+   "files": 248,
+   "handlers": 256,
+   "broad": 41,
+   "silent": 90,
+   "both": 11,
+   "barepass": 6
+  },
+  "nbconvert": {
+   "files": 73,
+   "handlers": 48,
+   "broad": 6,
+   "silent": 12,
+   "both": 0,
+   "barepass": 0
+  },
+  "networkx": {
+   "files": 288,
+   "handlers": 322,
+   "broad": 42,
+   "silent": 113,
+   "both": 6,
+   "barepass": 5
+  },
+  "nltk": {
+   "files": 303,
+   "handlers": 613,
+   "broad": 103,
+   "silent": 161,
+   "both": 19,
+   "barepass": 13
+  },
+  "notebook": {
+   "files": 4,
+   "handlers": 2,
+   "broad": 1,
+   "silent": 0,
+   "both": 0,
+   "barepass": 0
+  },
+  "numpy": {
+   "files": 165,
+   "handlers": 274,
+   "broad": 52,
+   "silent": 70,
+   "both": 20,
+   "barepass": 15
+  },
+  "openai": {
+   "files": 2365,
+   "handlers": 376,
+   "broad": 181,
+   "silent": 65,
+   "both": 38,
+   "barepass": 29
+  },
+  "packaging": {
+   "files": 22,
+   "handlers": 61,
+   "broad": 8,
+   "silent": 14,
+   "both": 0,
+   "barepass": 0
+  },
+  "pandas": {
+   "files": 295,
+   "handlers": 669,
+   "broad": 41,
+   "silent": 184,
+   "both": 11,
+   "barepass": 8
+  },
+  "paramiko": {
+   "files": 42,
+   "handlers": 103,
+   "broad": 22,
+   "silent": 26,
+   "both": 7,
+   "barepass": 4
+  },
+  "pendulum": {
+   "files": 120,
+   "handlers": 9,
+   "broad": 0,
+   "silent": 0,
+   "both": 0,
+   "barepass": 0
+  },
+  "pillow": {
+   "files": 97,
+   "handlers": 215,
+   "broad": 18,
+   "silent": 64,
+   "both": 8,
+   "barepass": 7
+  },
+  "pip": {
+   "files": 164,
+   "handlers": 288,
+   "broad": 32,
+   "silent": 68,
+   "both": 3,
+   "barepass": 3
+  },
+  "plotly": {
+   "files": 1535,
+   "handlers": 127,
+   "broad": 27,
+   "silent": 41,
+   "both": 6,
+   "barepass": 5
+  },
+  "poetry_core": {
+   "files": 77,
+   "handlers": 35,
+   "broad": 0,
+   "silent": 1,
+   "both": 0,
+   "barepass": 0
+  },
+  "protobuf": {
+   "files": 57,
+   "handlers": 111,
+   "broad": 7,
+   "silent": 34,
+   "both": 2,
+   "barepass": 1
+  },
+  "psutil": {
+   "files": 10,
+   "handlers": 194,
+   "broad": 11,
+   "silent": 48,
+   "both": 1,
+   "barepass": 0
+  },
+  "psycopg2_binary": {
+   "files": 11,
+   "handlers": 13,
+   "broad": 2,
+   "silent": 9,
+   "both": 1,
+   "barepass": 1
+  },
+  "pydantic": {
+   "files": 106,
+   "handlers": 269,
+   "broad": 7,
+   "silent": 61,
+   "both": 0,
+   "barepass": 0
+  },
+  "pylint": {
+   "files": 155,
+   "handlers": 294,
+   "broad": 14,
+   "silent": 151,
+   "both": 1,
+   "barepass": 0
+  },
+  "pymongo": {
+   "files": 154,
+   "handlers": 416,
+   "broad": 119,
+   "silent": 66,
+   "both": 5,
+   "barepass": 2
+  },
+  "pymysql": {
+   "files": 18,
+   "handlers": 27,
+   "broad": 5,
+   "silent": 3,
+   "both": 1,
+   "barepass": 1
+  },
+  "pytest": {
+   "files": 82,
+   "handlers": 301,
+   "broad": 61,
+   "silent": 91,
+   "both": 15,
+   "barepass": 7
+  },
+  "python_dateutil": {
+   "files": 21,
+   "handlers": 55,
+   "broad": 5,
+   "silent": 23,
+   "both": 2,
+   "barepass": 1
+  },
+  "pyyaml": {
+   "files": 18,
+   "handlers": 11,
+   "broad": 0,
+   "silent": 1,
+   "both": 0,
+   "barepass": 0
+  },
+  "redis": {
+   "files": 121,
+   "handlers": 564,
+   "broad": 192,
+   "silent": 170,
+   "both": 78,
+   "barepass": 72
+  },
+  "requests": {
+   "files": 19,
+   "handlers": 66,
+   "broad": 1,
+   "silent": 17,
+   "both": 0,
+   "barepass": 0
+  },
+  "rich": {
+   "files": 100,
+   "handlers": 74,
+   "broad": 21,
+   "silent": 24,
+   "both": 6,
+   "barepass": 1
+  },
+  "s3transfer": {
+   "files": 16,
+   "handlers": 55,
+   "broad": 25,
+   "silent": 9,
+   "both": 3,
+   "barepass": 3
+  },
+  "scikit_learn": {
+   "files": 351,
+   "handlers": 270,
+   "broad": 35,
+   "silent": 56,
+   "both": 7,
+   "barepass": 5
+  },
+  "scipy": {
+   "files": 603,
+   "handlers": 465,
+   "broad": 45,
+   "silent": 69,
+   "both": 5,
+   "barepass": 2
+  },
+  "scrapy": {
+   "files": 198,
+   "handlers": 228,
+   "broad": 59,
+   "silent": 43,
+   "both": 1,
+   "barepass": 0
+  },
+  "selenium": {
+   "files": 335,
+   "handlers": 119,
+   "broad": 42,
+   "silent": 40,
+   "both": 10,
+   "barepass": 9
+  },
+  "sentry_sdk": {
+   "files": 202,
+   "handlers": 480,
+   "broad": 190,
+   "silent": 141,
+   "both": 57,
+   "barepass": 47
+  },
+  "setuptools": {
+   "files": 138,
+   "handlers": 236,
+   "broad": 17,
+   "silent": 79,
+   "both": 4,
+   "barepass": 1
+  },
+  "sphinx": {
+   "files": 239,
+   "handlers": 556,
+   "broad": 74,
+   "silent": 149,
+   "both": 12,
+   "barepass": 7
+  },
+  "sqlalchemy": {
+   "files": 218,
+   "handlers": 465,
+   "broad": 97,
+   "silent": 114,
+   "both": 11,
+   "barepass": 10
+  },
+  "starlette": {
+   "files": 36,
+   "handlers": 60,
+   "broad": 9,
+   "silent": 15,
+   "both": 0,
+   "barepass": 0
+  },
+  "statsmodels": {
+   "files": 451,
+   "handlers": 265,
+   "broad": 32,
+   "silent": 39,
+   "both": 9,
+   "barepass": 5
+  },
+  "streamlit": {
+   "files": 418,
+   "handlers": 628,
+   "broad": 232,
+   "silent": 158,
+   "both": 41,
+   "barepass": 10
+  },
+  "structlog": {
+   "files": 20,
+   "handlers": 17,
+   "broad": 2,
+   "silent": 2,
+   "both": 0,
+   "barepass": 0
+  },
+  "sympy": {
+   "files": 829,
+   "handlers": 1086,
+   "broad": 53,
+   "silent": 292,
+   "both": 15,
+   "barepass": 14
+  },
+  "tokenizers": {
+   "files": 7
+  },
+  "tornado": {
+   "files": 34,
+   "handlers": 200,
+   "broad": 58,
+   "silent": 58,
+   "both": 8,
+   "barepass": 4
+  },
+  "tox": {
+   "files": 133,
+   "handlers": 210,
+   "broad": 17,
+   "silent": 52,
+   "both": 0,
+   "barepass": 0
+  },
+  "tqdm": {
+   "files": 31,
+   "handlers": 84,
+   "broad": 21,
+   "silent": 24,
+   "both": 2,
+   "barepass": 1
+  },
+  "transformers": {
+   "files": 2982,
+   "handlers": 494,
+   "broad": 130,
+   "silent": 126,
+   "both": 21,
+   "barepass": 1
+  },
+  "twisted": {
+   "files": 439,
+   "handlers": 972,
+   "broad": 249,
+   "silent": 199,
+   "both": 25,
+   "barepass": 20
+  },
+  "typer": {
+   "files": 33,
+   "handlers": 61,
+   "broad": 14,
+   "silent": 18,
+   "both": 7,
+   "barepass": 6
+  },
+  "urllib3": {
+   "files": 36,
+   "handlers": 111,
+   "broad": 5,
+   "silent": 21,
+   "both": 2,
+   "barepass": 2
+  },
+  "uvicorn": {
+   "files": 46,
+   "handlers": 65,
+   "broad": 9,
+   "silent": 13,
+   "both": 0,
+   "barepass": 0
+  },
+  "virtualenv": {
+   "files": 101,
+   "handlers": 96,
+   "broad": 20,
+   "silent": 20,
+   "both": 1,
+   "barepass": 1
+  },
+  "watchdog": {
+   "files": 28,
+   "handlers": 39,
+   "broad": 10,
+   "silent": 7,
+   "both": 1,
+   "barepass": 0
+  },
+  "werkzeug": {
+   "files": 50,
+   "handlers": 139,
+   "broad": 13,
+   "silent": 49,
+   "both": 4,
+   "barepass": 4
+  },
+  "wheel": {
+   "files": 15,
+   "handlers": 15,
+   "broad": 0,
+   "silent": 3,
+   "both": 0,
+   "barepass": 0
+  }
+ }
+}

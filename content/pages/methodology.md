@@ -59,6 +59,10 @@ Many models can be run at different reasoning levels. We use the highest-scoring
 
 Use the score to build a shortlist. Then test two or three models on your own work, as described in [our guide](/research/how-to-choose-an-ai-model).
 
+## What we work out ourselves
+
+We don't put AI models through benchmarks. We do run our own calculations, simulations and surveys on published figures, and each article includes one. They're listed with their methods, code and limits on [our studies page](/our-studies). None of them changes the consensus score.
+
 ## How we keep data current
 
 We can publish an update at any time. Each one takes up to 3 to 5 days, because we collect new results, check them against their sources and compare the models before we change a rank. The date is shown next to the table, and changes go in the [update log](/updates).

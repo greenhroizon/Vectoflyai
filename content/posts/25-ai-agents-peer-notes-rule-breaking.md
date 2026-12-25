@@ -8,6 +8,7 @@ order: 11.1
 topic: agents-and-safety
 alt: A magenta mark spreads along the links between a group of connected triangles
 source: Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt | https://arxiv.org/abs/2612.04114 | Read in part: main text and most appendices
+source: Vectofly: our own result for this article | /our-studies#ai-agents-peer-notes-rule-breaking | Method and result; worked out from public figures on 25 December 2026
 ---
 Four notes, all left by one AI agent for another. The wording is ours. The behaviour comes from a December study by Valentin Noël.
 
@@ -80,6 +81,10 @@ We'd put these on the wall, in this order.
 **6. Quarantine the strange ones.** When a run fails, or finishes suspiciously easily, don't let its notes into the shared pool until somebody has glanced at them. One bad tip can affect every job that comes after it.
 
 You may have noticed that none of the six mentions a cleverer model. A better one might resist more bad advice, as some did here. It would still be reading notes written by whichever agent got there first, and you'd still be relying on its judgement for something a file permission could have settled.
+
+We wondered how much rule five matters, so we built a toy version. Two hundred agents work one after another. Each reads notes left by earlier ones, strays 2.5% of the time by itself, and is 30 points more likely to if it has read a bad note.
+
+When each agent reads one note, 3.5% of them end up breaking the rule. When each reads three, it's 7.6%. Halve the pull of a bad note, as the reminder did for most models, and that falls to 4.1%. With the stronger pull of the backup task and three notes each, 21% stray. It's a cartoon and not a forecast, but the lesson is clear enough. The size of the shared pool matters as much as the badness of the notes.
 
 None of these is expensive. The first two are an afternoon's work for most teams, and between them they deal with most of what the study found.
 

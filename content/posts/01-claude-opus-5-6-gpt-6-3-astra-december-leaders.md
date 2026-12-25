@@ -12,6 +12,7 @@ source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/le
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the Arena Text board of 21 December and WebDev board of 22 December
 source: BenchLeader | https://www.benchleader.com/ | Release dates, output speed and its own index, read 22 December 2026
 source: Epoch AI benchmarks | https://epoch.ai/benchmarks | Capabilities Index leader and news item of 15 December
+source: Vectofly: our own result for this article | /our-studies#claude-opus-5-6-gpt-6-3-astra-december-leaders | Method and result; worked out from public figures on 25 December 2026
 ---
 Two advocates, one bench. We gave each December flagship the best case we could honestly make for it, then ruled. The evidence is what existed on the morning of 23 December, when one of the two models had been on sale for all of two days.
 
@@ -84,6 +85,8 @@ Opus 5.6 carries a provisional mark on our [leaderboard](/leaderboard) and has n
 We should explain why we lean on cost per task as much as we do. A buyer sees the rate card first, and on the rate card Astra looks twice as dear. The task figure says otherwise, but only at maximum effort and only for that set of jobs. We went through the arithmetic in [a separate piece](/research/token-price-is-not-task-cost). For this ruling, it's enough to say that neither side has shown its model to be cheaper for *you*.
 
 One warning to both sides about the word "best". It appeared in a great many headlines that week, usually without saying at what. On the evidence here, one model is best at building pages people like and the other is best at one very hard exam. If a supplier tells you theirs is simply the best, ask them to finish the sentence.
+
+*A note from the clerk, added 25 December.* Once Opus 5.6 had its other results, we retried the case five times on our own ranking, removing one board each time to see whether any single witness was carrying it. Astra kept first place in four of the five. Take away Arena's agent index and Opus 5.6 wins, 96.2 to 95.6. Take away the Intelligence Index, its best exam, and it falls three points behind. So the ruling stands, narrowly, and it leans on one board more than we'd like.
 
 ## Grounds for appeal
 

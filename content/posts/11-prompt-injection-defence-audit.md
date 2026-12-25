@@ -8,6 +8,7 @@ order: 11
 topic: agents-and-safety
 alt: An arrow slips through the gaps in three rings of walls
 source: What Do Evaluations of LLM Defenses Report? | https://arxiv.org/abs/2612.00254 | Read in part: main text and most tables
+source: Vectofly: our own result for this article | /our-studies#prompt-injection-defence-audit | Method and result; worked out from public figures on 25 December 2026
 ---
 If you're being sold protection for an AI system this week, take these six questions to the meeting. The research behind them follows, but the questions work without it.
 
@@ -55,6 +56,16 @@ That's prompt injection. When it's the user doing the talking-round, it's called
 The awkward part is that both kinds of text arrive through the same door. To a language model, your instruction and the stranger's sentence are just words, one after the other. A person can tell a letter from an order because they come from different people. The model has to work it out from the wording, and an attacker gets to choose the wording.
 
 An attacker also gets unlimited tries. You have to be right every time a message arrives.
+
+Here's what that does to the number on the brochure. We calculated the chance that at least one attack succeeds as the tries add up.
+
+| Filter stops | 10 tries | 50 tries | 100 tries | 500 tries |
+|---|---:|---:|---:|---:|
+| 90% | 65% | 99.5% | 100% | 100% |
+| 98% | 18% | 64% | 87% | 100% |
+| 99.9% | 1% | 5% | 10% | 39% |
+
+This treats every try as separate and equally good. A real attacker learns from each failure, so a clever one would do better than the table.
 
 ## Assume one gets through
 

@@ -11,6 +11,7 @@ alt: A stepped coastline with markers at each corner
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Scores and cost per task, read 23 December 2026
 source: LLM Leaders price table | https://llmleaders.win/ | Token prices, read 23 December 2026
 source: OpenRouter model catalogue | https://openrouter.ai/api/v1/models | Token prices, read 23 December 2026
+source: Vectofly: our own result for this article | /our-studies#best-value-ai-models | Method and result; worked out from public figures on 25 December 2026
 ---
 Start at the left of this chart, where the cheap models are, and walk right. Every time you reach a red triangle you've found a model that nothing cheaper can match. Economists would call the red line an efficient frontier. We think of it as a coast road with seven stops.
 
@@ -84,6 +85,12 @@ And Sonnet 5.6 fell off, by 37 cents. Neon reached the same score for that much 
 Look at the climb at the end. You can go from 47 to 54 for six cents a task. Going from 54 to 65 costs more than ten dollars.
 
 Read the table from the bottom up and it answers a different question. What would I give up by going one step back? From Opus 5.6 to Astra you lose four points and save three and a half dollars. From Astra to Neon you lose two points and save fifty cents. From Neon to Helium you lose four points and halve the bill. For any job that a mid-fifties model can handle, it's very hard to justify the climb.
+
+## Is the road really where we drew it?
+
+Scores have a little noise in them, so we shook the map. We nudged every model's Intelligence Index score at random, usually by less than a point, redrew the token-price road, and repeated that 10,000 times.
+
+Six of today's stops hardly moved: Muse Ember, MiniMax M4, Terra, Helium, Sonnet 5.6 and Opus 5.6 stayed on in at least 98% of the redraws. DeepSeek held on in 91%, and SubQ Savant, a newcomer since our December walk, in 76%. The interesting one is Gemini 4 Neon. It's off the road today, and it was on it in half of the redraws. If you'd like to use Neon, don't let one line on a chart put you off.
 
 ## Four places the road doesn't go
 

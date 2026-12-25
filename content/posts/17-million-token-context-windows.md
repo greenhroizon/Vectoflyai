@@ -14,6 +14,7 @@ source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/le
 source: OpenRouter model catalogue | https://openrouter.ai/api/v1/models | Context and output limits, read 23 December 2026
 source: Knowing Where Is Not Enough (InSite-Bench) | https://arxiv.org/abs/2612.02456 | Read in full
 source: Shorter Sequences, Faster Models | https://arxiv.org/abs/2612.02368 | We worked from a published summary of this paper
+source: Vectofly: our own result for this article | /our-studies#million-token-context-windows | Method and result; worked out from public figures on 25 December 2026
 ---
 The story of the million-token window, in eight numbers.
 
@@ -32,6 +33,8 @@ A token is a word or a piece of one, and the exchange rate isn't the same for ev
 What twenty questions about the same stack of documents could cost on Claude Opus 5.6. One request that fills the window is $4 before the model has written a word, and each follow-up normally sends the whole lot back again.
 
 {{bars Input cost of one million-token request | $ | Claude Haiku 5.5=0.10, DeepSeek V4.1 Flash 1214=0.15, MiniMax M4=0.80, Gemini Helium=1.50, Claude Sonnet 5.6=2, Claude Opus 5.6=4, GPT-6.3 Astra=8}}
+
+We ran the same sum for every model we track with a million-token window and a published price: 900,000 tokens of documents, twenty questions, short answers, no caching. There are 31 of them. Seven would charge under $5 for the whole conversation, the cheapest being Muse Ember 1.1 at $1.26. Nine would charge more than $50. The middle of the list is $25. The dearest, Claude Fable 5, comes to $180, for exactly the same reading.
 
 Most providers offer a discount for text they've seen recently, called prompt caching. It has rules. The text usually has to be identical from the start, and the discount expires after a while. If you're planning something that leans on long documents, those rules will shape your costs more than the choice of model.
 

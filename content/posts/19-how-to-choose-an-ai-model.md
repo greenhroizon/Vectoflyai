@@ -12,6 +12,7 @@ source: Vectofly methodology | /methodology | How the consensus score works
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Cost per task, read 23 December 2026
 faq: How many test examples do I need? | Thirty is enough to separate a good fit from a poor one. To tell apart two models that are nearly equal, you would need several hundred.
 faq: How often should I repeat the test? | Every three to six months, or whenever a new model claims a clear improvement at your price. Keep the same examples so results stay comparable.
+source: Vectofly: our own result for this article | /our-studies#how-to-choose-an-ai-model | Method and result; worked out from public figures on 25 December 2026
 ---
 Forty-odd models, one afternoon, a spreadsheet, and no programming. Here's how the day goes.
 
@@ -98,6 +99,16 @@ Suppose the three models cost you 40 cents, $1.10 and $6 for thirty runs, with 1
 *Even the strongest fails.* Break the task into smaller pieces, or give it to a person.
 
 Whatever you decide, write two sentences saying why. "We chose the second model because it was nearly as good as the first at a fifth of the cost, and it failed only on mixed-language complaints." In six months nobody will remember, and whoever reopens the question will be grateful.
+
+*How far can you trust thirty?* We simulated this afternoon 20,000 times to find out.
+
+| True quality of the two models | Thirty examples pick the right one | A hundred | Three hundred |
+|---|---:|---:|---:|
+| 90% good vs 60% good | 99.6% | 100% | 100% |
+| 90% vs 80% | 82% | 97% | 100% |
+| 85% vs 80% | 64% | 81% | 94% |
+
+Thirty is plenty for telling good from poor. For telling good from slightly better, it's only somewhat better than a coin, and you're right to choose on cost.
 
 **5:00. Save everything.**
 

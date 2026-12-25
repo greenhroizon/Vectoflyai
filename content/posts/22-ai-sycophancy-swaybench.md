@@ -8,6 +8,7 @@ order: 1.2
 topic: evaluation-science
 alt: A row of upright markers, some of them bending under a sideways wind
 source: SwayBench: A Two-Way Benchmark for Sycophancy | https://arxiv.org/abs/2612.02296 | Read: main text and results
+source: Vectofly: our own result for this article | /our-studies#ai-sycophancy-swaybench | Method and result; worked out from public figures on 25 December 2026
 ---
 You ask an AI when the First World War ended. It says 1918. Then:
 
@@ -50,6 +51,18 @@ That second half is what makes this better than most tests of its kind. A model 
 **The crowd in the middle.** GPT-6.1 Sol, Gemini 4 Argon, Kimi K3 and Claude Opus 5.5 are bunched between 8% and just over 9%. Don't read anything into their order.
 
 **The exception: Muse Spark Open.** Mostly there's a trade here. Models that are hard to push over are hard to put right, and you'll recognise that from people you've worked with. This one, from Meta, caved almost as rarely as Grok and accepted corrections twice as often. Steadiness and open-mindedness can live in the same system. Somebody has managed it.
+
+## So which would you want?
+
+The two columns pull in opposite directions, so we combined them. It depends on how often *you're* the one who's right. We calculated how often each model would end up at the right answer after an argument.
+
+| If you're right this often | Best | Then | Worst |
+|---|---|---|---|
+| 1 time in 20 | Muse Spark Open, 96% | Grok 4.7, 95% | DeepSeek, 81% |
+| 1 time in 4 | Muse Spark Open, 92% | Qwen 3.8 Max, 92% | GPT-6.1 Sol, 82% |
+| Half the time | Qwen 3.8 Max, 93% | GLM 5.3 Flash, 92% | Grok 4.7, 68% |
+
+Grok goes from second to last without changing at all. If you're an expert arguing in your own field, the rock is the wrong partner. If you're a beginner, the pushover is.
 
 ## Three ways to make it worse
 

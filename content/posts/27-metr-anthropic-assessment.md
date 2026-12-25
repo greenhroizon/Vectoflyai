@@ -9,6 +9,7 @@ alt: A wall of twenty gates with arrows passing through most of them
 source: METR: Independent assessment of Anthropic's agent control and monitoring systems | https://metr.org/blog/2026-12-22-anthropic-control-assessment/ | Read in part: the first third of a very long report
 source: METR: Assessment of plausible worst-case misalignment in Anthropic models | https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/ | Read in part: opening sections and key figures
 source: TrustTheBench summary of both reports | https://www.trustthebench.com/news/metr-anthropic-agent-control-assessment | Used for fixes, redactions and the timing of publication
+source: Vectofly: our own result for this article | /our-studies#metr-anthropic-assessment | Method and result; worked out from public figures on 25 December 2026
 ---
 On 22 December METR, a nonprofit that evaluates advanced AI, published two long reports about Anthropic, the company behind Claude. Its researchers had been embedded there from the autumn until 11 December. The results made headlines, and several of the headlines were wrong. So we've gone through the claims you may have seen and set each beside what the reports say.
 
@@ -27,6 +28,8 @@ METR wrote realistic records of an agent misbehaving and fed them into the live 
 Some 85% got past the automatic blocks, seventeen ended up in front of a person, and none was flagged for investigation. So the researchers tried being clumsy. In a second round of 781 deliberately sloppier attempts, 55% still got through. Staff flagged five, all of which the software had already stopped.
 
 There was a delay as well. The part that reviews actions afterwards took about 19 hours to raise an alert in the typical case.
+
+How much is 19 hours? We used the average task times on our [leaderboard](/leaderboard) to get a feel for it. In that time one copy of Claude Opus 5.6 would finish about 43 of the Artificial Analysis tasks, and Gemini Helium about 95. That's one agent, working alone. A company runs a great many.
 
 What the headline leaves out: the attackers were skilled humans who knew how the monitoring worked and could practise against copies of it. The attacks were records inserted into the system, and no rogue agent was ever started. And repairs were going on throughout. One fix cut the success of a particular attack from 93% to zero overnight, and it took the researchers about ten rounds of adjustment to get most of it back. By early December, METR understood that fixes were in place for many of the problems and that none had been completely closed.
 

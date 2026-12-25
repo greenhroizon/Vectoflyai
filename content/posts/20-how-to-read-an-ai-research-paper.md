@@ -13,6 +13,7 @@ source: What Do Evaluations of LLM Defenses Report? | https://arxiv.org/abs/2612
 source: When Budget Forcing Fails | https://arxiv.org/abs/2612.02436 | Read in full; used as the worked example
 source: METR: Q4 2026 capability update | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ | Main text read; used as an example
 source: Image Robustness Does Not Imply Video Robustness | https://arxiv.org/abs/2612.02350 | We worked from a published summary of this paper
+source: Vectofly: our own result for this article | /our-studies#how-to-read-an-ai-research-paper | Method and result; worked out from public figures on 25 December 2026
 ---
 Let's read one together. The paper is *When Budget Forcing Fails*, by Luis Leal, from December. You don't need the maths. Set a timer for twenty minutes.
 
@@ -92,5 +93,7 @@ It won't travel as far as the original headline did. You won't have to take it b
 As a first pass, yes. We do. Just know that a summary tends to keep the finding and lose the conditions. "Slower in 33 of 37 cases" is an accurate line about [another paper we covered](/research/speculative-decoding-mixture-of-experts). What a summary may not tell you is that those were 37 prompts on one laptop and not 37 different machines.
 
 Ranges go the same way. METR's estimate that a model can handle 40-hour tasks came with an interval [from 13 hours to 2,645](/research/metr-40-hour-time-horizon). If you repeat the first figure without the second, you're saying something the authors didn't.
+
+We ought to say how we do on our own advice. We went through the source lists of all 28 articles on this site and counted the research papers. There are 28 different ones. We read four in full and 17 in part, usually the main text and tables. For five we had only a summary, and two we'd seen no further than the title, which we say where we mention them. That isn't a perfect record. You can see which is which under every article, and you should trust the five accordingly.
 
 So use the summary to decide whether a paper deserves your twenty minutes. If you're going to repeat a number to anybody, find it in the original first and read the paragraph around it.

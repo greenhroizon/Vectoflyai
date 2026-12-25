@@ -11,6 +11,7 @@ source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the A
 source: Arena Text leaderboard | https://arena.ai/leaderboard/text | Vote total, from a copy dated 22 November 2026
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Read 23 December 2026
 source: SwayBench paper | https://arxiv.org/abs/2612.02296 | We worked from a published summary of this paper
+source: Vectofly: our own result for this article | /our-studies#what-arena-votes-measure | Method and result; worked out from public figures on 25 December 2026
 ---
 Six things people say about Arena. We've marked each one.
 
@@ -58,6 +59,18 @@ If you want to know which models are honest about the limits of their knowledge,
 Second and tenth place in that table are 27 points apart, which comes out at roughly 54 to 46. If you were shown answers from both all day, you'd struggle to say which was which. People have written excited posts about moves smaller than that.
 
 [GPT-6.3 Astra](/models/gpt-6-3-astra) is a partial exception. Its 24-point lead over second place is nearly as much as separates the next nine models. It's a modest edge in any one comparison, and a clear one.
+
+We worked out how many head-to-head votes you'd need to be reasonably sure that a gap is real.
+
+| Gap in points | Stronger side wins | Votes needed |
+|---:|---:|---:|
+| 100 | 64% | about 100 |
+| 50 | 57% | about 380 |
+| 24 | 53% | about 1,650 |
+| 10 | 51% | about 9,500 |
+| 5 | 51% | about 38,000 |
+
+Now look at our list of Arena Text scores. Of the ten gaps between neighbours, nine are under ten points. That's why the order in the middle keeps shuffling.
 
 A quick way to use this: if two models are within ten or fifteen points, call it a draw and choose on something else. If the gap is fifty, most people would notice it over an afternoon. At a hundred, you'd notice fairly quickly.
 
