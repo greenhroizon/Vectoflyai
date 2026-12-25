@@ -3,6 +3,7 @@ title: What Arena votes measure, and what they miss
 seo: What Arena (LMArena) Scores Really Measure
 description: Millions of blind votes make Arena hard to fake and easy to misread. We compare its top ten with an independent capability index.
 date: 2026-12-23
+updated: 2026-12-25
 order: 5
 topic: rankings
 alt: Two speech bubbles above rows of small votes, one side ahead
@@ -68,7 +69,7 @@ That solves much of the problem we've been describing. You may not know whether 
 
 It shows in the scores, which are spread much more widely. Astra leads with 1,939. [Claude Opus 5.5](/models/claude-opus-5-5) is second on 1,820. By the same arithmetic as before, a 119-point lead means winning about two contests in every three, which you'd certainly notice.
 
-The other surprise is [Kimi K3.2 Flash](/models/kimi-k3-2-flash) in fifth place with 1,776. It's listed as a model you can download and run yourself, and it's ahead of several expensive closed rivals, including Gemini 4 Neon and GPT-6 Astra. On the Intelligence Index it manages 43, far behind both. If you build web pages for a living, that's a clue you'd have missed by looking only at exam results.
+The other surprise is [Kimi K3.2 Flash](/models/kimi-k3-2-flash) in fifth place with 1,776. Moonshot has promised to publish the weights so that anyone can run it, and it's ahead of several expensive closed rivals, including Gemini 4 Neon and GPT-6 Astra. On the Intelligence Index it manages 43, far behind both. If you build web pages for a living, that's a clue you'd have missed by looking only at exam results.
 
 ## Who should use which
 

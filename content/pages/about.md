@@ -15,7 +15,7 @@ The name comes from vectors: a direction and a distance. That is how we think ab
 - A [profile for each major model](/models), with scores, prices and close rivals
 - Tools to [compare models](/compare) and [estimate API costs](/cost-calculator)
 - [Research articles](/research) on benchmarks, costs and AI safety, with sources
-- An [update log](/updates) that records each 3-day review
+- An [update log](/updates) that records each data update
 - A [guide to benchmarks](/benchmarks) and a [glossary](/glossary)
 
 ## What we do not do

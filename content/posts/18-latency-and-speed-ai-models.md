@@ -3,6 +3,8 @@ title: Fast at what? The three speeds of an AI model
 seo: Fastest AI Models: Latency, Throughput and Time per Task
 description: Time to first answer, writing speed and time to finish are three different things. We show which models lead on each and when it matters.
 date: 2026-12-23
+updated: 2026-12-25
+note: On 25 December we removed an example about Muse Glimmer 1.5. The source had listed 308 minutes per task, and a later reading showed 10.9, so the first figure was probably a glitch.
 order: 18
 topic: cost-and-speed
 alt: Three racing lanes with a different marker leading in each
@@ -56,7 +58,7 @@ These are average minutes to complete one of the tasks in the Artificial Analysi
 
 Now put this table beside the previous chart. GPT-6.3 Astra was the slowest writer of the eight. Yet it completes a task in 16.5 minutes, while Claude Opus 5.6, which writes more than twice as fast, takes 26. The likely explanation is that Astra gets there with fewer words. A slow talker who comes straight to the point can finish before a fast one who thinks out loud.
 
-It works in the other direction too, and there's an extreme example in the data. Meta's Muse Glimmer 1.5 took an average of 308 minutes per task. That's over five hours. Its token price is low, at thirty cents in and $1.20 out, and nothing on the price list hints at how long you'd be waiting. If you'd chosen it on cost for an overnight job with a few tasks run one after another, you'd have come in the next morning to find most of them unfinished.
+It works in the other direction too. Kimi K3.1 Pro took an average of 40.5 minutes per task and scored 43. GPT-6.1 Terra took 17.3 and scored 47, and its tokens cost less. Nothing on either price list hints at the difference. If you'd picked Kimi for an overnight job with a couple of dozen tasks run one after another, you'd have come in the next morning to find a good part of the list still waiting.
 
 ## Matching the number to the job
 

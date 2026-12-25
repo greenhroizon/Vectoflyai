@@ -3,14 +3,18 @@ title: How far behind are open-weight models? It depends on the ruler
 seo: Open-Weight vs Closed AI Models: The Gap in December 2026
 description: On one index, the best open-weight models trail by 22 points. On another, they match closed models from three to six months earlier.
 date: 2026-12-23
+updated: 2026-12-25
+note: Corrected on 25 December. We first described Kimi K3.2 Flash and MiniMax M4 as downloadable. Their makers have promised the weights, but we found no sign that either had been released. Only Kimi K3.1 Pro belongs in the comparison today.
 order: 16
 topic: rankings
 alt: Two climbing paths, the second following the first a few steps behind
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Scores and cost per task, read 23 December 2026
 source: LLM Leaders | https://llmleaders.win/ | Epoch index values and release months, read 23 December 2026
-source: CollectiveBrain AI leaderboard | https://collectivebrain.de/en/ai-leaderboard/ | Which models are listed as self-hostable, read 23 December 2026
+source: Kimi K3.1 Pro: specs, price and open weights | https://www.yottalabs.ai/post/kimi-k3-1-pro-specs-price-open-weights-benchmarks | Used for the weights release, size and licence
+source: MiniMax M4 is called open-weight | https://oneaiapikey.com/resources/blog/minimax-m4-open-weights-status | Used for the status of the MiniMax M4 weights
+source: Moonshot launches Kimi K3.2 Flash | https://opentools.ai/news/kimi-k3-2-flash-pricing-benchmarks-open-weights | Search summary only; used for the status of the weights
 source: Vi.ki AI leaderboards | https://ai.vi.ki/ai-leaderboards | Copy of the WebDev board of 22 December 2026
-faq: Which open-weight model is best? | Kimi K3.1 Pro, Kimi K3.2 Flash and MiniMax M4 tie at 43 on the Intelligence Index. Kimi K3.2 Flash has the best Arena WebDev result of the three we could confirm.
+faq: Which open-weight model is best? | Kimi K3.1 Pro, with 43 on the Intelligence Index, is the strongest model we track whose weights you can download today. MiniMax M4 and Kimi K3.2 Flash score about the same, but their weights had been promised and not released when we last checked.
 faq: Is running an open-weight model cheaper than using an API? | Only at steady, high volume. You pay for the hardware whether or not it is busy. For occasional use, an API that serves the same model is normally cheaper.
 ---
 "How far behind are the open models?" is a question we get to by one route or another every time a new one is released, and it has at least three honest answers. One says they're a long way back. One says a few months. The third says that for some jobs they aren't behind at all.
@@ -19,11 +23,13 @@ First, a word on terms. An open-weight model is one whose trained innards have b
 
 ## Measured in points
 
-{{bars Intelligence Index, best closed and best open-weight models | - | Claude Opus 5.6 (closed)=65, GPT-6.3 Astra (closed)=61, Gemini 4 Neon (closed)=59, Kimi K3.1 Pro (open)=43, Kimi K3.2 Flash (open)=43, MiniMax M4 (open)=43}}
+{{bars Intelligence Index, leading closed models and the best open-weight one | - | Claude Opus 5.6 (closed)=65, GPT-6.3 Astra (closed)=61, Gemini 4 Neon (closed)=59, Kimi K3.1 Pro (open)=43, Mistral 5 Flash (open)=37}}
 
-On the Intelligence Index, three models that we could confirm as downloadable are tied for the best result: [Kimi K3.1 Pro](/models/kimi-k3-1-pro), [Kimi K3.2 Flash](/models/kimi-k3-2-flash) and [MiniMax M4](/models/minimax-m4), all on 43. The best closed model has 65.
+On the Intelligence Index, the strongest model you can actually download is [Kimi K3.1 Pro](/models/kimi-k3-1-pro), with 43. The best closed model has 65.
 
-That's a big difference. To give it some scale, [GPT-6.1 Terra](/models/gpt-6-1-terra), which OpenAI sells as a budget option at a dollar in and five dollars out, scores 47. So by this measure the finest models you can own outright sit slightly below the cheap end of what you can rent.
+Two others will join it if their makers keep their word. [MiniMax M4](/models/minimax-m4) and [Kimi K3.2 Flash](/models/kimi-k3-2-flash) score about the same, and both have been announced as open-weight. At the time of writing you can use them through their makers but, as far as we can find, you can't download either. We'd wait for the files before building a plan around them.
+
+That's a big difference. To give it some scale, [GPT-6.1 Terra](/models/gpt-6-1-terra), which OpenAI sells as a budget option at a dollar in and five dollars out, scores 47. So by this measure the finest model you can own outright sits slightly below the cheap end of what you can rent.
 
 If you stopped here you'd conclude that choosing open weights means accepting second-rate results. Plenty of people do stop here.
 
@@ -39,7 +45,7 @@ Epoch AI's index lets us ask the question another way. Instead of asking how man
 | GPT-5.6 Sol | Closed | July 2026 | 163 |
 | Claude Fable 5 | Closed | June 2026 | 164 |
 
-Kimi K3.1 Pro came out in October with a score of 161. Claude Opus 4.8 had 160 in May. GPT-5.6 Terra had 161 in July. So the open model arrived somewhere between three and six months after closed ones reached the same level.
+Kimi K3.1 Pro came out in October, with the weights following in early November, and has a score of 161. Claude Opus 4.8 had 160 in May. GPT-5.6 Terra had 161 in July. So the open model arrived somewhere between three and six months after closed ones reached the same level.
 
 Put like that, the picture changes. If you were happy with what a leading closed model could do for you last summer, and a great many businesses were, you can now have something comparable on your own hardware.
 
@@ -51,7 +57,7 @@ One caution about the months: we're reading them off a single index with a few m
 
 Averages can hide a specialist. Arena's WebDev board asks two models to build the same small web app and has people choose the one they prefer. On the board dated 22 December, Kimi K3.2 Flash was in fifth place with 1,776. Below it were GPT-6 Astra, Gemini 4 Neon and Gemini 4 Carbon, all of them closed, and all of them well ahead of it on the Intelligence Index.
 
-If you spend your days building web pages, then, the penalty for choosing open weights might be close to zero.
+If its weights are published as promised, people who spend their days building web pages may find that the penalty for choosing open weights is close to zero.
 
 This is the measurement that ought to carry the most weight in a real decision. Nobody needs a model that's good at everything. You need one that's good enough at what you do, and you can only find that out by trying it on what you do.
 
@@ -61,8 +67,8 @@ Many people assume that open models are the economical choice. On the figures we
 
 | Model | Cost per task | Minutes per task | Index score |
 |---|---:|---:|---:|
-| Kimi K3.2 Flash | $1.54 | not listed | 43 |
-| MiniMax M4 | $1.91 | 32.0 | 43 |
+| Kimi K3.2 Flash (weights promised) | $1.54 | not listed | 43 |
+| MiniMax M4 (weights promised) | $1.91 | 32.0 | 43 |
 | Kimi K3.1 Pro | $4.59 | 40.5 | 43 |
 | GPT-6.1 Terra (closed) | $1.08 | 17.3 | 47 |
 | GPT-6.2 Sol (closed) | $1.14 | 11.5 | 54 |
@@ -89,7 +95,7 @@ And you're not tied to a single seller. If one hosting company puts its prices u
 
 Read the licence, all of it. "Open weights" describes how the file is distributed and says nothing about what you're allowed to do with it. Some licences restrict commercial use, some set limits on the number of users, and some rule out particular industries. Where our tables say "Check licence", it means we haven't confirmed the terms, and you should before building on it.
 
-Then be realistic about size. The models at the top of the open rankings are very large. They won't run on a laptop, and running them well takes serious machines and somebody who knows how to look after them. Smaller open models are much easier to live with, and they'll score well below the figures quoted here. When someone tells you that open models have caught up, ask which one they mean and what it's running on.
+Then be realistic about size. The models at the top of the open rankings are very large. Kimi K3.1 Pro has 2.8 trillion parameters and takes up about 1.56 terabytes. It won't run on a laptop, and running it well takes serious machines and somebody who knows how to look after it. Smaller open models are much easier to live with, and they'll score well below the figures quoted here. When someone tells you that open models have caught up, ask which one they mean and what it's running on.
 
 ## What we'd advise
 

@@ -3,7 +3,9 @@ title: Opus 5.6 or GPT-6.3 Astra? What December's results really show
 seo: Claude Opus 5.6 vs GPT-6.3 Astra: December 2026 Results
 description: Two flagship models arrived ten days apart and split the leaderboards. Here is what each one has proved so far, and what is still missing.
 date: 2026-12-23
-order: 1
+updated: 2026-12-25
+note: The missing results have started to arrive. This article describes the position on 23 December. For the new Epoch, WebDev and agent scores, read [Four days of Opus 5.6](/research/claude-opus-5-6-first-independent-results).
+order: 1.05
 topic: rankings
 alt: Two peaks of different heights on a chart, one with a single marker and one with several
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Scores, cost, time and latency, read 23 December 2026

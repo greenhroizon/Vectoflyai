@@ -8,9 +8,21 @@
   });
   $$('.stamp').forEach(function (e) {
     var days = Math.floor((Date.now() - Date.parse(e.dataset.due)) / 864e5);
-    if (days >= 1) e.querySelector('.next').textContent = 'The next update is overdue and still being checked.';
-    else if (days === 0) e.querySelector('.next').textContent = 'The next one is due today.';
+    if (days >= 1) e.querySelector('.next').textContent = 'The next update is running late and is still being checked.';
+    else if (days === 0) e.querySelector('.next').textContent = 'The next one is expected today.';
   });
+  // New data notice: shown once per update, after the reader has had a moment with the page
+  var nt = $('#notice');
+  if (nt) {
+    var seen = null; try { seen = localStorage.getItem('seen-update'); } catch (e) {}
+    if (seen !== nt.dataset.id) {
+      setTimeout(function () { nt.hidden = false; }, 4000);
+      var shut = function () { nt.hidden = true; try { localStorage.setItem('seen-update', nt.dataset.id); } catch (e) {} };
+      $('.nclose').addEventListener('click', shut);
+      $$('a', nt).forEach(function (a) { a.addEventListener('click', shut); });
+      d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !nt.hidden) shut(); });
+    }
+  }
   var key = function (s) { return String(s).toLowerCase().replace(/[^a-z0-9]/g, ''); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var usd = function (v) { return v == null ? '–' : '$' + (v < 1 ? String(+v.toFixed(3)).replace(/^0\.(\d)$/, (_, d) => '0.' + d + '0') : v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 })); };

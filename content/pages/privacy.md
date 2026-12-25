@@ -15,7 +15,7 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 - **Technical data.** Our hosting provider, Vercel, processes your IP address, browser type, the page requested and the time of the request, so that it can deliver pages and protect the service.
 - **Email.** If you write to us, we receive your address and whatever you include in the message.
 - **Tool inputs.** Figures you enter in the cost calculator stay in your browser. Models you choose on the compare page appear in the page address, so they can be included in ordinary server logs.
-- **Display preference.** If you switch between light and dark themes, your choice is saved in your browser.
+- **Display preference.** If you switch between light and dark themes, your choice is saved in your browser. The same is true when you close the notice about new data.
 - **Advertising data.** We use Google AdSense. Google and its partners may collect information through cookies and similar technologies, as described below.
 - **Analytics data.** If we use analytics, Google Analytics may collect information about visits in the same way.
 

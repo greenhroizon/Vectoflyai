@@ -1,7 +1,7 @@
 {
- "siteDescription": "Compare 40 AI models by independent benchmark scores, API price and real cost per task. Clear rankings, sourced research and free tools from Vectofly.",
+ "siteDescription": "Compare 41 AI models by independent benchmark scores, API price and real cost per task. Clear rankings, sourced research and free tools from Vectofly.",
  "researchDescription": "Original analysis of AI model rankings, prices and recent research papers, with every number traced to its source.",
- "heroAnswer": "**[GPT-6.3 Astra](/models/gpt-6-3-astra) ranks first** across the boards we follow. **[Claude Opus 5.6](/models/claude-opus-5-6)**, released on 21 December, has the highest Intelligence Index score at 65 but only one result so far. For value, look at [Gemini Helium](/models/gemini-helium) and [GPT-6.2 Sol](/models/gpt-6-2-sol).",
+ "heroAnswer": "**[GPT-6.3 Astra](/models/gpt-6-3-astra) ranks first**, with **[Claude Opus 5.6](/models/claude-opus-5-6) less than a point behind** after its first results from Epoch AI and Arena. Opus 5.6 has the highest Intelligence Index score, at 65. For value, look at [Gemini Helium](/models/gemini-helium), [GPT-6.2 Sol](/models/gpt-6-2-sol) and [Claude Sonnet 5.6](/models/claude-sonnet-5-6).",
  "topics": [
   {
    "slug": "rankings",
@@ -53,19 +53,19 @@
  },
  "picks": [
   {
-   "need": "Highest score, whatever the cost",
+   "need": "Hard analysis and long documents",
    "slug": "claude-opus-5-6",
-   "why": "65 on the Intelligence Index, three points clear of the next model. The result is new, so confirm it on your own tasks."
+   "why": "65 on the Intelligence Index, three points clear of the next model, and level with GPT-6.3 Astra on Epoch's index at half the token price."
   },
   {
    "need": "Building websites and apps",
    "slug": "gpt-6-3-astra",
-   "why": "1,939 on Arena WebDev, 119 points above second place. No other board has a gap that large at the top."
+   "why": "1,938 on Arena WebDev, 85 points above second place. No other board has a gap that large at the top."
   },
   {
    "need": "Long jobs with tools",
    "slug": "claude-fable-5-2",
-   "why": "First on Arena's agent index at 1,433. Budget carefully: it also had the highest cost per task we track, at $32.63."
+   "why": "First on Arena's agent index at 1,448. Budget carefully: it also has the highest cost per task we track, at $32.67."
   },
   {
    "need": "Strong results on a budget",
@@ -75,17 +75,17 @@
   {
    "need": "Quick answers at high quality",
    "slug": "gemini-helium",
-   "why": "55 on the Intelligence Index with a first answer in about 26 seconds, the fastest of any model scoring above 50."
+   "why": "55 on the Intelligence Index with a first answer in about 28 seconds, the quickest of any model scoring above 50."
   },
   {
    "need": "Running a model yourself",
-   "slug": "minimax-m4",
-   "why": "43 on the Intelligence Index with downloadable weights, level with [Kimi K3.1 Pro](/models/kimi-k3-1-pro) and cheaper per task through an API."
+   "slug": "kimi-k3-1-pro",
+   "why": "43 on the Intelligence Index, the best of any model we track whose weights you can download today. It needs serious hardware. [Mistral 5 Flash](/models/mistral-5-flash) is a smaller step."
   }
  ],
  "newest": [
   {
-   "name": "GPT-6.2 Cyber",
+   "name": "GPT-6.2 Cyber (limited access)",
    "date": "2026-12-21",
    "in": 40,
    "out": 200,
@@ -106,17 +106,24 @@
    "ctx": 1000000
   },
   {
-   "name": "Muse Glimmer 1.5",
-   "date": "2026-12-18",
-   "in": 0.3,
-   "out": 1.2,
-   "ctx": 1048576
-  },
-  {
    "name": "Gemini Helium",
    "date": "2026-12-18",
    "in": 1.5,
    "out": 7.5,
+   "ctx": 1048576
+  },
+  {
+   "name": "INTELLECT-4",
+   "date": "2026-12-18",
+   "in": 0.1,
+   "out": 0.4,
+   "ctx": 1050000
+  },
+  {
+   "name": "Muse Glimmer 1.5",
+   "date": "2026-12-18",
+   "in": 0.3,
+   "out": 1.2,
    "ctx": 1048576
   },
   {
@@ -152,7 +159,7 @@
   {
    "h": "What a model really costs",
    "p": [
-    "Token prices are easy to compare and easy to misread. Claude Sonnet 5.6 and GPT-6.2 Sol both list at $2 in and $10 out per million tokens. In the same test, one cost $7.89 per task and the other $1.14, because they used very different amounts of text to get there.",
+    "Token prices are easy to compare and easy to misread. Claude Sonnet 5.6 and GPT-6.2 Sol both list at $2 in and $10 out per million tokens. In the same test, one cost $7.96 per task and the other $1.14, because they used very different amounts of text to get there.",
     "We list cost per task next to token price wherever an independent lab has measured it. The [cost calculator](/cost-calculator) turns both into a monthly estimate."
    ]
   },
@@ -167,11 +174,11 @@
  "homeFaq": [
   [
    "What is the best AI model right now?",
-   "On the evidence we had on 23 December 2026, GPT-6.3 Astra ranks first across several boards, while Claude Opus 5.6 holds the highest single score on the Artificial Analysis Intelligence Index. The best one for you depends on the task, your budget and how long you can wait."
+   "On the evidence we had on 25 December 2026, GPT-6.3 Astra ranks first across our five boards, with Claude Opus 5.6 less than a point behind. Opus 5.6 has the highest single score on the Artificial Analysis Intelligence Index. The best one for you depends on the task, your budget and how long you can wait."
   ],
   [
    "What is the best AI model for coding?",
-   "GPT-6.3 Astra leads Arena WebDev, where people compare web apps built by two models. Claude Opus 5.5 and Claude Fable 5.2 come next. For work inside an existing codebase, run a short test on your own repository before you decide."
+   "GPT-6.3 Astra leads Arena WebDev, where people compare web apps built by two models. Claude Opus 5.6 is second and Claude Opus 5.5 third. For work inside an existing codebase, run a short test on your own repository before you decide."
   ],
   [
    "Which AI model is the best value?",
@@ -179,15 +186,31 @@
   ],
   [
    "What is the best open-weight AI model?",
-   "Among models listed with downloadable weights, Kimi K3.1 Pro, Kimi K3.2 Flash and MiniMax M4 share the top Intelligence Index score of 43. Kimi K3.2 Flash also ranks fifth on Arena WebDev."
+   "Kimi K3.1 Pro, with 43 on the Intelligence Index, is the strongest model we track whose weights you can download today. MiniMax M4 and Kimi K3.2 Flash score about the same, but their weights had been promised and not released when we last checked."
   ],
   [
    "How often is Vectofly updated?",
-   "We review the rankings every 3 days. That time goes on collecting new results, checking them against the original source and comparing the models. The [update log](/updates) shows the last update. Prices refresh more often."
+   "We can update the data at any time. Each update needs 3 to 5 days at most, because we collect new results, check them against their sources and compare the models before any rank changes. The [update log](/updates) shows every update. Prices refresh more often."
   ],
   [
    "Does Vectofly test the models itself?",
    "No. We collect and explain results published by independent organisations, and we link to every source. That keeps us out of the business of grading our own tests."
+  ],
+  [
+   "Which AI model hallucinates the least?",
+   "On the AA-Omniscience test, Google's Gemini 4 models give the fewest wrong answers, because they are more willing to say they don't know. Claude Opus 5.6 has the best balance of knowledge and honesty. [See the figures](/research/ai-hallucination-knowledge-vs-honesty)."
+  ],
+  [
+   "Is GPT-6.3 Astra better than Claude Opus 5.6?",
+   "They are very close. Astra leads for web apps and in public voting. Opus 5.6 leads on the Intelligence Index and costs half as much per token. They tie on Epoch's index."
+  ],
+  [
+   "What is the cheapest good AI model?",
+   "GPT-6.1 Terra and GPT-6.2 Sol both finish a test task for just over a dollar, with scores of 47 and 54. For simple work, Muse Ember 1.1 scores 37 for about nine cents."
+  ],
+  [
+   "Why does a model's rank change if its scores stay the same?",
+   "Our score counts wins against other models. When a strong new model is added, everyone it beats loses a little ground."
   ]
  ],
  "calcFaq": [
@@ -226,7 +249,7 @@
     ],
     [
      "How often are the rankings updated?",
-     "Every 3 days. We use that time to collect new results, check them against their sources and compare the models before any rank changes. The [update log](/updates) shows each update."
+     "We can update the data at any time. Each update needs 3 to 5 days at most, because we collect new results, check them against their sources and compare the models before any rank changes. The [update log](/updates) shows every update. Prices refresh more often."
     ]
    ]
   },
@@ -286,19 +309,133 @@
    ]
   }
  ],
- "cycleIntro": "A new score can be wrong, incomplete or measured in an unusual way. We take the time to check before a rank changes.",
+ "cycleIntro": "We can publish new data at any time. Each update needs 3 to 5 days at most, because a new score can be wrong, incomplete or measured in an unusual way, and we check before a rank changes.",
  "cycle": [
   {
-   "day": "Day 1: collect",
+   "day": "Collect",
    "text": "Our tools and team gather new results from the boards we follow, along with new model releases and version changes."
   },
   {
-   "day": "Day 2: check",
+   "day": "Check",
    "text": "We compare each number with its original source, look for changed test versions and set aside anything we cannot confirm."
   },
   {
-   "day": "Day 3: compare and publish",
+   "day": "Analyse and publish",
    "text": "We work out how each model does against its rivals, update the ranks and write down what changed."
   }
+ ],
+ "moversIntro": "Compared with our 23 December rankings. Most of the change comes from new results for Claude Opus 5.6, Claude Sonnet 5.6 and Gemini Helium. A model can slip without getting worse when stronger rivals are added.",
+ "movers": {
+  "claude-opus-5-6": "Scored 175 on Epoch's index, 1,853 on Arena WebDev and 1,367 on the agent index.",
+  "claude-fable-5-2": "Still first for agents, but Opus 5.6 now ranks above it overall.",
+  "claude-sonnet-5-6": "Scored 169 on Epoch's index and 1,344 for agents, at $2 in and $10 out.",
+  "gemini-4-neon": "Its scores held steady. Two new Claude models moved in ahead of it.",
+  "gpt-6-2-sol": "A new WebDev score of 1,755 put it up against tougher rivals.",
+  "gemini-helium": "New results on three more boards. Its agent score of 1,283 pulled its average down.",
+  "kimi-k3-2-flash": "Rose to 1,780 on WebDev, but its first agent score was lower.",
+  "minimax-m4": "Ranked for the first time, with new WebDev and agent scores.",
+  "muse-wonder-full": "New to our list, with results from two boards."
+ },
+ "state": [
+  {
+   "h": "The state of AI models this week",
+   "p": [
+    "Two companies are sharing the top of the table this Christmas. OpenAI's GPT-6.3 Astra, released on 11 December, still leads both of Arena's main public voting boards. Anthropic's Claude Opus 5.6, released ten days later, leads the Intelligence Index and has just tied Astra on Epoch AI's index. On our consensus score there is less than a point between them. [We go through the new results here](/research/claude-opus-5-6-first-independent-results).",
+    "Behind them, the more interesting contest is on price. Claude Sonnet 5.6, Gemini 4 Neon and Gemini Helium all score between 55 and 59 on the Intelligence Index, and all charge less per token than either flagship. Claude Opus 5.5, a flagship launched in September at $4 per million input tokens, scores 55. Helium matches it for $1.50.",
+    "Below that, the bargain end keeps improving. DeepSeek's December update scores 40 for about two cents per million input tokens. It would not be our choice for a hard problem, but a great deal of everyday work is not a hard problem."
+   ]
+  },
+  {
+   "h": "What to watch next",
+   "p": [
+    "Claude Opus 5.6 has not yet appeared on Arena Text, the board that shows whether people enjoy a model's answers. That is the one result missing from our comparison at the top.",
+    "Two makers have promised to release the weights of strong models: MiniMax for M4, and Moonshot for Kimi K3.2 Flash. If they do, there will be more good options for teams that want to run a model themselves. Until the files appear, we list both as promised and no more.",
+    "Safety testing is becoming news in its own right. The evaluation group METR has published a detailed account of the weaknesses it found in Anthropic's internal monitoring. We explain [what it found and what it didn't](/research/metr-anthropic-assessment)."
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "lab": "OpenAI",
+   "text": "Leads our table with Astra and offers the best value in the middle with Sol, which is unusually sparing with tokens. Terra is the cheapest way we have found to pass 45 on the Intelligence Index."
+  },
+  {
+   "lab": "Anthropic",
+   "text": "Three of the top four places. Opus 5.6 is the strongest on exams, Fable 5.2 the strongest agent, and Sonnet 5.6 the one to try first if you are watching the budget."
+  },
+  {
+   "lab": "Google",
+   "text": "The most consistent range. Neon is near the top on all five boards, and Helium gives quick answers at a low price. Its models are also the least likely to bluff when they don't know."
+  },
+  {
+   "lab": "Meta",
+   "text": "Popular with Arena's voters and very cheap at the small end. Muse Ember 1.1 finishes tasks for about nine cents each, and Muse Glimmer 1.5 has open weights."
+  },
+  {
+   "lab": "Moonshot AI",
+   "text": "Makes the strongest model you can download today, Kimi K3.1 Pro. Kimi K3.2 Flash is fifth for web apps, with its weights promised but not yet released when we checked."
+  },
+  {
+   "lab": "MiniMax",
+   "text": "M4 is a capable, low-priced model for general work. Its maker calls it open-weight, though we could not find the files."
+  },
+  {
+   "lab": "DeepSeek",
+   "text": "The lowest token prices we track. The December build gained nine points on the October one while getting cheaper."
+  },
+  {
+   "lab": "Mistral AI",
+   "text": "Small, fast and open. Flash and Nano are good candidates for simple jobs at high volume, and both can be run on your own servers."
+  }
+ ],
+ "pairs": [
+  [
+   "claude-opus-5-6",
+   "gpt-6-3-astra"
+  ],
+  [
+   "claude-sonnet-5-6",
+   "gemini-4-neon"
+  ],
+  [
+   "gpt-6-2-sol",
+   "gemini-helium"
+  ],
+  [
+   "claude-opus-5-6",
+   "claude-opus-5-5"
+  ],
+  [
+   "claude-opus-5-6",
+   "claude-fable-5-2"
+  ],
+  [
+   "gemini-4-neon",
+   "gemini-4-carbon"
+  ],
+  [
+   "kimi-k3-1-pro",
+   "minimax-m4"
+  ],
+  [
+   "deepseek-v4-1-flash-1214",
+   "muse-ember-1-1"
+  ],
+  [
+   "claude-sonnet-5-6",
+   "gpt-6-2-sol"
+  ],
+  [
+   "gpt-6-3-astra",
+   "gemini-4-neon"
+  ],
+  [
+   "mistral-5-flash",
+   "deepseek-v4-1-flash-1214"
+  ],
+  [
+   "claude-haiku-5-5",
+   "gpt-6-1-terra"
+  ]
  ]
 }

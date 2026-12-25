@@ -9,6 +9,7 @@ const raw = JSON.parse(fs.readFileSync('data/models.json', 'utf8'));
 const extra = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
 const models = rank(raw);
 for (const m of models) m.page = !!m.note;
+const before = Object.fromEntries(rank(JSON.parse(fs.readFileSync('data/previous.json', 'utf8'))).map((m) => [m.slug, m]));
 const codes = {
   bars,
   frontier: () => `<figure class="wide">${frontier(models, { id: 'ar' })}<figcaption>Each triangle is a model. The shaded coast is the best score available at each price.</figcaption></figure>`,
@@ -23,7 +24,7 @@ for (const p of posts) { p.minutes = Math.max(2, Math.round(p.words / 220)); p.t
 const pages = read('content/pages');
 const updates = JSON.parse(fs.readFileSync('data/updates.json', 'utf8'));
 if (updates[0].date !== cfg.dataDate) console.warn(`Note: dataDate is ${cfg.dataDate} but the newest entry in data/updates.json is ${updates[0].date}.`);
-const ctx = { updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
+const ctx = { before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
 
 fs.rmSync('dist', { recursive: true, force: true }); fs.cpSync('static', 'dist', { recursive: true });
 const urls = [];

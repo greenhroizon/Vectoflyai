@@ -25,17 +25,18 @@ Needs Node 20 or newer. Run `npm run dev`, then open http://localhost:3000
 4. **Consent message:** in AdSense, open **Privacy & messaging** and publish the European regulations message. Google requires it for personalised ads in the EEA, UK and Switzerland.
 5. **Analytics (optional):** add your ID to `googleAnalyticsId`. For European visitors, set up consent for analytics cookies too.
 
-## Update the rankings (every 3 days)
+## Update the rankings (any time, within 3 to 5 days)
 
-The site tells visitors that the rankings are reviewed every 3 days, so keep to that schedule:
+The site tells visitors that data can be updated at any time and that each update takes 3 to 5 days at most. Keep to that:
 
-1. **Scores:** edit `data/models.json`. Each model is one block. `aa` is the Artificial Analysis index, `eci` is Epoch, and `text`, `web` and `agent` are Arena boards. Use `null` for a missing number. A model gets its own page when it has a `note`.
-2. **Date:** change `dataDate` in `site.config.json`.
-3. **Update log:** add an entry at the top of `data/updates.json` that says what changed. If nothing moved, say so.
-4. **Home page:** edit `data/site.json` if the answer, picks or FAQs need to change.
-5. Redeploy. Ranks, charts, model pages, the next due date and the sitemap are recalculated.
+1. **Keep the old scores:** copy `data/models.json` over `data/previous.json`. The home page uses it to show what moved.
+2. **Scores:** edit `data/models.json`. Each model is one block. `aa` is the Artificial Analysis index, `eci` is Epoch, and `text`, `web` and `agent` are Arena boards. Use `null` for a missing number. A model gets its own page when it has a `note`.
+3. **Date:** change `dataDate` in `site.config.json`.
+4. **Update log:** add an entry at the top of `data/updates.json` that says what changed. If nothing moved, say so. The `highlights` lines appear in the "New data published" notice, which each visitor sees once per update.
+5. **Home page:** edit `data/site.json` if the answer, picks or FAQs need to change.
+6. Redeploy. Ranks, charts, model pages, the expected date and the sitemap are recalculated.
 
-If a review is missed, the mark changes by itself to say that the update is overdue. To use a different schedule, change `updateEveryDays` and the text under `cycle` in `data/site.json`.
+If a review is missed, the mark changes by itself to say that the update is overdue. To use a different schedule, change `updateDays` and the text under `cycle` in `data/site.json`.
 
 Prices and the "Newly released models" list refresh by themselves through `/api/live`.
 

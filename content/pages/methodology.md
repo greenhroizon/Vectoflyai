@@ -24,7 +24,7 @@ Each one is described in [Benchmarks explained](/benchmarks).
 
 ## Why we do not average the scores
 
-The Intelligence Index runs from roughly 15 to 65 for current models. Arena WebDev runs from about 1,700 to 1,940. Any formula that adds those together needs a conversion rate, and the choice of rate quietly decides the winner.
+The Intelligence Index runs from roughly 15 to 65 for current models. Arena WebDev runs from about 1,600 to 1,940. Any formula that adds those together needs a conversion rate, and the choice of rate quietly decides the winner.
 
 Counting wins avoids that problem. We only ask which of two models did better on the same test, which each board is built to answer.
 
@@ -36,9 +36,9 @@ Take [Gemini 4 Neon](/models/gemini-4-neon) and [Claude Opus 5.5](/models/claude
 |---|---:|---:|---|
 | Intelligence Index | 59 | 55 | Neon |
 | Epoch Capabilities Index | 171 | 168 | Neon |
-| Arena Text | 1,514 | 1,503 | Neon |
+| Arena Text | 1,517 | 1,503 | Neon |
 | Arena WebDev | 1,761 | 1,820 | Opus 5.5 |
-| Arena Agent | 1,331 | 1,361 | Opus 5.5 |
+| Arena Agent | 1,337 | 1,388 | Opus 5.5 |
 
 Neon wins three of five, so it earns 0.6 from this matchup and Opus 5.5 earns 0.4. We repeat that for every rival and take the average.
 
@@ -61,4 +61,4 @@ Use the score to build a shortlist. Then test two or three models on your own wo
 
 ## How we keep data current
 
-We review the scores every 3 days. The first day goes on collecting new results, the second on checking them against their sources, and the third on comparing models and publishing. The date is shown next to the table, and changes go in the [update log](/updates). Prices and new releases refresh automatically from OpenRouter's public catalogue. Prices never affect the consensus score.
+We can publish an update at any time. Each one takes up to 3 to 5 days, because we collect new results, check them against their sources and compare the models before we change a rank. The date is shown next to the table, and changes go in the [update log](/updates). Prices and new releases refresh automatically from OpenRouter's public catalogue. Prices never affect the consensus score.
