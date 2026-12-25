@@ -23,11 +23,13 @@ We use AI tools to help collect information, draft articles and check calculatio
 - **Figures.** Scores and prices are matched against the source we took them from, and carry the date we read them.
 - **Links and layout.** An automatic check runs on every page before it goes live. If it finds a broken link, the update does not go out.
 
-## What the review tag means
+## What the tags mean
 
-Some pages carry the words "Reviewed by Vectofly Team for quality". That means a member of the team read the finished page from start to finish, opened its main sources, and was satisfied that it is accurate, clear and useful. The page record shows the date.
+**"Read by" and a name** means that person on our team has read the page. It doesn't say that they opened its sources.
 
-The tag belongs to the version that was read. If we change the page later, the tag comes off until someone has read it again. A page without the tag has had the checks listed above but not yet a full read by the team. We don't load advertising on those pages. Ads can appear only once somebody has read the page and we've recorded the date.
+**"Reviewed by Vectofly Team for quality"** means more. It says a member of the team read the finished page from start to finish, opened its main sources, and was satisfied that it is accurate, clear and useful. The page record shows the date.
+
+Both tags belong to the version that was read, and come off when we change the page in a way that matters. A page with neither has had the checks listed above but no recorded read. We load advertising only on pages with the full review tag.
 
 ## Independence
 

@@ -30,10 +30,11 @@ if (updates[0].date !== cfg.dataDate) console.warn(`Note: dataDate is ${cfg.data
 const reviews = JSON.parse(fs.readFileSync('data/reviews.json', 'utf8'));
 for (const [u, d] of Object.entries(reviews)) if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) throw new Error(`data/reviews.json: ${u} needs a date like 2026-12-26`);
 const studies = JSON.parse(fs.readFileSync('studies/about.json', 'utf8'));
+const reads = JSON.parse(fs.readFileSync('data/reads.json', 'utf8'));
 const people = JSON.parse(fs.readFileSync('data/people.json', 'utf8'));
 // When each page last changed. A review older than this no longer counts.
 const changed = { ...Object.fromEntries(posts.map((p) => ['/research/' + p.slug, p.updated || p.date])), ...Object.fromEntries(models.filter((m) => m.profile).map((m) => ['/models/' + m.slug, m.profile.updated || cfg.dataDate])) };
-const ctx = { studies, people, changed, reviews, before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
+const ctx = { reads, studies, people, changed, reviews, before, updates, cfg, models, posts, pages, topics, extra, BOARDS, fmt: { esc, inline } };
 
 fs.rmSync('dist', { recursive: true, force: true }); fs.cpSync('static', 'dist', { recursive: true });
 const urls = [];

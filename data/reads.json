@@ -1,0 +1,110 @@
+{
+ "/research/claude-opus-5-6-gpt-6-3-astra-december-leaders": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/why-ai-leaderboards-disagree": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/token-price-is-not-task-cost": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/best-value-ai-models": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/what-arena-votes-measure": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/metr-40-hour-time-horizon": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/ai-judgement-gap": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/benchmark-contamination-what-we-know": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/better-models-same-mistakes": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/reasoning-effort-is-it-worth-it": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/prompt-injection-defence-audit": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/reward-hacking-and-leaderboards": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/coding-agents-hidden-bugs": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/sandbagging-evaluation-awareness": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/speculative-decoding-mixture-of-experts": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/open-weight-models-gap": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/million-token-context-windows": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/latency-and-speed-ai-models": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/how-to-choose-an-ai-model": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/how-to-read-an-ai-research-paper": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/agent-harness-vs-model": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/ai-sycophancy-swaybench": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/diffusion-language-models": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/ai-watermark-false-positives": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/ai-agents-peer-notes-rule-breaking": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/metr-anthropic-assessment": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ },
+ "/research/ai-hallucination-knowledge-vs-honesty": {
+  "date": "2026-12-25",
+  "by": "Vasu Dev"
+ }
+}
