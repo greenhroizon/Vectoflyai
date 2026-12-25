@@ -6,27 +6,106 @@
   {
    "slug": "rankings",
    "name": "Rankings",
-   "description": "What the leaderboards say this month, where they disagree and why."
+   "description": "What the leaderboards say this month, where they disagree and why.",
+   "guide": [
+    {
+     "h": "How to read a ranking without being misled",
+     "p": [
+      "Start by asking what was measured. An exam score, a popularity vote and a long job with tools are three different things, and a model can be first at one and tenth at another. We found exactly that in December, when [several sites named different winners](/research/why-ai-leaderboards-disagree) in the same week.",
+      "Then look at the size of the gap. On the Intelligence Index, two or three points is close to a tie. On an Arena board, ten to fifteen is. First place by one point is mostly luck.",
+      "Last, check the date and the number of boards. New models often arrive with one flattering result and settle lower once others weigh in. Gemini Helium went from seventh to twelfth in our own table that way, without getting any worse."
+     ]
+    },
+    {
+     "h": "Where to begin",
+     "p": [
+      "If you want the current picture, read our piece on [Opus 5.6's first independent results](/research/claude-opus-5-6-first-independent-results). If you're weighing up models you can download, go to [how far behind open-weight models are](/research/open-weight-models-gap)."
+     ]
+    }
+   ]
   },
   {
    "slug": "cost-and-speed",
    "name": "Cost and speed",
-   "description": "What AI models really cost to run, how long they take and which ones give the most for the money."
+   "description": "What AI models really cost to run, how long they take and which ones give the most for the money.",
+   "guide": [
+    {
+     "h": "Three prices, and only one of them is your bill",
+     "p": [
+      "The first is the token price, which every provider advertises. The second is the cost of a finished task, which depends on how much a model writes on the way to an answer. The third is the cost of a finished task that you'd accept, and it's the only one that belongs in a budget.",
+      "The gaps are large. GPT-6.2 Sol and Claude Sonnet 5.6 have identical token prices, and in the same test one cost about seven times more per task than the other. Muse Ember 1.1 finished tasks for around nine cents when models with similar scores charged a dollar.",
+      "Time works the same way. How quickly a model starts, how fast it writes and how long it takes to finish are separate measurements, and the one that matters depends on whether a person is waiting."
+     ]
+    },
+    {
+     "h": "Where to begin",
+     "p": [
+      "Read [why token price is not task cost](/research/token-price-is-not-task-cost) first, then use the [cost calculator](/cost-calculator) with figures from your own logs."
+     ]
+    }
+   ]
   },
   {
    "slug": "evaluation-science",
    "name": "Evaluation science",
-   "description": "Research on how AI models are tested, and how those tests can mislead."
+   "description": "Research on how AI models are tested, and how those tests can mislead.",
+   "guide": [
+    {
+     "h": "Why the tests need testing",
+     "p": [
+      "Every score on this site comes from a benchmark, and benchmarks have faults. Answer keys contain mistakes. Questions leak into training data. Graders reward confidence. Models sometimes find a way to pass that has nothing to do with doing the job.",
+      "None of that makes scores useless. It means a number should come with some idea of how it was produced and how wrong it might be. The papers we cover here try to measure those faults, and the better ones put a figure on them."
+     ]
+    },
+    {
+     "h": "Where to begin",
+     "p": [
+      "Our article on [reward hacking](/research/reward-hacking-and-leaderboards) is the easiest way in. If you run evaluations yourself, [benchmark contamination](/research/benchmark-contamination-what-we-know) and [why better models make the same mistakes](/research/better-models-same-mistakes) will be more useful."
+     ]
+    }
+   ]
   },
   {
    "slug": "agents-and-safety",
    "name": "Agents and safety",
-   "description": "Research on AI agents, prompt injection, reward hacking and models that behave differently under test."
+   "description": "Research on AI agents, prompt injection, reward hacking and models that behave differently under test.",
+   "guide": [
+    {
+     "h": "What changes when a model can act",
+     "p": [
+      "A chatbot that gets something wrong gives you a bad paragraph. An agent that gets something wrong might delete a file, send an email or spend money. The research here looks at what goes wrong when models use tools, read text written by strangers and work for hours without supervision.",
+      "Two themes keep coming up. Agents are easily influenced by what they read, whether it's a hidden instruction on a web page or a note left by another agent. And the software around a model changes its results almost as much as the model does.",
+      "We try to report these studies without drama. Most use simulated settings, and a rate measured in a laboratory isn't a forecast for your office."
+     ]
+    },
+    {
+     "h": "Where to begin",
+     "p": [
+      "If you're about to give an agent access to something real, read about [peer notes and rule-breaking](/research/ai-agents-peer-notes-rule-breaking) and [agent software](/research/agent-harness-vs-model)."
+     ]
+    }
+   ]
   },
   {
    "slug": "guides",
    "name": "Guides",
-   "description": "Practical help with choosing, testing and running AI models."
+   "description": "Practical help with choosing, testing and running AI models.",
+   "guide": [
+    {
+     "h": "The short version of our advice",
+     "p": [
+      "Write down what the job is before you look at any ranking. Collect about thirty real examples, including a few awkward ones. Run two or three models on them at the settings you'd really use, and have someone mark the answers without knowing which model wrote them.",
+      "That afternoon will teach you more than any leaderboard, ours included. Rankings are good for deciding which three models to test. They can't tell you which one suits your documents, your customers or your house style.",
+      "Then repeat it every few months, because prices and models change quickly enough to make a sensible choice look odd by the next season."
+     ]
+    },
+    {
+     "h": "Tools that help",
+     "p": [
+      "The [model finder](/model-finder) turns your limits into a shortlist, the [compare page](/compare) puts candidates side by side, and [how to choose an AI model](/research/how-to-choose-an-ai-model) covers the test itself in detail."
+     ]
+    }
+   ]
   }
  ],
  "boards": {
@@ -457,6 +536,43 @@
   [
    "claude-haiku-5-5",
    "gpt-6-1-terra"
+  ]
+ ],
+ "finderProse": [
+  {
+   "h": "How the finder decides",
+   "p": [
+    "First it removes models that break one of your limits. Then it sorts what's left by a single test, the one closest to the job you chose. Analysis uses the Intelligence Index, web pages use Arena WebDev, tool work uses Arena's agent index, and writing uses Arena Text. \"A bit of everything\" uses our [consensus score](/methodology).",
+    "We don't blend the tests into a secret formula. You can see the number behind the order, and you can check it at the source.",
+    "If a cheaper model is within the margin where scores are roughly tied, the finder tells you. That margin is three points on the Intelligence Index and our consensus score, and fifteen on an Arena board."
+   ]
+  },
+  {
+   "h": "What it can't see",
+   "p": [
+    "It doesn't know your data, your language, your suppliers or how much a mistake would cost you. Costs and times are averages from one lab's test at high effort settings, so use them to compare models and not to predict a bill.",
+    "It also leaves out any model with no published result for your chosen job. That isn't a judgement on the model. It means we have nothing honest to say yet."
+   ]
+  },
+  {
+   "h": "What to do with the shortlist",
+   "p": [
+    "Take the top two or three and test them on about thirty of your own examples. Our guide to [choosing an AI model](/research/how-to-choose-an-ai-model) explains how to do that in an afternoon."
+   ]
+  }
+ ],
+ "finderFaq": [
+  [
+   "Why does the list change when I pick a different job?",
+   "Because models are good at different things. GPT-6.3 Astra leads for web apps, Claude Opus 5.6 for analysis and Claude Fable 5.2 for long jobs with tools."
+  ],
+  [
+   "Why is a well-known model missing from my results?",
+   "It may have no result on the test for that job, or no measured cost or speed when you set a limit on those. The line under the table says how many were left out and why."
+  ],
+  [
+   "Can a company pay to appear in the finder?",
+   "No. It uses only the scores, prices and speeds shown on our leaderboard, and the order comes straight from the test you see in the table."
   ]
  ]
 }

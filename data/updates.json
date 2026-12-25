@@ -23,7 +23,9 @@
       "Exact release dates added for 30 models that had shown only a month or a year.",
       "Licences confirmed for 13 models that had been marked \"Check licence\". Seven have open weights and six are closed. Only Step 5 is still unconfirmed.",
       "Prices added for Grok 4.7, GPT-6 Luna, Step 5, SubQ Savant 1.5, ERNIE 5.5 Flash Preview and Mistral Large 4.",
-      "Four articles corrected to match: token price and task cost, best value, open-weight models, and million-token context windows."
+      "Four articles corrected to match: token price and task cost, best value, open-weight models, and million-token context windows.",
+      "New profiles written for 20 models, covering what each does well, where it falls short, who it suits and what changed since the last version.",
+      "New [model finder](/model-finder): choose a job and your limits to get a shortlist."
     ]
   },
   {

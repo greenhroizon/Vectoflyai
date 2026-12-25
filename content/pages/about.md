@@ -1,7 +1,7 @@
 ---
 title: About Vectofly
 description: We rank AI models using independent evidence and explain the research behind the scores.
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 ## What we do
 
@@ -12,7 +12,8 @@ The name comes from vectors: a direction and a distance. That is how we think ab
 ## What you can find here
 
 - A [leaderboard](/leaderboard) that combines five independent boards
-- A [profile for each major model](/models), with scores, prices and close rivals
+- [Profiles of the main models](/models), with what each is good at, where it falls short and who it suits
+- A [model finder](/model-finder) that turns your job and limits into a shortlist
 - Tools to [compare models](/compare) and [estimate API costs](/cost-calculator)
 - [Research articles](/research) on benchmarks, costs and AI safety, with sources
 - An [update log](/updates) that records each data update
@@ -21,6 +22,16 @@ The name comes from vectors: a direction and a distance. That is how we think ab
 ## What we do not do
 
 We do not run our own benchmarks, and we say so on every ranking page. We do not sell places in the rankings. We are not affiliated with any AI developer or testing organisation we write about.
+
+## What we add
+
+The scores themselves belong to the organisations that measure them, and anyone can read them at the source. Our work is what happens next. We compare models across boards that use different scales, set the results against what a finished job costs, point out where a headline number is misleading, and say plainly which model we would try first and why.
+
+We also correct ourselves in public. When we find that a price, a date or a claim was wrong, we fix it, say so on the page and list it in the [update log](/updates).
+
+## How to use the site
+
+If you know what you want to compare, go to the [leaderboard](/leaderboard). If you don't, start with the [model finder](/model-finder), read the profiles of the two or three models it suggests, and then test them on your own work. No ranking can replace that last step.
 
 ## How we are funded
 

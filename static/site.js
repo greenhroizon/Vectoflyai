@@ -63,7 +63,7 @@
   var usd = function (v) { return v == null ? '–' : '$' + (v < 1 ? String(+v.toFixed(3)).replace(/^0\.(\d)$/, (_, d) => '0.' + d + '0') : v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 })); };
   var ctx = function (v) { return v == null ? '–' : v >= 1e6 ? Math.round(v / 1e5) / 10 + 'M' : Math.round(v / 1000) + 'k'; };
   var date = function (s) { return new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
-  var live = null, needData = $('#cmp') || $('#calc');
+  var live = null, needData = $('#cmp') || $('#calc') || $('#find');
   var getLive = ($('#newest') || $('.board') || $('.facts') || needData) ? fetch('/api/live').then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return null; }) : Promise.resolve(null);
 
   // Leaderboard: sort and filter
@@ -135,6 +135,32 @@
         if (push) { var p = new URLSearchParams(); ['a', 'b', 'c'].forEach(function (k) { if (f[k].value) p.set(k, f[k].value); }); history.replaceState(null, '', '?' + p); }
       };
       f.addEventListener('input', function () { draw(true); }); draw();
+    }
+    if ($('#find')) {
+      var ff = $('#findf'), pu = new URLSearchParams(location.search), JN = { aa: 'Intelligence Index', web: 'Arena WebDev', agent: 'Arena Agent', text: 'Arena Text', score: 'Consensus score' };
+      ['job', 'cost', 'wait', 'own'].forEach(function (k) { if (pu.get(k) && [].some.call(ff[k].options, function (o) { return o.value === pu.get(k); })) ff[k].value = pu.get(k); });
+      var find = function (push) {
+        var j = ff.job.value, cost = +ff.cost.value, wait = +ff.wait.value, own = ff.own.value, out = { score: 0, cost: 0, wait: 0, own: 0 };
+        var ok = M.filter(function (m) {
+          if (m[j] == null || (j === 'score' && !m.ranked)) { out.score++; return false; }
+          if (m.in == null) { out.score++; return false; }
+          if (own && m.open !== 'open') { out.own++; return false; }
+          if (cost && !(m.task <= cost && m.task != null)) { out.cost++; return false; }
+          if (wait && !(m.first <= wait && m.first != null)) { out.wait++; return false; }
+          return true;
+        }).sort(function (a, b) { return b[j] - a[j] || (a.task || 1e9) - (b.task || 1e9); });
+        var tie = { aa: 3, web: 15, agent: 15, text: 15, score: 3 }[j], top = ok[0], alt = top && ok.filter(function (m) { return m !== top && top[j] - m[j] <= tie && m.task != null && (top.task == null || m.task < top.task); }).sort(function (a, b) { return a.task - b.task; })[0];
+        var h = '';
+        if (!top) h = '<p class="verdict">Nothing we track meets all of those limits.' + (own && !cost && !wait ? ' None of the downloadable models has been measured on this test yet, so try another job.' : ' Loosen one of them and try again.') + '</p>';
+        else {
+          h = '<p class="verdict"><b>Start with ' + name(top) + '.</b> It has the highest ' + JN[j] + ' result (' + top[j].toLocaleString('en-US') + ') among the ' + ok.length + (ok.length === 1 ? ' model' : ' models') + ' that fit your limits' + (top.task != null ? ', at ' + usd(top.task) + ' per task' : '') + '.' + (alt ? ' ' + name(alt) + ' is close enough to call a tie and costs less per task, at ' + usd(alt.task) + '.' : '') + '</p>';
+          h += '<div class="scroll" tabindex="0" role="region" aria-label="Shortlist"><table class="data"><thead><tr><th scope="col">Model</th><th scope="col" class="n">' + JN[j] + '</th><th scope="col" class="n">Cost per task</th><th scope="col" class="n">First answer</th><th scope="col">Files available</th></tr></thead><tbody>' + ok.slice(0, 6).map(function (m) { return '<tr><th scope="row">' + name(m) + '<small>' + esc(m.lab) + '</small></th><td class="n">' + m[j].toLocaleString('en-US') + '</td><td class="n">' + usd(m.task) + '</td><td class="n">' + (m.first == null ? '–' : Math.round(m.first) + ' s') + '</td><td>' + (m.open === 'open' ? 'Yes' : m.open === 'closed' ? 'No' : 'Not confirmed') + '</td></tr>'; }).join('') + '</tbody></table></div>';
+        }
+        var L = []; if (out.score) L.push(out.score + ' had no result on this test or no price'); if (out.own) L.push(out.own + ' could not be downloaded'); if (out.cost) L.push(out.cost + ' cost too much or had no cost measured'); if (out.wait) L.push(out.wait + ' were too slow to start or had no time measured');
+        $('#find').innerHTML = h + (L.length ? '<p class="after">Left out: ' + L.join('; ') + '.</p>' : '');
+        if (push) { var q2 = new URLSearchParams(); ['job', 'cost', 'wait', 'own'].forEach(function (k) { if (ff[k].value) q2.set(k, ff[k].value); }); history.replaceState(null, '', '?' + q2); }
+      };
+      ff.addEventListener('input', function () { find(true); }); find();
     }
     if ($('#calc')) {
       var c = $('#calcf'), run = function () {
