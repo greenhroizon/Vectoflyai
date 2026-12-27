@@ -26,7 +26,7 @@
   };
 
   // Consent. Clickio's dialog asks in the regions set in the Clickio account. Everywhere else Clickio reports null and our own bar asks.
-  // Scripts marked data-consent stay switched off until one of the two gives a yes. If Clickio never answers, they stay off.
+  // Scripts marked data-consent stay switched off until one of the two gives a yes. If Clickio never answers, our own bar asks.
   var cb = $('#consent'), noticeDue = true, on = {}, state, current = null, cmp = function () { return window.__lxG__consent__ || {}; };
   var readChoice = function () { try { var c = JSON.parse(localStorage.getItem('cookie-choice')); return c && Date.now() - c.at < 180 * 864e5 ? c.choice : null; } catch (e) { return null; } };
   var allow = function (kind) {
@@ -76,7 +76,12 @@
   };
   d.documentElement.addEventListener('clickioConsentEvent', function (e) { onState(e.detail.state); });
   onState(window.cmpState);
-  setTimeout(function () { if (state === undefined) ready(); }, 8000);
+  // Clickio blocked (by an ad blocker, for example) or silent: our own bar asks. If Clickio answers later, onState hides it.
+  var silent = function () { if (state === undefined) { onState(null); state = undefined; } };
+  var tag = $('script[src*="clickiocmp.com"]'); if (tag) tag.addEventListener('error', silent);
+  setTimeout(silent, 4000);
+  // Add ?showConsent=1 to any address to see the question again.
+  if (/[?&]showConsent=1/.test(location.search)) setTimeout(function () { if (state !== 1 && state !== -1) cb.hidden = false; }, 4500);
   $$('[data-choice]', cb).forEach(function (b) {
     b.addEventListener('click', function () {
       current = b.dataset.choice;
