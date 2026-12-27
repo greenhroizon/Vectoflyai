@@ -3,6 +3,7 @@
   "url": "https://www.vectofly.com",
   "email": "contact@vectofly.com",
   "dataDate": "2026-12-27",
+  "priceDate": "2026-12-25",
   "updateDays": { "min": 3, "max": 5 },
   "author": "Vectofly Team",
   "adsense": { "client": "ca-pub-7644045441600017", "slots": { "article": "", "leaderboard": "" } },
