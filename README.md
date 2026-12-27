@@ -61,6 +61,10 @@ Without them, the default images are used. The drawings for the first 25 article
 
 `studies/risky_neighbours.py` needs `bandit`, and `studies/language_tokens.mjs` needs `gpt-tokenizer`. Both save their results in `studies/`.
 
+## Consent
+
+`content/clickio-consent.html` is Clickio's consent code, placed at the top of every page. Clickio's dialog appears in the regions chosen in the Clickio account. Where Clickio reports that a visitor is outside them, our own bar asks instead. The logic is in `static/site.js`.
+
 ## Page speed measurement
 
 `clickioTag` in `site.config.json` holds the Clickio Web Vitals script. It loads only after a visitor accepts. Set it to an empty string to remove it.

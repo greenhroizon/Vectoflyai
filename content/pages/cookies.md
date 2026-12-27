@@ -15,6 +15,7 @@ Cookies are small files that a website saves in your browser. Similar tools, suc
 | `theme` (local storage) | Vectofly | Remembers whether you chose the light or dark theme | Until you clear it |
 | `seen-update` (local storage) | Vectofly | Remembers that you closed the notice about new data | Until you clear it |
 | `cookie-choice` (local storage) | Vectofly | Remembers whether you accepted or rejected advertising cookies and page speed measurement | We ask again after 180 days |
+| `__lxG__consent__v2` (local storage) | Clickio's consent tool | Remembers what you chose in Clickio's message, where it appears | Set by Clickio |
 
 These are saved only after you use the feature they belong to. They are not used for advertising.
 
@@ -33,13 +34,13 @@ Google's advertising partners may set others.
 
 ## Page speed measurement, only if you accept
 
-A script from Clickio (`s.clickiocdn.com`) measures how quickly our pages load. Clickio says it is built on Google's web-vitals library, which does not itself use cookies. We have not found a published list of anything Clickio's own script might store, so we treat it like an advertising cookie and keep it switched off until you accept.
+A script from Clickio (`s.clickiocdn.com`) measures how quickly our pages load. Clickio says it is built on Google's web-vitals library, which does not itself use cookies. We have not found a published list of anything Clickio's own script might store, so we treat it like an advertising cookie and keep it switched off until you accept. This is separate from Clickio's consent tool (`clickiocmp.com`), which loads on every page because it asks the question.
 
 We do not use analytics cookies at present. If we add them, they will also wait for you to accept.
 
 ## Your choices
 
-- **Our cookie message.** On your first visit you can accept or reject advertising cookies. Until you accept, neither Google's ad code nor Clickio's script loads.
+- **The cookie message.** On your first visit you can accept or reject advertising cookies. In some regions, such as the European Economic Area, the United Kingdom and Switzerland, that message comes from Clickio, a consent service. Elsewhere it is our own. Until you accept, neither Google's ad code nor Clickio's script loads.
 - **Change your mind.** Open [Cookie settings](#cookie-settings) at the bottom of any page. If you reject after accepting, we stop loading Google's ad code and Clickio's script, and delete Google's cookies from our domain. Cookies on Google's own domains have to be cleared in your browser.
 - **Google Ads Settings.** Turn off personalised ads at [adssettings.google.com](https://adssettings.google.com).
 - **Browser settings.** You can block or delete cookies in your browser. Vectofly's pages and tools will still work.

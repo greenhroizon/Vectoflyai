@@ -18,6 +18,7 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 - **Display preference.** If you switch between light and dark themes, your choice is saved in your browser. The same is true when you close the notice about new data.
 - **Cookie choice.** We save whether you accepted or rejected advertising cookies and page speed measurement, and when, in your browser.
 - **Advertising data.** We use Google AdSense. If you accept advertising cookies, Google and its partners may collect your IP address, browser and device details, the pages you view here and how you interact with ads.
+- **Consent service.** We use Clickio's consent tool. Its script loads on every page, before you choose, because it has to work out whether to ask you and remember your answer. Clickio's servers receive your IP address when it loads.
 - **Page speed data.** If you accept, a script from Clickio, a company that provides tools for publishers, measures how quickly our pages load and respond on your device. Clickio says its reports can be broken down by page, device type and browser. Because the script comes from Clickio's servers, Clickio also receives your IP address.
 - **Analytics data.** We do not use a service that counts or follows visitors at present. If we add Google Analytics, it will load only for people who accept.
 
@@ -28,14 +29,14 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 | Deliver and secure the site | Technical data | Legitimate interests |
 | Answer your message | Email | Legitimate interests, or steps you asked us to take |
 | Remember your theme | Display preference | Needed for a feature you asked for |
-| Remember your cookie choice | Cookie choice | Legitimate interests, so that we do not keep asking |
+| Ask for and remember your cookie choice | Cookie choice, consent service | Legitimate interests, so that we do not keep asking |
 | Find and fix slow pages | Page speed data | Consent |
 | Understand how the site is used, if we add analytics | Analytics data | Consent |
 | Show and measure advertising | Advertising data | Consent |
 
 ## Google advertising and third-party cookies
 
-We use Google AdSense, an advertising service run by Google, to show ads. **Google's ad code does not load, and no advertising cookies are set, until you press Accept in our cookie message.** If you reject, or make no choice, you will not see ads from Google here.
+We use Google AdSense, an advertising service run by Google, to show ads. **Google's ad code does not load, and no advertising cookies are set, until you agree in a cookie message.** In some regions, such as the European Economic Area, the United Kingdom and Switzerland, that message comes from Clickio, a consent service. Elsewhere it is our own. If you reject, or make no choice, you will not see ads from Google here.
 
 If you accept:
 
@@ -47,13 +48,13 @@ If you accept:
 - You can withdraw consent at any time through [Cookie settings](#cookie-settings) at the bottom of every page.
 - You can opt out of some other vendors' use of cookies for personalised advertising at [aboutads.info](https://www.aboutads.info/choices/) or, in Europe, [youronlinechoices.eu](https://www.youronlinechoices.eu/).
 
-Google explains [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). If you are in the European Economic Area, the United Kingdom or Switzerland, Google may show a second message of its own that covers its advertising partners.
+Google explains [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). Where Clickio's message appears, it also lets you choose by purpose and by advertising partner.
 
-If your browser sends a Global Privacy Control signal, we treat it as a rejection unless you choose otherwise here.
+Where our own message applies, we treat a Global Privacy Control signal from your browser as a rejection unless you choose otherwise here.
 
 ## Page speed measurement
 
-We use Clickio's Web Vitals Monitoring to see how our pages perform for real visitors. **Its script does not load until you press Accept**, and it stops loading if you later reject. Clickio has its own [privacy policy](https://legal.clickio.com/PrivacyPolicy/).
+We use Clickio's Web Vitals Monitoring to see how our pages perform for real visitors. **Its script does not load until you agree**, and it stops loading if you later reject. Clickio has its own [privacy policy](https://legal.clickio.com/PrivacyPolicy/).
 
 ## Analytics
 
@@ -64,7 +65,7 @@ We do not use analytics cookies at present. If we add Google Analytics to see wh
 - **Vercel**, which hosts the site
 - **Our email provider**, which stores messages you send us
 - **Google and its advertising partners**, for advertising, if you accept
-- **Clickio**, for page speed measurement, if you accept
+- **Clickio**, to ask for and record your cookie choice, and for page speed measurement if you accept
 - **Authorities**, where the law requires it
 
 Prices and new-release data come from OpenRouter through our own server, so OpenRouter does not receive your IP address from this site. We do not sell personal information for money. Some US state laws treat sharing data for personalised ads as a "sale" or "sharing", and you can opt out through [Cookie settings](#cookie-settings).

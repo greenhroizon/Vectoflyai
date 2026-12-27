@@ -25,12 +25,14 @@
     }
   };
 
-  // Consent: advertising and analytics scripts stay switched off until the visitor accepts. A choice lasts 180 days.
-  var cb = $('#consent'), noticeDue = true;
+  // Consent. Clickio's dialog asks in the regions set in the Clickio account. Everywhere else Clickio reports null and our own bar asks.
+  // Scripts marked data-consent stay switched off until one of the two gives a yes. If Clickio never answers, they stay off.
+  var cb = $('#consent'), noticeDue = true, on = {}, state, current = null, cmp = function () { return window.__lxG__consent__ || {}; };
   var readChoice = function () { try { var c = JSON.parse(localStorage.getItem('cookie-choice')); return c && Date.now() - c.at < 180 * 864e5 ? c.choice : null; } catch (e) { return null; } };
-  var allow = function () {
-    d.documentElement.classList.add('ads-ok');
-    $$('script[data-consent]').forEach(function (o) {
+  var allow = function (kind) {
+    if (on[kind]) return; on[kind] = true;
+    if (kind === 'ads') d.documentElement.classList.add('ads-ok');
+    $$('script[data-consent="' + kind + '"]').forEach(function (o) {
       var s = d.createElement('script');
       [].forEach.call(o.attributes, function (a) { if (a.name !== 'type' && a.name !== 'data-consent') s.setAttribute(a.name, a.value); });
       s.text = o.text; o.parentNode.replaceChild(s, o);
@@ -43,22 +45,49 @@
     });
   };
   var ready = function () { if (noticeDue) { noticeDue = false; showNotice(); } };
-  var choice = readChoice(), current = choice;
-  if (!choice && navigator.globalPrivacyControl) current = 'no';
-  if (current === 'yes') allow();
-  // Pages without ad code have nothing to ask about.
-  if (current || !$('script[data-consent]')) ready(); else cb.hidden = false;
+  // Scripts already running cannot be stopped, so a withdrawn yes reloads the page.
+  var apply = function (yes) {
+    var undo = Object.keys(on).some(function (k) { return on[k] && !yes[k]; });
+    if (!yes.ads) clearCookies();
+    if (undo) { location.reload(); return; }
+    ['ads', 'measurement', 'analytics'].forEach(function (k) { if (yes[k]) allow(k); });
+    ready();
+  };
+  // What a visitor agreed to in Clickio's dialog. The last consent update covers accounts that do not use the TCF.
+  var granted = function (name) {
+    var v = false; (window.dataLayer || []).forEach(function (a) { if (a[0] === 'consent' && a[1] === 'update' && a[2] && a[2][name]) v = a[2][name] === 'granted'; }); return v;
+  };
+  var fromClickio = function () {
+    var c = cmp(), g = c.getGoogleConsentMode ? c.getGoogleConsentMode() : null, p = c.getPurposeOneAllowed ? c.getPurposeOneAllowed() : null;
+    var a = p == null ? granted('analytics_storage') : p === 1;
+    return { ads: g == null ? granted('ad_storage') : g >= 1 && g <= 3, measurement: a, analytics: a };
+  };
+  var ownChoice = function (yes) {
+    if (window.gtag) { var v = yes ? 'granted' : 'denied'; window.gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v }); }
+    apply({ ads: yes, measurement: yes, analytics: yes });
+  };
+  var onState = function (s) {
+    if (s === undefined || s === 0) return;
+    state = s;
+    if (s === null) {
+      current = readChoice() || (navigator.globalPrivacyControl ? 'no' : null);
+      if (current) ownChoice(current === 'yes'); else if ($('script[data-consent]')) cb.hidden = false; else ready();
+    } else { cb.hidden = true; if (s === 1) setTimeout(function () { apply(fromClickio()); }, 0); }
+  };
+  d.documentElement.addEventListener('clickioConsentEvent', function (e) { onState(e.detail.state); });
+  onState(window.cmpState);
+  setTimeout(function () { if (state === undefined) ready(); }, 8000);
   $$('[data-choice]', cb).forEach(function (b) {
     b.addEventListener('click', function () {
-      var was = current; current = b.dataset.choice;
+      current = b.dataset.choice;
       try { localStorage.setItem('cookie-choice', JSON.stringify({ choice: current, at: Date.now() })); } catch (e) {}
-      cb.hidden = true;
-      if (current === 'no') { clearCookies(); if (was === 'yes') { location.reload(); return; } }
-      else if (was !== 'yes') allow();
-      ready();
+      cb.hidden = true; ownChoice(current === 'yes');
     });
   });
-  $$('#cookie-settings, a[href="#cookie-settings"]').forEach(function (e) { e.addEventListener('click', function (v) { v.preventDefault(); if (nt) nt.hidden = true; cb.hidden = false; cb.focus(); }); });
+  $$('#cookie-settings, a[href="#cookie-settings"]').forEach(function (e) { e.addEventListener('click', function (v) {
+    v.preventDefault(); if (nt) nt.hidden = true;
+    if ((state === 1 || state === -1) && cmp().showConsent) cmp().showConsent(); else { cb.hidden = false; cb.focus(); }
+  }); });
   var key = function (s) { return String(s).toLowerCase().replace(/[^a-z0-9]/g, ''); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var usd = function (v) { return v == null ? '–' : '$' + (v < 1 ? String(+v.toFixed(3)).replace(/^0\.(\d)$/, (_, d) => '0.' + d + '0') : v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 })); };
