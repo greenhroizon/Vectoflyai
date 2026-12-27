@@ -67,4 +67,4 @@ Without them, the default images are used. The drawings for the first 25 article
 
 ## Page speed measurement
 
-`clickioTag` in `site.config.json` holds the Clickio Web Vitals script. It loads only after a visitor accepts. Set it to an empty string to remove it.
+`clickioTag` in `site.config.json` holds the Clickio Web Vitals script. It loads only after a visitor accepts. `clickioInsights` holds the Clickio Data Insights tracking code and works the same way. Set either to an empty string to remove it.

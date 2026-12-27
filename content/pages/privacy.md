@@ -16,11 +16,11 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 - **Email.** If you write to us, we receive your address and whatever you include in the message.
 - **Tool inputs.** Figures you enter in the cost calculator stay in your browser. Models you choose on the compare page appear in the page address, so they can be included in ordinary server logs.
 - **Display preference.** If you switch between light and dark themes, your choice is saved in your browser. The same is true when you close the notice about new data.
-- **Cookie choice.** We save whether you accepted or rejected advertising cookies and page speed measurement, and when, in your browser.
+- **Cookie choice.** We save whether you accepted or rejected advertising cookies, visit counting and page speed measurement, and when, in your browser.
 - **Advertising data.** We use Google AdSense. If you accept advertising cookies, Google and its partners may collect your IP address, browser and device details, the pages you view here and how you interact with ads.
 - **Consent service.** We use Clickio's consent tool. Its script loads on every page, before you choose, because it has to work out whether to ask you and remember your answer. Clickio's servers receive your IP address when it loads.
 - **Page speed data.** If you accept, a script from Clickio, a company that provides tools for publishers, measures how quickly our pages load and respond on your device. Clickio says its reports can be broken down by page, device type and browser. Because the script comes from Clickio's servers, Clickio also receives your IP address.
-- **Analytics data.** We do not use a service that counts or follows visitors at present. If we add Google Analytics, it will load only for people who accept.
+- **Analytics data.** If you accept, Clickio's Data Insights tool records page views and engagement, along with details of the page such as its title and topic. Its reports can be broken down by device, browser and country. We do not use Google Analytics at present.
 
 ## Why we use it
 
@@ -31,7 +31,7 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 | Remember your theme | Display preference | Needed for a feature you asked for |
 | Ask for and remember your cookie choice | Cookie choice, consent service | Legitimate interests, so that we do not keep asking |
 | Find and fix slow pages | Page speed data | Consent |
-| Understand how the site is used, if we add analytics | Analytics data | Consent |
+| Understand which pages are read | Analytics data | Consent |
 | Show and measure advertising | Advertising data | Consent |
 
 ## Google advertising and third-party cookies
@@ -58,14 +58,14 @@ We use Clickio's Web Vitals Monitoring to see how our pages perform for real vis
 
 ## Analytics
 
-We do not use analytics cookies at present. If we add Google Analytics to see which pages are read, it will stay off until you accept, and we will update this policy. You can also block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
+We use Clickio's Data Insights to see which pages are read and how they perform. **Its script does not load until you agree**, and it stops loading if you later reject. We do not use Google Analytics. If we add it, it will also stay off until you accept, and we will update this policy.
 
 ## Who receives information
 
 - **Vercel**, which hosts the site
 - **Our email provider**, which stores messages you send us
 - **Google and its advertising partners**, for advertising, if you accept
-- **Clickio**, to ask for and record your cookie choice, and for page speed measurement if you accept
+- **Clickio**, to ask for and record your cookie choice, and for visit counting and page speed measurement if you accept
 - **Authorities**, where the law requires it
 
 Prices and new-release data come from OpenRouter through our own server, so OpenRouter does not receive your IP address from this site. We do not sell personal information for money. Some US state laws treat sharing data for personalised ads as a "sale" or "sharing", and you can opt out through [Cookie settings](#cookie-settings).

@@ -8,6 +8,7 @@
   "author": "Vectofly Team",
   "adsense": { "client": "ca-pub-7644045441600017", "slots": { "article": "", "leaderboard": "" } },
   "clickioTag": "https://s.clickiocdn.com/t/251716_wv.js",
+  "clickioInsights": "https://s.clickiocdn.com/t/251716/di.js",
   "googleAnalyticsId": "",
   "googleSiteVerification": ""
 }
