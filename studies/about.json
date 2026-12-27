@@ -1,5 +1,29 @@
 [
  {
+  "n": "29",
+  "slug": "data-report-27-december",
+  "q": "Why did the ranking change?",
+  "kind": "Calculation",
+  "how": "We applied the changes between our 25 and 27 December readings one kind at a time and added up the places that models moved.",
+  "result": "Changed scores moved models by 3 places in total. Scores filled in for the first time moved them by 49, and two new models by 16."
+ },
+ {
+  "n": "30",
+  "slug": "ai-token-cost-by-language",
+  "q": "What does your language add to the bill?",
+  "kind": "Measurement",
+  "how": "We counted tokens in 14 to 109 of Django's interface messages and their volunteer translations, in 19 languages, with the tokenizers of GPT-4 and GPT-4o.",
+  "result": "Hindi needs 1.59 tokens for each English one and Telugu 2.17. Keeping the instructions in English cut Hindi's extra cost from 59% to 21% in our example."
+ },
+ {
+  "n": "31",
+  "slug": "coding-agents-copy-insecure-code",
+  "q": "Do security warnings come in clumps?",
+  "kind": "Code survey",
+  "how": "We ran the Bandit checker over 25,402 files from 105 popular Python packages and compared the spread of its warnings with 1,000 random scatterings. We chose the packages ourselves, and a warning is not proof of a security hole.",
+  "result": "54.8% of the 722 warnings shared a file with another, against 26.1% by chance."
+ },
+ {
   "n": "02",
   "slug": "why-ai-leaderboards-disagree",
   "q": "How much does the winner depend on the weights?",

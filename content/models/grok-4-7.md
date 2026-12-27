@@ -1,10 +1,11 @@
 ---
+updated: 2026-12-27
 faq: Why does Grok 4.7 cost so much per task? | Its token price is moderate, but it uses a very large number of tokens. A task averaged $16.07, the second highest we track.
 faq: Does Grok 4.7 give in when you argue with it? | Rarely. In one study it dropped a correct answer only 2.3% of the time, the lowest of the models tested. It was also the slowest to accept a valid correction.
 ---
 ## The numbers are not kind
 
-We'd rather say this plainly. Grok 4.7 scores 34 on the Intelligence Index and is last of the 31 models on Epoch's. A task cost $16.07, more than everything except [Claude Fable 5.2](/models/claude-fable-5-2), and took nearly 33 minutes.
+We'd rather say this plainly. Grok 4.7 scores 34 on the Intelligence Index and is second from last of the 33 models on Epoch's. A task cost $16.07, more than everything except [Claude Fable 5.2](/models/claude-fable-5-2), and took nearly 33 minutes.
 
 [Gemini Helium](/models/gemini-helium) has the same blended token price. It scores 21 points higher and finished its tasks for $3.80. The difference is all in how much each one writes along the way.
 
@@ -20,7 +21,7 @@ It's reasonably modest about facts, too. On a hard knowledge test it left almost
 
 The context window is 500,000 tokens, half of what most rivals offer. Prompts above 200,000 tokens are billed at double the rate. If you work with long documents, both will bite.
 
-Only two of our five boards have measured it, and neither tests web development or tool use, so there may be strengths we can't see.
+Arena's voters haven't warmed to it either: 1,443 for conversation, 21st of the 25 models we list, and 1,641 for web apps, 25th of 32. We have no score for work with tools.
 
 ## Our view
 

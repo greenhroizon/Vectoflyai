@@ -1,18 +1,19 @@
 ---
-faq: Why does Muse Wonder rank low if people like it? | Our score counts every board. Muse Wonder is fifth on Arena Text but 17th on the Intelligence Index and 20th on Epoch's.
+updated: 2026-12-27
+faq: Why does Muse Wonder rank low if people like it? | Our score counts every board. Muse Wonder is fifth on Arena Text but 18th on the Intelligence Index and 20th on Epoch's.
 faq: What is the difference between Muse Wonder and Muse Wonder Full? | Full scores 46 on the Intelligence Index to Muse Wonder's 40. It is offered inside Meta's Muse Code, and we have not found a public token price for it.
 ---
 ## Loved by readers, unmoved by exams
 
-Show people two anonymous answers and they'll often choose Muse Wonder's. Its 1,514 on Arena Text is three points behind [Gemini 4 Neon](/models/gemini-4-neon), a model that beats it by 19 points on the Intelligence Index.
+Show people two anonymous answers and they'll often choose Muse Wonder's. Its 1,515 on Arena Text is three points behind [Gemini 4 Neon](/models/gemini-4-neon), a model that beats it by 19 points on the Intelligence Index.
 
-Neither result is wrong. Arena measures whether people enjoyed a reply. The Intelligence Index measures whether hard problems were solved. People evidently like how Muse Wonder answers. It's just not especially good at difficult work. We use it as our main example when explaining [what Arena votes measure](/research/what-arena-votes-measure).
+Neither result is wrong. Arena measures whether people enjoyed a reply. The Intelligence Index measures whether hard problems were solved. People evidently like how Muse Wonder answers. It's just not especially good at difficult work. The taste doesn't extend to its web apps, where it scored 1,644 and came 24th of 32. We use it as our main example when explaining [what Arena votes measure](/research/what-arena-votes-measure).
 
 ## Who that suits
 
 Quite a few people. Marketing copy, social posts, friendly customer messages, a companion app, help with a difficult email. In those jobs nobody is going to ask it to prove a theorem, and tone is most of the product.
 
-It's also prompt. The first answer arrived in 17 seconds, third fastest of the 29 models with that measurement, and a task took about 13 minutes.
+It's also prompt. The first answer arrived in 15 seconds, third fastest of the 29 models with that measurement, and a task took about 11 minutes.
 
 ## The price is hard to defend
 

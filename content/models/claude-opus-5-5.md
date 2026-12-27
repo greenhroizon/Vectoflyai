@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Is Claude Opus 5.5 still worth using? | Yes for agents and web apps, where it is third on both boards. For analysis, Opus 5.6 scores ten points more at the same price.
 faq: How much does Claude Opus 5.5 cost per task? | We have no current figure. Artificial Analysis lists its score, but the reading we use has no cost or timing for it.
 ---

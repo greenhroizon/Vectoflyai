@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Is Claude Sonnet 5.6 cheaper than GPT-6.2 Sol? | Not in practice. Their token prices are the same, but Sonnet averaged $7.96 per task and Sol $1.14 in the Artificial Analysis run. Sonnet scored five points higher.
 faq: How close is Sonnet 5.6 to Opus 5.6? | Six points behind on the Intelligence Index and 23 on Arena's agent index, at half the token price.
 ---
@@ -6,7 +7,7 @@ faq: How close is Sonnet 5.6 to Opus 5.6? | Six points behind on the Intelligenc
 
 Sonnet 5.6 scores 59 on the Intelligence Index. In September, Anthropic's top model, [Opus 5.5](/models/claude-opus-5-5), managed 55 and cost twice as much per token. That's the simplest way to understand why this one deserves attention.
 
-It ranks fourth in our table, although only three boards have measured it so far. There's no web development score and no Arena Text score. We'd treat the rank as promising and unfinished.
+It ranks seventh in our table, with results from four boards. It was fourth until its first Arena Text score arrived: 1,492, measured at Medium effort. There's still no web development score, so we'd treat the rank as unfinished.
 
 ## The rival that matters
 

@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 title: Four days of Opus 5.6: the missing results arrive
 seo: Claude Opus 5.6 Independent Results: Epoch, WebDev, Agents
 description: Epoch AI and Arena have now measured Claude Opus 5.6. It ties for the lead on one board, misses it on two others, and saves money on nearly all of them.
@@ -6,16 +7,18 @@ date: 2026-12-25
 order: 1
 topic: rankings
 alt: Five vertical scales, four of them now filled with a marker and one still empty
-source: Agent Arena Index | https://arena.ai/leaderboard/agent | Current scores read through search listings on 25 December. The copy we could open directly is dated 6 December, before Opus 5.6
-source: WebDev Arena | https://arena.ai/leaderboard/code/webdev | Current scores read through search listings on 25 December. The copy we could open directly is dated 15 December, before Opus 5.6
+source: Agent Arena Index | https://arena.ai/leaderboard/agent | Read through search listings on 25 and 27 December. The copy we could open directly is dated 6 December, before Opus 5.6
+source: WebDev Arena | https://arena.ai/leaderboard/code/webdev | Read through search listings on 25 December; opened directly on 27 December, when the board was dated 23 December
 source: Arena coding agents | https://arena.ai/leaderboard/agent/code | Current scores read through search listings on 25 December. The copy we could open directly is dated 22 November, before Opus 5.6
 source: AI.info: Claude Opus 5.6 | https://ai.info/tracker/models/claude-opus-5-6 | Vote count, intervals and Epoch score as of 24 December 2026
 source: AI.info: Epoch Capabilities Index | https://ai.info/tracker/benchmarks/eci | All Epoch scores and intervals, as of 24 December 2026
 source: Artificial Analysis model leaderboard | https://artificialanalysis.ai/leaderboards/models | Read 25 December 2026
-faq: Is Claude Opus 5.6 now the best AI model? | It has the highest Intelligence Index score and ties for second on Epoch's index. GPT-6.3 Astra still leads Arena's text and web boards and ranks first overall on Vectofly, by less than a point.
-faq: Why is Opus 5.6 missing from Arena Text? | Arena waits until a model has enough votes before publishing a rating. The version of the text board we saw on 25 December did not yet include it.
+faq: Is Claude Opus 5.6 now the best AI model? | It has the highest Intelligence Index score and ties for second on Epoch's index. GPT-6.3 Astra still leads Arena's text and web boards and ranks first overall on Vectofly.
+faq: What did Opus 5.6 score on Arena Text? | 1,494 at Medium effort, on the board dated 24 December. We had not seen that result when this article was first published.
 source: Vectofly: our own result for this article | /our-studies#claude-opus-5-6-first-independent-results | Method and result; worked out from public figures on 25 December 2026
 ---
+> **Update, 27 December.** Opus 5.6 now has an Arena Text score: 1,494, taken at Medium effort. That moves it from second to third in our ranking, and it proves one of the predictions at the end of this article wrong. We've also been able to open Arena's web board, which confirms the 1,853 below. The rest of the article is as it stood on 25 December. [Read the new report](/research/data-report-27-december).
+
 On Wednesday we made three predictions about Claude Opus 5.6 and said they'd take a few weeks to settle. They took about a day. Here they are, marked.
 
 | What we said would settle it | What happened | Mark |
@@ -44,7 +47,7 @@ One and a half out of three, and the half is a generous one. That's a very good 
 
 On our own [leaderboard](/leaderboard), [Opus 5.6](/models/claude-opus-5-6) has lost its provisional mark and gone in at number two with a consensus score of 94.7. [Astra](/models/gpt-6-3-astra) stays first on 95.6. Don't read much into a gap that small.
 
-**How sure are we of the Arena numbers?** Less than we'd like. We read them in search listings, because the only copies of Arena's own pages we could open were saved before Opus 5.6 came out. As a check, we compared our figures for older models with those copies. On WebDev, 14 models appear in both and 13 are within three points. Astra has moved by 11. On the agent index, 13 appear in both and the largest difference is 29, over 17 days of new results. That's reassuring about the older models. It can't confirm the Opus 5.6 and Sonnet 5.6 scores, so check [Arena](https://arena.ai/leaderboard) before you rely on them.
+**How sure are we of the Arena numbers?** On 25 December, less than we'd like. We had read them in search listings, because the only copies of Arena's own pages we could open were saved before Opus 5.6 came out. As a check, we compared our figures for older models with those copies. On WebDev, 14 models appear in both and 13 are within three points. Astra has moved by 11. On the agent index, 13 appear in both and the largest difference is 29, over 17 days of new results. Two days later Arena's web board opened for us with a date of 23 December, and it shows 1,853 for Opus 5.6. The agent scores for Opus 5.6 and Sonnet 5.6 still come from listings of Arena's pages, so check [Arena](https://arena.ai/leaderboard) before you rely on those.
 
 ## The word everybody skipped
 

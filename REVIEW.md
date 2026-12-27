@@ -25,6 +25,9 @@ If the page is changed after that date, the tag comes off by itself until you re
 
 ## Articles
 
+- [ ] [27 December report: Opus 5.6 drops to third without getting worse](https://www.vectofly.com/research/data-report-27-december) `/research/data-report-27-december`
+- [ ] [The Hindi surcharge: what your language adds to an AI bill](https://www.vectofly.com/research/ai-token-cost-by-language) `/research/ai-token-cost-by-language`
+- [ ] [Before you let an AI agent into the old codebase](https://www.vectofly.com/research/coding-agents-copy-insecure-code) `/research/coding-agents-copy-insecure-code`
 - [ ] [Opus 5.6 or GPT-6.3 Astra? What December's results really show](https://www.vectofly.com/research/claude-opus-5-6-gpt-6-3-astra-december-leaders) `/research/claude-opus-5-6-gpt-6-3-astra-december-leaders`
 - [ ] [Why AI rankings disagree: one week, seven boards, four winners](https://www.vectofly.com/research/why-ai-leaderboards-disagree) `/research/why-ai-leaderboards-disagree`
 - [ ] [Token price is not task cost: the seven-fold gap between twins](https://www.vectofly.com/research/token-price-is-not-task-cost) `/research/token-price-is-not-task-cost`

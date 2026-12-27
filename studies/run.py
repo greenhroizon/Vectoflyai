@@ -3,7 +3,7 @@ Run from the project root:  python3 studies/run.py   ->  writes data/studies.jso
 Every simulation uses a fixed seed, so the results repeat exactly."""
 import json, math, random, re, glob, os
 from statistics import median
-M = json.load(open('data/models.json')); B = ['aa', 'eci', 'text', 'web', 'agent']; N = {m['slug']: m['name'] for m in M}; R = {}
+M = json.load(open('studies/models-2026-12-25.json')); B = ['aa', 'eci', 'text', 'web', 'agent']; N = {m['slug']: m['name'] for m in M}; R = {}
 def rng(n): return random.Random(20261225 + n)
 def consensus(ms, boards=B, w=None):
     w = w or {b: 1 for b in boards}; out = {}
@@ -144,6 +144,31 @@ R['27'] = {'tasks in 19h': {m['name']: int(19 * 60 / m['mins']) for m in M if m[
 # 28 best model as the price of a wrong answer rises
 H = {'Claude Fable 5.2': (79, 12), 'Claude Opus 5.6': (76, 7), 'Claude Sonnet 5.6': (72, 10), 'GPT-6.3 Astra': (65, 20), 'GPT-6.2 Sol': (62, 21), 'Gemini 4 Neon': (60, 6), 'Gemini 4 Carbon': (58, 5), 'Gemini Helium': (56, 8), 'Gemini 4 Hydrogen': (50, 4), 'Grok 4.7': (43, 11), 'GPT-6 Luna': (40, 47)}
 R['28'] = {f'wrong costs {p}': [(k, a - p * b) for k, (a, b) in sorted(H.items(), key=lambda x: -(x[1][0] - p * x[1][1]))] for p in (0, .5, 1, 3, 5, 10, 15)}
+# 29 where the ranking changes of 27 December came from (uses the 25 and 27 December readings)
+M2 = json.load(open('studies/models-2026-12-27.json')); old = {m['slug']: m for m in M}
+def ranks(ms): c = consensus(ms); o = order(c); return {k: 1 + sum(round(c[j], 1) > round(c[k], 1) for j in o) for k in o}, c
+s0, c0 = ranks(M)
+A1 = [dict(m) for m in M]
+for m in A1:
+    n = next(x for x in M2 if x['slug'] == m['slug'])
+    for b in B:
+        if m.get(b) is not None: m[b] = n[b]
+A2 = [dict(next(x for x in M2 if x['slug'] == m['slug'])) for m in M]
+s1_, c1 = ranks(A1); s2_, c2 = ranks(A2); s3_, c3 = ranks(M2)
+mv = lambda a, b: sum(abs(a[k] - b[k]) for k in a if k in b)
+NT = [dict(m) for m in M2]; next(m for m in NT if m['slug'] == 'claude-opus-5-6')['text'] = None; sN, cN = ranks(NT)
+AT = {}
+for t_ in (1494, 1500, 1503, 1505, 1510, 1520, 1530):
+    X = [dict(m) for m in M2]; next(m for m in X if m['slug'] == 'claude-opus-5-6')['text'] = t_; a, c = ranks(X); AT[t_] = [a['claude-opus-5-6'], round(c['claude-opus-5-6'], 1), round(c['claude-fable-5-2'], 1)]
+R['29'] = {'scores re-read': sum(m.get(b) is not None for m in M for b in B), 'changed': [(m['name'], b, m[b], n[b]) for m in M for n in M2 if n['slug'] == m['slug'] for b in B if m.get(b) is not None and m[b] != n[b]],
+ 'new cells': sum(m.get(b) is None and n[b] is not None for m in M for n in M2 if n['slug'] == m['slug'] for b in B), 'places moved by changed scores': mv(s0, s1_), 'by new scores': mv(s1_, s2_), 'by two new models': mv(s2_, s3_), 'models moved': sum(s0[k] != s3_[k] for k in s0),
+ 'opus without text': [sN['claude-opus-5-6'], round(cN['claude-opus-5-6'], 1)], 'opus by text score': AT, 'now': [(k, s3_[k], round(c3[k], 1), s0.get(k)) for k in order(c3)[:20]]}
+# 30 what language does to a support bill (output tokens cost five times input)
+tk = json.load(open('studies/language-tokens.json')); bill = lambda sys_, msg, rep, r, s: (sys_ * s + msg * r + 5 * rep * r) / (sys_ + msg + 5 * rep)
+R['30'] = {'ratios': tk, 'bill, all in the language': {}, 'bill, English instructions': {}}
+for l, v in tk.items(): R['30']['bill, all in the language'][l] = round(bill(1500, 100, 150, v['o200k_base'], v['o200k_base']), 2); R['30']['bill, English instructions'][l] = round(bill(1500, 100, 150, v['o200k_base'], 1), 2)
+# 31 warnings that sit together: see studies/risky_neighbours.py
+R['31'] = json.load(open('studies/risky-neighbours.json'))
 if os.path.exists('studies/except-survey.json'): R['13'] = json.load(open('studies/except-survey.json'))
 json.dump(R, open('data/studies.json', 'w'), indent=1, ensure_ascii=False)
 if __name__ == '__main__':

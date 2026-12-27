@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Why is Claude Fable 5.2 so expensive per task? | It charges the same per token as GPT-6.3 Astra but uses far more of them. A task averaged $32.67 on Fable and $8.71 on Astra in the same test.
 faq: What is Claude Fable 5.2 best for? | Long, unattended work with tools, where failing halfway costs more than the model does. It leads Arena's agent index by 53 points.
 ---
@@ -20,7 +21,7 @@ Fable answered about 79 of every hundred hard factual questions correctly, the b
 
 ## How it differs from Fable 5.1
 
-This was a real step. The agent score rose by 195 points and WebDev by 72, while the price came down from $10 in and $50 out to $8 and $40. Arena Text barely moved, so conversation wasn't where the work went.
+This was a real step. The agent score rose by 195 points and WebDev by 73, while the price came down from $10 in and $50 out to $8 and $40. Arena Text barely moved, so conversation wasn't where the work went.
 
 ## Our view
 

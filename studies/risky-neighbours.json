@@ -1,0 +1,86 @@
+{
+ "packages": 105,
+ "files": 25402,
+ "lines": 7123064,
+ "warnings": 722,
+ "packages with a warning": 74,
+ "files with a warning": 464,
+ "files with a warning %": 1.8,
+ "files with two or more": 138,
+ "warnings sharing a file %": 54.8,
+ "warnings with the same kind in the same file %": 47.0,
+ "expected by chance %": 26.1,
+ "chance 95% range": [
+  22.7,
+  29.5
+ ],
+ "flagged files with a flagged file beside them %": 64.0,
+ "top kinds": [
+  [
+   "B102 exec_used",
+   92
+  ],
+  [
+   "B301 blacklist",
+   89
+  ],
+  [
+   "B324 hashlib",
+   80
+  ],
+  [
+   "B307 blacklist",
+   72
+  ],
+  [
+   "B703 django_mark_safe",
+   57
+  ],
+  [
+   "B310 blacklist",
+   39
+  ],
+  [
+   "B104 hardcoded_bind_all_interfaces",
+   37
+  ],
+  [
+   "B608 hardcoded_sql_expressions",
+   37
+  ]
+ ],
+ "most": [
+  [
+   106,
+   "django"
+  ],
+  [
+   54,
+   "twisted"
+  ],
+  [
+   53,
+   "ansible_core"
+  ],
+  [
+   46,
+   "ipython"
+  ],
+  [
+   27,
+   "jinja2"
+  ],
+  [
+   26,
+   "luigi"
+  ],
+  [
+   23,
+   "distributed"
+  ],
+  [
+   22,
+   "sympy"
+  ]
+ ]
+}

@@ -1,18 +1,19 @@
 ---
+updated: 2026-12-27
 faq: Is GPT-6.3 Astra worth twice the token price of Opus 5.6? | For web apps, often yes, because its lead there is large. For analysis and written reasoning, Opus 5.6 scores higher and charges half as much per token.
-faq: Why does GPT-6.3 Astra feel slow? | At the setting Artificial Analysis tested, the first answer took more than three minutes. Lower effort settings respond much sooner and still suit most everyday requests.
+faq: Why does GPT-6.3 Astra feel slow? | At the setting Artificial Analysis tested, the first answer took almost three minutes. Lower effort settings respond much sooner and still suit most everyday requests.
 ---
 ## Where Astra is clearly ahead
 
 If you build things people look at in a browser, start here. Astra scored 1,938 on Arena WebDev, 85 points above [Claude Opus 5.6](/models/claude-opus-5-6). Second and third place on that board are only 33 points apart, so this isn't the usual photo finish. People shown two versions of the same small app picked Astra's clearly more often than not.
 
-It also leads Arena Text, by a more modest 24 points, and comes second for long jobs with tools. No other model we track is in the top three on all five boards.
+It also leads Arena Text, by a more modest 23 points, and comes second for long jobs with tools. No other model we track is in the top three on all five boards.
 
 ## The two things that should give you pause
 
 The first is confidence. On the knowledge test we [wrote about in December](/research/ai-hallucination-knowledge-vs-honesty), Astra gave about 20 wrong answers in every hundred questions. Opus 5.6 gave about seven. Astra knows plenty, but it would rather guess than say it isn't sure, so anything factual needs a second look.
 
-The second is waiting. The first answer took 192 seconds in the latest run, and the model writes at a gentle pace once it starts. That's fine for a job you leave running. In a live chat it would be painful at the same setting.
+The second is waiting. The first answer took 176 seconds in the latest run, and the model writes at a gentle pace once it starts. That's fine for a job you leave running. In a live chat it would be painful at the same setting.
 
 ## The bill is better than the price list suggests
 

@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Is Gemini 4 Carbon outdated? | It is only weeks old, but Gemini 4 Neon followed eight days later with a lower price and better scores on four of five boards.
 faq: What is Gemini 4 Carbon still good at? | Conversation. It is second on Arena Text, 11 points ahead of Neon, and it rarely states something false.
 ---
@@ -10,7 +11,7 @@ That leaves an excellent model with an awkward question hanging over it: who is 
 
 ## People like talking to it
 
-The best answer is Arena Text. Carbon has 1,528 there, second only to GPT-6.3 Astra, and 11 points above Neon. That's a slim margin, but it has held up through December. If you're writing for the public, or running a service where tone matters more than cleverness, Carbon has earned a place in the trial.
+The best answer is Arena Text. Carbon has 1,529 there, second only to GPT-6.3 Astra, and 11 points above Neon. That's a slim margin, but it has held up through December. If you're writing for the public, or running a service where tone matters more than cleverness, Carbon has earned a place in the trial.
 
 It's also one of the most trustworthy models we've seen on facts. At its high setting it gave roughly five wrong answers in a hundred. At medium, its hallucination rate was 4%, joint lowest of everything Artificial Analysis had tested. You pay for that with silence, since it passed on or hedged more than a third of the questions.
 

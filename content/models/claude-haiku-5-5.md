@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Is Claude Haiku 5.5 cheap? | Per token, yes, at $0.10 in and $0.50 out. Per finished task in the Artificial Analysis run, no: $2.28, twice what GPT-6.1 Terra cost.
 faq: What is Claude Haiku 5.5 good for? | Short jobs with long inputs and brief outputs, such as sorting, tagging and pulling facts from documents, at a low effort setting.
 ---
@@ -20,9 +21,9 @@ The trick is to keep it from thinking too much. Set the effort low, ask for shor
 
 [Muse Ember 1.1](/models/muse-ember-1-1) has similar token prices, scores three points higher and finished its tasks for nine cents. If you aren't already tied to Anthropic, test Ember alongside it. If you are, Haiku has the advantage of sitting behind the same account and tools as the larger Claude models, which makes it easy to pass hard cases upwards.
 
-## What we don't know
+## What voters made of it
 
-There are no Arena results for it in our data, so we have nothing to say about its chat manner, its web apps or its work with tools.
+Arena has now measured it three ways, and it's near the bottom each time: 1,424 for conversation, 1,595 for web apps and 1,111 for work with tools. That's where you'd expect a small model to be in a list of mostly large ones. It does suggest keeping it behind the scenes.
 
 ## Our view
 

@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: How fast is Gemini Helium? | The first answer came in about 28 seconds in the latest Artificial Analysis run, the quickest of any model scoring above 50, and it wrote at about 240 tokens per second in our earlier reading.
 faq: Is Gemini Helium better than Gemini 4 Hydrogen? | Yes on every board that has measured both, for the same token price.
 ---
@@ -16,9 +17,9 @@ It isn't quite the cheapest per job. [GPT-6.2 Sol](/models/gpt-6-2-sol) scores a
 
 ## What the newer results showed
 
-When we first listed it, Helium had only a couple of scores and ranked seventh. It now has all five and ranks twelfth. Nothing got worse. The later boards were simply tougher on it: tenth of eleven on Arena Text, eleventh for web apps and ninth for agents. It's a good example of why we mark new models as unsettled.
+When we first listed it, Helium had only a couple of scores and ranked seventh. With all five it dropped to twelfth, and it's now eighth, because we've since filled in missing scores for its rivals. Helium itself never changed: tenth of 25 on Arena Text, eleventh of 32 for web apps and ninth of 21 for agents. It's a good example of why we mark new models as unsettled.
 
-So the picture is of a model that reasons well for its price and isn't especially charming. People voting on ordinary chat answers preferred almost every rival, though the margins at that level are thin.
+So the picture is of a model that reasons well for its price and isn't especially charming. People voting on ordinary chat answers prefer the bigger Gemini and Claude models, though the margins at that level are thin.
 
 ## Our view
 

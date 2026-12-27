@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: What hardware does Kimi K3.1 Pro need? | A great deal. The files alone are about 1.56 terabytes, so it needs a server with many high-memory accelerators, not a workstation.
 faq: Can I use Kimi K3.1 Pro commercially? | Yes, for most businesses. The licence is based on MIT with extra conditions for very large companies, so read it if you have substantial revenue or a very large user base.
 ---
@@ -12,7 +13,7 @@ Epoch's index tells the same story in months. K3.1 Pro has 161 there, about what
 
 The model has 2.8 trillion parameters, and the download is about 1.56 terabytes. This isn't something you try on a spare machine over the weekend. You need serious hardware, and somebody whose job includes keeping it running.
 
-It's slow as well. Tasks took an average of 41.5 minutes, longer than any model we track except [Claude Fable 5.2](/models/claude-fable-5-2). Through an API they cost $4.55 each. [GPT-6.1 Terra](/models/gpt-6-1-terra) scored four points more for $1.08. Nobody should pick this model to save money.
+It's slow as well. Tasks took an average of 41 minutes, longer than any model we track except [Claude Fable 5.2](/models/claude-fable-5-2). Through an API they cost $4.55 each. [GPT-6.1 Terra](/models/gpt-6-1-terra) scored four points more for $1.08. Nobody should pick this model to save money.
 
 ## So why would you?
 

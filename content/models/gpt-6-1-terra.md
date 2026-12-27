@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Is GPT-6.1 Terra better value than Claude Haiku 5.5? | In the Artificial Analysis run, yes. Haiku's tokens cost a tenth as much, but its tasks cost twice as much and it scored 13 points lower.
 faq: When should I choose GPT-6.2 Sol over Terra? | Almost whenever quality matters. Sol costs six cents more per task and scores seven points higher.
 ---
@@ -12,11 +13,11 @@ Compare that with [Claude Haiku 5.5](/models/claude-haiku-5-5). Haiku's rate car
 
 Epoch's index puts Terra at 168. That's level with [Claude Opus 5.5](/models/claude-opus-5-5) and one point above [Gemini Helium](/models/gemini-helium), both of which beat it comfortably on the Intelligence Index. Epoch combines results from many benchmarks, and the two indexes don't always agree about smaller models. We'd call Terra a solid mid-level model that does well on standard tests, and we wouldn't expect it to feel like Opus.
 
-With tools it's weaker. It came 14th of 18 on the agent index, so long multi-step jobs aren't its strength.
+With tools it's weaker. It came 14th of 21 on the agent index, so long multi-step jobs aren't its strength.
 
 ## Slow to start
 
-The first answer took nearly three minutes in the tested setup, which is slower than models many times its price. The whole job took 18 minutes, so most of the delay is up front. For overnight processing you won't care. For a chat box, turn the effort right down or look at Helium.
+The first answer took about two and three-quarter minutes in the tested setup, which is slower than models many times its price. The whole job took 17 minutes, so most of the delay is up front. For overnight processing you won't care. For a chat box, turn the effort right down or look at Helium.
 
 ## The awkward neighbour
 

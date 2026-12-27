@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Why is GPT-6.2 Sol so cheap to run? | It uses few tokens. Its rates match Claude Sonnet 5.6, but a task averaged $1.14 against $7.96, for a score five points lower.
 faq: What should I not use GPT-6.2 Sol for? | Unchecked factual answers. It gave about 21 wrong answers per 100 on a hard knowledge test and rarely admitted doubt.
 ---
@@ -8,7 +9,7 @@ Look at a price list and Sol seems ordinary. Two dollars in, ten out, the same a
 
 To put that in context, [Gemini Helium](/models/gemini-helium) scores one point more and costs over three times as much per task. The cheapest model that beats 55 costs more than six times as much. The rates are ordinary, so the saving has to come from using fewer tokens to reach an answer.
 
-It's quick to finish too, at about 12 minutes a task, although the first answer took 100 seconds to appear.
+It's quick to finish too, at about 12 minutes a task, although the first answer took 93 seconds to appear.
 
 ## The catch
 
@@ -18,11 +19,11 @@ So match it to jobs where mistakes show themselves. Code that has tests. Data th
 
 ## Not much of an upgrade on paper
 
-Against GPT-6.1 Sol, the boards that measured both moved very little: one point on Epoch's index and four on WebDev. We have no Intelligence Index score for the older version, so we can't say whether the improvement is bigger elsewhere. The price didn't change.
+Against GPT-6.1 Sol, the boards that measured both moved very little: one point up on Epoch's index, six up on WebDev and 17 down on Arena Text. We have no Intelligence Index score for the older version, so we can't say whether the improvement is bigger elsewhere. The price didn't change.
 
 ## Gaps in the evidence
 
-It has no Arena Text score in our data. Arena has measured it as an agent, and the result cools us a little. In a copy of the board dated 6 December, it scored 1,209 and came last of the 15 models shown, though a typical task cost only $1.20. We haven't been able to open a newer copy, so we don't count that score in our ranking. For long jobs with tools, treat Sol as a cheap option and not a strong one.
+Arena Text has it at 1,465, 18th of the 25 models we list, so it isn't one people enjoy talking to. Arena has measured it as an agent too, and the result cools us a little. In a copy of the board dated 6 December, it scored 1,209 and came last of the 15 models shown, though a typical task cost only $1.20. We haven't been able to open a newer copy, so we don't count that score in our ranking. For long jobs with tools, treat Sol as a cheap option and not a strong one.
 
 ## Our view
 

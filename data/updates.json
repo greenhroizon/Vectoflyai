@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Fuller Arena results reshuffle the table",
+    "highlights": [
+      "Claude Opus 5.6 moves from second to third after its first Arena Text score, taken at Medium effort. Claude Fable 5.2 is second.",
+      "28 scores filled in, mostly from the lower part of Arena's text and web boards.",
+      "Two open-weight models added: Ling 3.3 Flash and Hy4.1 Flash."
+    ],
+    "items": [
+      "New readings from Arena Text (24 December), Arena WebDev and the agent index (23 December), Epoch AI (26 December) and Artificial Analysis (copy saved 26 December).",
+      "Of the 115 scores already in our data, 14 changed, none by more than two points.",
+      "Claude Sonnet 5.6 moves from fourth to seventh after a first Arena Text score, also at Medium effort. Gemini Helium moves from twelfth to eighth.",
+      "Amazon Ergo and Mistral Large 4 are ranked for the first time. We now track 43 models.",
+      "Correction: our earlier tables were missing lower scores for several models, which made those models look stronger than they were. GPT-6.2 Astra, GPT-6.1 Terra and GPT-6.2 Sol were the most affected.",
+      "Claude Opus 5.6's Arena WebDev score of 1,853 is now confirmed on a copy of Arena's own board. It had been read from search listings.",
+      "Our prediction that Opus 5.6 would enter Arena Text inside the top ten was wrong. The article now says so.",
+      "Not re-read this time: costs and speeds for 13 models in the lower part of the Artificial Analysis table, and Epoch scores for five models.",
+      "One data report and two research articles published, on what your language adds to an AI bill and on whether coding agents copy insecure code.",
+      "We now measure how quickly our pages load, using Clickio. It runs only for visitors who accept. The [privacy policy](/privacy) has the details."
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "Opus 5.6 joins the rankings at number two",
     "highlights": [

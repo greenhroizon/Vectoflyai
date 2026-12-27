@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: What information Vectofly collects, why, who receives it and the choices you have.
-updated: 2026-12-25
+updated: 2026-12-27
 legal: yes
 ---
 ## Who we are
@@ -16,9 +16,10 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 - **Email.** If you write to us, we receive your address and whatever you include in the message.
 - **Tool inputs.** Figures you enter in the cost calculator stay in your browser. Models you choose on the compare page appear in the page address, so they can be included in ordinary server logs.
 - **Display preference.** If you switch between light and dark themes, your choice is saved in your browser. The same is true when you close the notice about new data.
-- **Cookie choice.** We save whether you accepted or rejected advertising cookies, and when, in your browser.
+- **Cookie choice.** We save whether you accepted or rejected advertising cookies and page speed measurement, and when, in your browser.
 - **Advertising data.** We use Google AdSense. If you accept advertising cookies, Google and its partners may collect your IP address, browser and device details, the pages you view here and how you interact with ads.
-- **Analytics data.** We do not use an analytics service at present. If we add Google Analytics, it will load only for people who accept.
+- **Page speed data.** If you accept, a script from Clickio, a company that provides tools for publishers, measures how quickly our pages load and respond on your device. Clickio says its reports can be broken down by page, device type and browser. Because the script comes from Clickio's servers, Clickio also receives your IP address.
+- **Analytics data.** We do not use a service that counts or follows visitors at present. If we add Google Analytics, it will load only for people who accept.
 
 ## Why we use it
 
@@ -28,6 +29,7 @@ You can read Vectofly without an account, and we do not ask for your name or ema
 | Answer your message | Email | Legitimate interests, or steps you asked us to take |
 | Remember your theme | Display preference | Needed for a feature you asked for |
 | Remember your cookie choice | Cookie choice | Legitimate interests, so that we do not keep asking |
+| Find and fix slow pages | Page speed data | Consent |
 | Understand how the site is used, if we add analytics | Analytics data | Consent |
 | Show and measure advertising | Advertising data | Consent |
 
@@ -49,6 +51,10 @@ Google explains [how it uses information from sites that use its services](https
 
 If your browser sends a Global Privacy Control signal, we treat it as a rejection unless you choose otherwise here.
 
+## Page speed measurement
+
+We use Clickio's Web Vitals Monitoring to see how our pages perform for real visitors. **Its script does not load until you press Accept**, and it stops loading if you later reject. Clickio has its own [privacy policy](https://legal.clickio.com/PrivacyPolicy/).
+
 ## Analytics
 
 We do not use analytics cookies at present. If we add Google Analytics to see which pages are read, it will stay off until you accept, and we will update this policy. You can also block it with [Google's opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
@@ -58,6 +64,7 @@ We do not use analytics cookies at present. If we add Google Analytics to see wh
 - **Vercel**, which hosts the site
 - **Our email provider**, which stores messages you send us
 - **Google and its advertising partners**, for advertising, if you accept
+- **Clickio**, for page speed measurement, if you accept
 - **Authorities**, where the law requires it
 
 Prices and new-release data come from OpenRouter through our own server, so OpenRouter does not receive your IP address from this site. We do not sell personal information for money. Some US state laws treat sharing data for personalised ads as a "sale" or "sharing", and you can opt out through [Cookie settings](#cookie-settings).

@@ -1,7 +1,7 @@
 {
- "siteDescription": "Compare 41 AI models by independent benchmark scores, API price and real cost per task. Clear rankings, sourced research and free tools from Vectofly.",
+ "siteDescription": "Compare 43 AI models by independent benchmark scores, API price and real cost per task. Clear rankings, sourced research and free tools from Vectofly.",
  "researchDescription": "Original analysis of AI model rankings, prices and recent research papers, with every number traced to its source.",
- "heroAnswer": "**[GPT-6.3 Astra](/models/gpt-6-3-astra) ranks first**, with **[Claude Opus 5.6](/models/claude-opus-5-6) less than a point behind** after its first results from Epoch AI and Arena. Opus 5.6 has the highest Intelligence Index score, at 65. For value, look at [Gemini Helium](/models/gemini-helium), [GPT-6.2 Sol](/models/gpt-6-2-sol) and [Claude Sonnet 5.6](/models/claude-sonnet-5-6).",
+ "heroAnswer": "**[GPT-6.3 Astra](/models/gpt-6-3-astra) ranks first**, followed by **[Claude Fable 5.2](/models/claude-fable-5-2)** and **[Claude Opus 5.6](/models/claude-opus-5-6)**, which slipped to third when its first Arena Text score arrived. Opus 5.6 still has the highest Intelligence Index score, at 65. For value, look at [Gemini Helium](/models/gemini-helium), [GPT-6.2 Sol](/models/gpt-6-2-sol) and [Claude Sonnet 5.6](/models/claude-sonnet-5-6).",
  "topics": [
   {
    "slug": "rankings",
@@ -19,7 +19,7 @@
     {
      "h": "Where to begin",
      "p": [
-      "If you want the current picture, read our piece on [Opus 5.6's first independent results](/research/claude-opus-5-6-first-independent-results). If you're weighing up models you can download, go to [how far behind open-weight models are](/research/open-weight-models-gap)."
+      "If you want the current picture, read [our 27 December report](/research/data-report-27-december). If you're weighing up models you can download, go to [how far behind open-weight models are](/research/open-weight-models-gap)."
      ]
     }
    ]
@@ -164,10 +164,17 @@
  ],
  "newest": [
   {
+   "name": "Ling 3.3 Flash",
+   "date": "2026-12-25",
+   "in": null,
+   "out": null,
+   "ctx": 1048576
+  },
+  {
    "name": "Tencent Hy4.1 Flash",
    "date": "2026-12-24",
-   "in": 0.035,
-   "out": 0.1405,
+   "in": 0.07,
+   "out": 0.281,
    "ctx": 1050000
   },
   {
@@ -274,7 +281,7 @@
  "homeFaq": [
   [
    "What is the best AI model right now?",
-   "On the evidence we had on 25 December 2026, GPT-6.3 Astra ranks first across our five boards, with Claude Opus 5.6 less than a point behind. Opus 5.6 has the highest single score on the Artificial Analysis Intelligence Index. The best one for you depends on the task, your budget and how long you can wait."
+   "On the evidence we had on 27 December 2026, GPT-6.3 Astra ranks first across our five boards, with Claude Fable 5.2 second and Claude Opus 5.6 third. Opus 5.6 has the highest single score on the Artificial Analysis Intelligence Index. The best one for you depends on the task, your budget and how long you can wait."
   ],
   [
    "What is the best AI model for coding?",
@@ -286,7 +293,7 @@
   ],
   [
    "What is the best open-weight AI model?",
-   "Kimi K3.1 Pro, with 43 on the Intelligence Index, is the strongest model we track whose weights you can download today. DeepSeek V4.1 Flash 1214 is next at 40, with a permissive MIT licence. MiniMax M4 and Kimi K3.2 Flash score about the same, but their weights had been promised and not released when we last checked."
+   "Kimi K3.1 Pro, with 43 on the Intelligence Index, is the strongest model we track whose weights you can download today. Ling 3.3 Flash is next at 41, though it needs a large server, and DeepSeek V4.1 Flash 1214 follows at 40. Both have a permissive MIT licence. MiniMax M4 and Kimi K3.2 Flash score about the same, but their weights had been promised and not released when we last checked."
   ],
   [
    "How often is Vectofly updated?",
@@ -302,7 +309,7 @@
   ],
   [
    "Is GPT-6.3 Astra better than Claude Opus 5.6?",
-   "They are very close. Astra leads for web apps and in public voting. Opus 5.6 leads on the Intelligence Index and costs half as much per token. They tie on Epoch's index."
+   "For web apps and in public voting, yes. Opus 5.6 leads on the Intelligence Index and costs half as much per token. They tie on Epoch's index. Astra ranks first overall and Opus 5.6 third."
   ],
   [
    "What is the cheapest good AI model?",
@@ -424,23 +431,24 @@
    "text": "We work out how each model does against its rivals, update the ranks and write down what changed."
   }
  ],
- "moversIntro": "Compared with our 23 December rankings. Most of the change comes from new results for Claude Opus 5.6, Claude Sonnet 5.6 and Gemini Helium. A model can slip without getting worse when stronger rivals are added.",
+ "moversIntro": "Compared with our 25 December rankings. Almost all of the change comes from scores we could read for the first time, mostly on Arena's text and web boards. Existing scores moved by two points at most. [See the breakdown](/research/data-report-27-december).",
  "movers": {
-  "claude-opus-5-6": "Scored 175 on Epoch's index, 1,853 on Arena WebDev and 1,367 on the agent index.",
-  "claude-fable-5-2": "Still first for agents, but Opus 5.6 now ranks above it overall.",
-  "claude-sonnet-5-6": "Scored 169 on Epoch's index and 1,344 for agents, at $2 in and $10 out.",
-  "gemini-4-neon": "Its scores held steady. Two new Claude models moved in ahead of it.",
-  "gpt-6-2-sol": "A new WebDev score of 1,755 put it up against tougher rivals.",
-  "gemini-helium": "New results on three more boards. Its agent score of 1,283 pulled its average down.",
-  "kimi-k3-2-flash": "Rose to 1,780 on WebDev, but its first agent score was lower.",
-  "minimax-m4": "Ranked for the first time, with new WebDev and agent scores.",
-  "muse-wonder-full": "New to our list, with results from two boards."
+  "claude-opus-5-6": "Its first Arena Text score, 1,494 at Medium effort, cost it second place. No other score fell.",
+  "claude-fable-5-2": "Unchanged itself. It moves up because Opus 5.6 slipped.",
+  "claude-sonnet-5-6": "A first text score of 1,492, also at Medium effort, pulled its average down.",
+  "gemini-helium": "No real change in its scores. Several rivals fell once their missing results were added.",
+  "gpt-6-2-astra": "A text score of 1,459 joined its stronger results.",
+  "gpt-6-1-terra": "New text and web scores put it up against stronger rivals.",
+  "claude-fable-5-1": "Gained places as others were measured more fully.",
+  "amazon-ergo": "Ranked for the first time, with results from three boards.",
+  "hy4-1-flash": "New to our list, with results from two Arena boards.",
+  "mistral-large-4": "Ranked for the first time, with results from four boards."
  },
  "state": [
   {
    "h": "The state of AI models this week",
    "p": [
-    "Two companies are sharing the top of the table this Christmas. OpenAI's GPT-6.3 Astra, released on 11 December, still leads both of Arena's main public voting boards. Anthropic's Claude Opus 5.6, released ten days later, leads the Intelligence Index and has just tied Astra on Epoch AI's index. On our consensus score there is less than a point between them. [We go through the new results here](/research/claude-opus-5-6-first-independent-results).",
+    "Two companies are sharing the top of the table this Christmas. OpenAI's GPT-6.3 Astra, released on 11 December, still leads both of Arena's main public voting boards. Anthropic's Claude Opus 5.6, released ten days later, leads the Intelligence Index and has just tied Astra on Epoch AI's index. On our consensus score Astra stays first, and Claude Fable 5.2 has moved between them after Opus 5.6 received a modest first score for conversation. [Our 27 December report explains why that matters less than it sounds](/research/data-report-27-december).",
     "Behind them, the more interesting contest is on price. Claude Sonnet 5.6, Gemini 4 Neon and Gemini Helium all score between 55 and 59 on the Intelligence Index, and all charge less per token than either flagship. Claude Opus 5.5, a flagship launched in September at $4 per million input tokens, scores 55. Helium matches it for $1.50.",
     "Below that, the bargain end keeps improving. DeepSeek's December update scores 40 for $0.15 per million input tokens, and you can download it under an MIT licence. It would not be our choice for a hard problem, but a great deal of everyday work is not a hard problem."
    ]
@@ -448,7 +456,7 @@
   {
    "h": "What to watch next",
    "p": [
-    "Claude Opus 5.6 has not yet appeared on Arena Text, the board that shows whether people enjoy a model's answers. That is the one result missing from our comparison at the top.",
+    "Claude Opus 5.6 and Sonnet 5.6 have been tried on Arena Text only at Medium effort. If Arena adds a higher setting, both could climb again. xAI's Grok 4.8 is also expected as a beta, but nobody outside can use it yet, so we don't list it.",
     "Two makers have promised to release the weights of strong models: MiniMax for M4, and Moonshot for Kimi K3.2 Flash. If they do, there will be more good options for teams that want to run a model themselves. Until the files appear, we list both as promised and no more.",
     "Safety testing is becoming news in its own right. The evaluation group METR has published a detailed account of the weaknesses it found in Anthropic's internal monitoring. We explain [what it found and what it didn't](/research/metr-anthropic-assessment)."
    ]
@@ -461,7 +469,7 @@
   },
   {
    "lab": "Anthropic",
-   "text": "Three of the top four places. Opus 5.6 is the strongest on exams, Fable 5.2 the strongest agent, and Sonnet 5.6 the one to try first if you are watching the budget."
+   "text": "Second and third place, and four of the top seven. Opus 5.6 is the strongest on exams, Fable 5.2 the strongest agent, and Sonnet 5.6 the one to try first if you are watching the budget."
   },
   {
    "lab": "Google",

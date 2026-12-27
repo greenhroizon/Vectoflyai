@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Should I move from Claude Opus 5.5 to 5.6? | For analysis, yes: ten points on the Intelligence Index for the same token price. If you run long agent jobs, test first, because 5.6 scored slightly lower than 5.5 on Arena's agent index.
 faq: Is Claude Opus 5.6 good at admitting it doesn't know? | Better than most. On AA-Omniscience it gave about 7 wrong answers per 100 questions, against about 20 for GPT-6.3 Astra.
 ---
@@ -14,7 +15,7 @@ It trails [GPT-6.3 Astra](/models/gpt-6-3-astra) by 85 points for building web a
 
 The agent result is odd. Opus 5.5 scored 1,388 and Opus 5.6 scored 1,367. A 21-point dip isn't dramatic and the newer model has had only a few days of testing, so we'd wait before reading much into it. Still, if you run 5.5 in a working agent today, compare the two before switching.
 
-There's also no Arena Text score yet, so nobody can say how ordinary readers rate its conversation.
+In open conversation it's middling so far. Arena Text gives it 1,494, just behind Opus 5.5, but that was measured at Medium effort while most of its rivals were entered higher. It's also the reason Opus 5.6 is third in our table and not second. [We explain that here](/research/data-report-27-december).
 
 ## Watch the effort setting
 

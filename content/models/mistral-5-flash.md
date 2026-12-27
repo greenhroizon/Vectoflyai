@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: What licence does Mistral 5 Flash use? | Mistral's own licence for its Mistral 5 models, not a standard open-source one. Read its terms before you use the model commercially.
 faq: Is Mistral 5 Flash finished? | It was released as a preview on 17 December 2026, so its behaviour and scores may still change.
 ---
@@ -10,13 +11,13 @@ For European organisations there's a further attraction that no benchmark record
 
 ## Against its obvious rival
 
-[DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) is the comparison most people will make. DeepSeek scores three points higher on the Intelligence Index and 45 points higher for web apps, and its MIT licence asks almost nothing of you. Mistral finishes sooner, at 15 minutes to DeepSeek's 23, and its tasks were 20 cents cheaper.
+[DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) is the comparison most people will make. DeepSeek scores three points higher on the Intelligence Index and 44 points higher for web apps, and its MIT licence asks almost nothing of you. Mistral finishes sooner, at 15 minutes to DeepSeek's 23, and its tasks were 20 cents cheaper.
 
 If quality decides it, choose DeepSeek. If time or origin decides it, Mistral has a case.
 
 ## Weak at building pages
 
-It's 20th of the 21 models we list on Arena WebDev, with only its smaller sibling below. We wouldn't use it for front-end work. That leaves plenty it can do, such as classification, extraction, internal search, translation drafts and first passes over documents.
+It's 22nd of the 32 models we list on Arena WebDev, and 20th of 25 on Arena Text. We wouldn't use it for front-end work. That leaves plenty it can do, such as classification, extraction, internal search, translation drafts and first passes over documents.
 
 ## It's a preview
 

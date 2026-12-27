@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-27
 faq: Can I download Kimi K3.2 Flash? | Not yet, as far as we can find. Moonshot has promised the weights but had not released them when we last checked.
 faq: Can I use Kimi K3.2 Flash through an API? | Only by request. Moonshot has published a price of $0.30 in and $1.20 out per million tokens, but the public API was not open on 25 December 2026.
 ---
@@ -10,7 +11,7 @@ Voters on that board see two web apps and choose one, so this is a judgement abo
 
 ## It isn't that good at everything
 
-On the Intelligence Index it has 44, about where the larger [Kimi K3.1 Pro](/models/kimi-k3-1-pro) sits and well short of the leaders. On the agent index it came 17th of 18. Put those next to the WebDev score and you get a specialist: strong at producing a page in one go, much less so when a job needs many steps and course corrections.
+On the Intelligence Index it has 44, about where the larger [Kimi K3.1 Pro](/models/kimi-k3-1-pro) sits and well short of the leaders. On the agent index it came 17th of 21. Put those next to the WebDev score and you get a specialist: strong at producing a page in one go, much less so when a job needs many steps and course corrections.
 
 That's worth remembering if you plan to use it inside a coding agent. Writing a component and repairing a build across twenty files are different skills.
 

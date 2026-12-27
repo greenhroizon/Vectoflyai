@@ -2,7 +2,7 @@
 title: How we rank AI models
 seo: How Vectofly Ranks AI Models: Methodology
 description: The sources, the arithmetic and the limits behind the Vectofly consensus score.
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 ## The short version
 
@@ -24,7 +24,7 @@ Each one is described in [Benchmarks explained](/benchmarks).
 
 ## Why we do not average the scores
 
-The Intelligence Index runs from roughly 15 to 65 for current models. Arena WebDev runs from about 1,600 to 1,940. Any formula that adds those together needs a conversion rate, and the choice of rate quietly decides the winner.
+The Intelligence Index runs from roughly 15 to 65 for current models. Arena WebDev runs from about 1,570 to 1,940. Any formula that adds those together needs a conversion rate, and the choice of rate quietly decides the winner.
 
 Counting wins avoids that problem. We only ask which of two models did better on the same test, which each board is built to answer.
 
@@ -36,8 +36,8 @@ Take [Gemini 4 Neon](/models/gemini-4-neon) and [Claude Opus 5.5](/models/claude
 |---|---:|---:|---|
 | Intelligence Index | 59 | 55 | Neon |
 | Epoch Capabilities Index | 171 | 168 | Neon |
-| Arena Text | 1,517 | 1,503 | Neon |
-| Arena WebDev | 1,761 | 1,820 | Opus 5.5 |
+| Arena Text | 1,518 | 1,503 | Neon |
+| Arena WebDev | 1,762 | 1,820 | Opus 5.5 |
 | Arena Agent | 1,337 | 1,388 | Opus 5.5 |
 
 Neon wins three of five, so it earns 0.6 from this matchup and Opus 5.5 earns 0.4. We repeat that for every rival and take the average.
@@ -50,10 +50,12 @@ A model needs results from at least two boards to receive a rank. With only one,
 
 Many models can be run at different reasoning levels. We use the highest-scoring setting a board has published for each model, because that is what the boards themselves headline. Higher settings cost more and take longer, which is why we also show cost per task.
 
+This can be unfair to a model that a board has tried only at a lower setting. On 24 December, for example, Arena Text listed Claude Opus 5.6 at Medium while most of its rivals were at High or above. We use the score anyway, because leaving it out would mean choosing which results count, and we say so where it affects a rank.
+
 ## What this method cannot do
 
 - **It ignores the size of a win.** Beating a rival by one point counts the same as beating it by fifty.
-- **Boards test different groups of models.** We only see complete Arena results for the strongest entries, so models that appear there face tougher opposition.
+- **Boards test different groups of models.** Since 27 December we read Arena's text and web boards in full, down to the smallest models we list. We still see only part of the agent index, so a model with a score there faces tougher opposition than one without.
 - **Three of the five boards come from one organisation.** Arena's boards measure different things, but they share a platform and an audience.
 - **It inherits every flaw in the sources**, including leaked test questions and noisy votes.
 

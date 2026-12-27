@@ -57,4 +57,10 @@ Without them, the default images are used. The drawings for the first 25 article
 
 ## Our own studies
 
-`python3 studies/run.py` recalculates the results behind the articles and writes `data/studies.json`. The list shown at `/our-studies` is in `studies/about.json`. After a data update, run it again and check the figures quoted in the articles.
+`python3 studies/run.py` recalculates the results behind the articles and writes `data/studies.json`. The list shown at `/our-studies` is in `studies/about.json`. Studies 1 to 28 read the saved scores in `studies/models-2026-12-25.json`, so their results stay the same as in the articles. After a data update, save a new copy for any new study.
+
+`studies/risky_neighbours.py` needs `bandit`, and `studies/language_tokens.mjs` needs `gpt-tokenizer`. Both save their results in `studies/`.
+
+## Page speed measurement
+
+`clickioTag` in `site.config.json` holds the Clickio Web Vitals script. It loads only after a visitor accepts. Set it to an empty string to remove it.
