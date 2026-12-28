@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: How is Muse Ember 1.1 so cheap? | It has the lowest blended token price we track and uses few tokens per job. A task averaged about nine cents.
 faq: Can I download Muse Ember 1.1? | No. It is available only through an API. Meta's open-weight option at a similar size is Muse Glimmer 1.5, which scores six points lower.
 ---
@@ -11,7 +11,7 @@ Differences that large change what's worth doing. At a dollar a job, you think t
 
 ## It's fast as well
 
-It began answering in about 14 seconds and finished in about seven minutes. Only one model we track gets through a task sooner. For something that sits inside another program, tagging, routing, summarising or checking, that combination is hard to argue with.
+It began answering in about 12 seconds and finished in about seven minutes. Of the models we track, only Step 5 gets through a task sooner. For something that sits inside another program, tagging, routing, summarising or checking, that combination is hard to argue with.
 
 ## What 37 gets you
 

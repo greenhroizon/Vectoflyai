@@ -25,6 +25,9 @@ If the page is changed after that date, the tag comes off by itself until you re
 
 ## Articles
 
+- [ ] [We cut a file from 17,837 tokens to 2,949. The format was the small part](https://www.vectofly.com/research/best-file-format-for-ai-tokens) `/research/best-file-format-for-ai-tokens`
+- [ ] [You asked for an AI toolkit and got wave physics](https://www.vectofly.com/research/ai-invented-package-names) `/research/ai-invented-package-names`
+- [ ] [The AI judge changed its mind. Nothing else had changed](https://www.vectofly.com/research/ai-judge-changes-its-mind) `/research/ai-judge-changes-its-mind`
 - [ ] [27 December report: Opus 5.6 drops to third without getting worse](https://www.vectofly.com/research/data-report-27-december) `/research/data-report-27-december`
 - [ ] [The Hindi surcharge: what your language adds to an AI bill](https://www.vectofly.com/research/ai-token-cost-by-language) `/research/ai-token-cost-by-language`
 - [ ] [Before you let an AI agent into the old codebase](https://www.vectofly.com/research/coding-agents-copy-insecure-code) `/research/coding-agents-copy-insecure-code`

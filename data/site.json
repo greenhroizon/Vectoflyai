@@ -19,7 +19,7 @@
     {
      "h": "Where to begin",
      "p": [
-      "If you want the current picture, read [our 27 December report](/research/data-report-27-december). If you're weighing up models you can download, go to [how far behind open-weight models are](/research/open-weight-models-gap)."
+      "If you want the current picture, read [our 27 December report](/research/data-report-27-december), which still holds. If you're weighing up models you can download, go to [how far behind open-weight models are](/research/open-weight-models-gap)."
      ]
     }
    ]
@@ -40,7 +40,7 @@
     {
      "h": "Where to begin",
      "p": [
-      "Read [why token price is not task cost](/research/token-price-is-not-task-cost) first, then use the [cost calculator](/cost-calculator) with figures from your own logs."
+      "Read [why token price is not task cost](/research/token-price-is-not-task-cost) first, then use the [cost calculator](/cost-calculator) with figures from your own logs. If you send tables or exports to a model, [trimming the file](/research/best-file-format-for-ai-tokens) may be the easiest saving you have."
      ]
     }
    ]
@@ -154,7 +154,7 @@
   {
    "need": "Quick answers at high quality",
    "slug": "gemini-helium",
-   "why": "55 on the Intelligence Index with a first answer in about 28 seconds, the quickest of any model scoring above 50."
+   "why": "55 on the Intelligence Index with a first answer in about 29 seconds, the quickest of any model scoring above 50."
   },
   {
    "need": "Running a model yourself",
@@ -431,7 +431,7 @@
    "text": "We work out how each model does against its rivals, update the ranks and write down what changed."
   }
  ],
- "moversIntro": "Compared with our 25 December rankings. Almost all of the change comes from scores we could read for the first time, mostly on Arena's text and web boards. Existing scores moved by two points at most. [See the breakdown](/research/data-report-27-december).",
+ "moversIntro": "No model has changed rank since our update of 27 December. This table shows what moved between 25 and 27 December. Almost all of the change comes from scores we could read for the first time, mostly on Arena's text and web boards. Existing scores moved by two points at most. [See the breakdown](/research/data-report-27-december).",
  "movers": {
   "claude-opus-5-6": "Its first Arena Text score, 1,494 at Medium effort, cost it second place. No other score fell.",
   "claude-fable-5-2": "Unchanged itself. It moves up because Opus 5.6 slipped.",

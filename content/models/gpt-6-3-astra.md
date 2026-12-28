@@ -1,7 +1,7 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Is GPT-6.3 Astra worth twice the token price of Opus 5.6? | For web apps, often yes, because its lead there is large. For analysis and written reasoning, Opus 5.6 scores higher and charges half as much per token.
-faq: Why does GPT-6.3 Astra feel slow? | At the setting Artificial Analysis tested, the first answer took almost three minutes. Lower effort settings respond much sooner and still suit most everyday requests.
+faq: Why does GPT-6.3 Astra feel slow? | At the setting Artificial Analysis tested, the first answer took almost two and a half minutes. Lower effort settings respond much sooner and still suit most everyday requests.
 ---
 ## Where Astra is clearly ahead
 
@@ -13,7 +13,7 @@ It also leads Arena Text, by a more modest 23 points, and comes second for long 
 
 The first is confidence. On the knowledge test we [wrote about in December](/research/ai-hallucination-knowledge-vs-honesty), Astra gave about 20 wrong answers in every hundred questions. Opus 5.6 gave about seven. Astra knows plenty, but it would rather guess than say it isn't sure, so anything factual needs a second look.
 
-The second is waiting. The first answer took 176 seconds in the latest run, and the model writes at a gentle pace once it starts. That's fine for a job you leave running. In a live chat it would be painful at the same setting.
+The second is waiting. The first answer took 146 seconds in the latest run, and the model writes at a gentle pace once it starts. That's fine for a job you leave running. In a live chat it would be painful at the same setting.
 
 ## The bill is better than the price list suggests
 

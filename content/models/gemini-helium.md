@@ -1,11 +1,11 @@
 ---
-updated: 2026-12-27
-faq: How fast is Gemini Helium? | The first answer came in about 28 seconds in the latest Artificial Analysis run, the quickest of any model scoring above 50, and it wrote at about 240 tokens per second in our earlier reading.
+updated: 2026-12-28
+faq: How fast is Gemini Helium? | The first answer came in about 29 seconds in the latest Artificial Analysis run, the quickest of any model scoring above 50, and it wrote at about 240 tokens per second in our earlier reading.
 faq: Is Gemini Helium better than Gemini 4 Hydrogen? | Yes on every board that has measured both, for the same token price.
 ---
 ## Built for people who are waiting
 
-Most strong models make you sit and watch a spinner. Helium started answering in about 28 seconds at the setting tested, when others with similar scores took a minute or more. Once it starts, it's the fastest writer of the leading models we [looked at](/research/latency-and-speed-ai-models). A task was finished in 12 minutes.
+Most strong models make you sit and watch a spinner. Helium started answering in about 29 seconds at the setting tested, when others with similar scores took a minute or more. Once it starts, it's the fastest writer of the leading models we [looked at](/research/latency-and-speed-ai-models). A task was finished in 13 minutes.
 
 If a person is on the other end, that changes how a product feels more than three extra points on an exam ever will.
 

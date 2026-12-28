@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Is MiniMax M4 open source? | Not yet in any practical sense. MiniMax describes it as open-weight, but we could not find downloadable files when we last checked.
 faq: How does MiniMax M4 compare with GPT-6.1 Terra? | Terra scores four points higher and costs less per task, although M4's token price is lower.
 ---
@@ -7,7 +7,7 @@ faq: How does MiniMax M4 compare with GPT-6.1 Terra? | Terra scores four points 
 
 M4 costs $0.80 in and $3.10 out and scores 43 on the Intelligence Index. No model you can buy through an open API today scores higher for a lower token price in our data, so on a chart of price against quality it looks like an easy win.
 
-The finished job is less flattering. A task averaged $1.80 and took 34 minutes. [GPT-6.1 Terra](/models/gpt-6-1-terra) has a higher token price, yet it scored 47 for $1.08 in 17 minutes. M4 uses more words to reach a slightly weaker answer.
+The finished job is less flattering. A task averaged $1.80 and took 38 minutes. [GPT-6.1 Terra](/models/gpt-6-1-terra) has a higher token price, yet it scored 47 for $1.08 in 15 minutes. M4 uses more words to reach a slightly weaker answer.
 
 That doesn't rule it out. If your work is mostly reading, say, pulling fields out of long contracts, you pay mainly for input and M4's low rate counts. If your work is mostly reasoning, Terra or [GPT-6.2 Sol](/models/gpt-6-2-sol) should come out ahead.
 

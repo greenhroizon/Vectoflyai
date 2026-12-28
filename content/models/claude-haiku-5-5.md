@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Is Claude Haiku 5.5 cheap? | Per token, yes, at $0.10 in and $0.50 out. Per finished task in the Artificial Analysis run, no: $2.28, twice what GPT-6.1 Terra cost.
 faq: What is Claude Haiku 5.5 good for? | Short jobs with long inputs and brief outputs, such as sorting, tagging and pulling facts from documents, at a low effort setting.
 ---
 ## A lesson in reading price tags
 
-Haiku 5.5 charges ten cents per million tokens in and fifty cents out. Only two models we track list a lower blended price. Then you look at what it cost to finish a task: $2.28, more than 14 of the 30 models with that figure, including [GPT-6.2 Sol](/models/gpt-6-2-sol), whose tokens cost twenty times as much and which scored 20 points higher.
+Haiku 5.5 charges ten cents per million tokens in and fifty cents out. Only two models we track list a lower blended price. Then you look at what it cost to finish a task: $2.28, more than 15 of the 30 models with that figure, including [GPT-6.2 Sol](/models/gpt-6-2-sol), whose tokens cost twenty times as much and which scored 20 points higher.
 
-The explanation is length. Asked to reason at its highest setting, a small model can go round in circles for a very long time, and every lap is billed. It took almost three minutes to begin answering.
+The explanation is length. Asked to reason at its highest setting, a small model can go round in circles for a very long time, and every lap is billed. It took three minutes to begin answering.
 
 ## Which doesn't make it useless
 

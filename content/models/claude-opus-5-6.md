@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Should I move from Claude Opus 5.5 to 5.6? | For analysis, yes: ten points on the Intelligence Index for the same token price. If you run long agent jobs, test first, because 5.6 scored slightly lower than 5.5 on Arena's agent index.
 faq: Is Claude Opus 5.6 good at admitting it doesn't know? | Better than most. On AA-Omniscience it gave about 7 wrong answers per 100 questions, against about 20 for GPT-6.3 Astra.
 ---
@@ -19,7 +19,7 @@ In open conversation it's middling so far. Arena Text gives it 1,494, just behin
 
 ## Watch the effort setting
 
-This is the detail that trips people up. At its maximum setting Opus 5.6 took about two and a half minutes to begin answering, and tasks averaged $11.54, among the highest we track. One notch lower, an earlier reading had it answering in under half a minute. We'd start at that lower setting and only go up for problems that defeat it. Our piece on [reasoning effort](/research/reasoning-effort-is-it-worth-it) shows how little the last notch tends to buy.
+This is the detail that trips people up. At its maximum setting Opus 5.6 took about three minutes to begin answering, and tasks averaged $11.54, among the highest we track. One notch lower, an earlier reading had it answering in under half a minute. We'd start at that lower setting and only go up for problems that defeat it. Our piece on [reasoning effort](/research/reasoning-effort-is-it-worth-it) shows how little the last notch tends to buy.
 
 ## Our view
 

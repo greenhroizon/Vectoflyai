@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Is Gemini 4 Carbon outdated? | It is only weeks old, but Gemini 4 Neon followed eight days later with a lower price and better scores on four of five boards.
 faq: What is Gemini 4 Carbon still good at? | Conversation. It is second on Arena Text, 11 points ahead of Neon, and it rarely states something false.
 ---
@@ -17,7 +17,7 @@ It's also one of the most trustworthy models we've seen on facts. At its high se
 
 ## The cost problem
 
-A task averaged $8.75 and took 29 minutes. Helium finished the same kind of work, to the same score, for $3.80 in 12 minutes. We can't find a way to make that look good for Carbon on anything that runs at volume.
+A task averaged $8.75 and took 30 minutes. Helium finished the same kind of work, to the same score, for $3.80 in 13 minutes. We can't find a way to make that look good for Carbon on anything that runs at volume.
 
 ## A curious result with tools
 

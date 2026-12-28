@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Should I use Gemini 4 Neon or Gemini 4 Carbon? | Neon, in most cases. It scores higher on four of our five boards and costs less per token. Carbon keeps a small lead in Arena's text voting.
 faq: What is Gemini 4 Neon's main weakness? | Web development. It is ninth of 32 on Arena WebDev, 176 points behind GPT-6.3 Astra.
 ---
@@ -15,7 +15,7 @@ Asked a hundred hard factual questions, Neon got about six wrong. [GPT-6.3 Astra
 
 ## Price and pace
 
-At $3 in and $15 out, it's well under half the token price of Astra. Tasks averaged $7.54, which is a little less than [Claude Sonnet 5.6](/models/claude-sonnet-5-6) for the same Intelligence Index score. The first answer arrived in about 56 seconds. Among the five models scoring 59 or more, that's the quickest, and Astra and the two bigger Claude models take well over twice as long.
+At $3 in and $15 out, it's well under half the token price of Astra. Its tasks are another matter. They averaged $10.81 in the reading of 28 December, up from $7.54 a few days before, and Artificial Analysis gave no reason that we could find. At the new figure Neon costs more per task than Astra, and more than [Claude Sonnet 5.6](/models/claude-sonnet-5-6), which has the same Intelligence Index score. The first answer arrived in about 52 seconds. Among the five models scoring 59 or more, that's the quickest, and Astra and the two bigger Claude models take well over twice as long.
 
 ## Where we'd look elsewhere
 

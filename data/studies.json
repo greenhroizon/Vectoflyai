@@ -737,9 +737,9 @@
   ]
  },
  "20": {
-  "source entries": 113,
+  "source entries": 124,
   "distinct papers": {
-   "main text or part": 21,
+   "main text or part": 27,
    "summary": 5,
    "full": 4,
    "title only": 2
@@ -1967,6 +1967,299 @@
     "sympy"
    ]
   ]
+ },
+ "32": {
+  "rows": 100,
+  "short fields": {
+   "tokens": {
+    "JSON, indented": 6541,
+    "JSON, one line": 4437,
+    "YAML": 5321,
+    "XML": 7937,
+    "HTML table": 5978,
+    "Markdown table": 3354,
+    "CSV": 2949,
+    "Tab-separated": 2945
+   },
+   "times CSV": {
+    "JSON, indented": 2.22,
+    "JSON, one line": 1.5,
+    "YAML": 1.8,
+    "XML": 2.69,
+    "HTML table": 2.03,
+    "Markdown table": 1.14,
+    "CSV": 1,
+    "Tab-separated": 1
+   },
+   "older tokenizer, times CSV": {
+    "JSON, indented": 2.22,
+    "JSON, one line": 1.5,
+    "YAML": 1.8,
+    "XML": 2.69,
+    "HTML table": 2.02,
+    "Markdown table": 1.14,
+    "CSV": 1,
+    "Tab-separated": 1
+   }
+  },
+  "one long text field": {
+   "tokens": {
+    "JSON, indented": 18390,
+    "JSON, one line": 17173,
+    "YAML": 17572,
+    "XML": 19683,
+    "HTML table": 18704,
+    "Markdown table": 17015,
+    "CSV": 16581,
+    "Tab-separated": 16601
+   },
+   "times CSV": {
+    "JSON, indented": 1.11,
+    "JSON, one line": 1.04,
+    "YAML": 1.06,
+    "XML": 1.19,
+    "HTML table": 1.13,
+    "Markdown table": 1.03,
+    "CSV": 1,
+    "Tab-separated": 1
+   },
+   "older tokenizer, times CSV": {
+    "JSON, indented": 1.11,
+    "JSON, one line": 1.04,
+    "YAML": 1.06,
+    "XML": 1.19,
+    "HTML table": 1.13,
+    "Markdown table": 1.02,
+    "CSV": 1,
+    "Tab-separated": 1
+   }
+  },
+  "a list in each row": {
+   "tokens": {
+    "JSON, indented": 3544,
+    "JSON, one line": 2002,
+    "YAML": 2605,
+    "XML": 4936,
+    "HTML table": 2901,
+    "Markdown table": 1609,
+    "CSV": 1274,
+    "Tab-separated": 1265
+   },
+   "times CSV": {
+    "JSON, indented": 2.78,
+    "JSON, one line": 1.57,
+    "YAML": 2.04,
+    "XML": 3.87,
+    "HTML table": 2.28,
+    "Markdown table": 1.26,
+    "CSV": 1,
+    "Tab-separated": 0.99
+   },
+   "older tokenizer, times CSV": {
+    "JSON, indented": 2.78,
+    "JSON, one line": 1.62,
+    "YAML": 2.05,
+    "XML": 3.87,
+    "HTML table": 2.27,
+    "Markdown table": 1.26,
+    "CSV": 1,
+    "Tab-separated": 1
+   }
+  },
+  "renaming": {
+   "long": 4437,
+   "short": 4237
+  },
+  "dropping two unused columns": {
+   "JSON with hash and link": 17837,
+   "CSV with hash and link": 13132,
+   "JSON without": 6541,
+   "CSV without": 2949
+  },
+  "example": {
+   "JSON, indented": 69,
+   "JSON, one line": 48,
+   "YAML": 53,
+   "XML": 86,
+   "HTML table": 107,
+   "Markdown table": 62,
+   "CSV": 43,
+   "Tab-separated": 42
+  }
+ },
+ "33": {
+  "packages looked at": 1000,
+  "with a readable wheel": 959,
+  "share a namespace, left out": 108,
+  "import name differs": 88,
+  "installing the import name gives": {
+   "nothing there": 32,
+   "another project for a similar job": 21,
+   "same project or a signpost": 14,
+   "no usable description": 8,
+   "a project for a different job": 13
+  },
+  "examples": {
+   "pytest-xdist": [
+    "xdist",
+    "Python library of pairwise distance computation"
+   ],
+   "pycryptodome": [
+    "Crypto",
+    "Simple symmetric GPG file encryption and decryption"
+   ],
+   "boolean-py": [
+    "boolean",
+    "Converts string to their equivalent boolean value"
+   ],
+   "strands-agents": [
+    "strands",
+    "\"Strands - Standing waves approximations for the n-dimensional Schrödinger problem (with n = 2).\""
+   ],
+   "agent-client-protocol": [
+    "acp",
+    "anywhere copy'n paste"
+   ],
+   "delta-spark": [
+    "delta",
+    "Human friendly context aware duration parsing library"
+   ],
+   "factory-boy": [
+    "factory",
+    "Object Oriented Currying"
+   ],
+   "universal-pathlib": [
+    "upath",
+    " C extension to fetch an item from a nested structure made out of dictionaries and/or lists. Can reduce the time spent retrieving items from nested structures resulted after de-serializing JSON content or other nested structures."
+   ],
+   "openai-agents": [
+    "agents",
+    "Efficient TensorFlow implementation of reinforcement learning algorithms."
+   ],
+   "google-pasta": [
+    "pasta",
+    "The Yangcong Data Requirement ToolKit"
+   ],
+   "hydra-core": [
+    "hydra",
+    "A high performance persistent bloom filter"
+   ],
+   "pyserial": [
+    "serial",
+    "A framework for serializing/deserializing JSON/YAML/XML into python class instances and vice versa"
+   ],
+   "mkdocs-material-extensions": [
+    "materialx",
+    null
+   ],
+   "grpcio": [
+    "grpc",
+    "Please install the official package with: pip install grpcio"
+   ],
+   "grpcio-status": [
+    "grpc_status",
+    "Please install the official package with: pip install grpcio-status"
+   ],
+   "grpcio-tools": [
+    "grpc_tools",
+    "Please install the official package with: pip install grpcio-tools"
+   ],
+   "beautifulsoup4": [
+    "bs4",
+    "Dummy package for Beautiful Soup (beautifulsoup4)"
+   ],
+   "psycopg2-binary": [
+    "psycopg2",
+    "psycopg2 - Python-PostgreSQL Database Adapter"
+   ],
+   "scikit-learn": [
+    "sklearn",
+    "deprecated sklearn package, use scikit-learn instead"
+   ],
+   "griffelib": [
+    "griffe",
+    "Signatures for entire Python programs. Extract the structure, the frame, the skeleton of your project, to generate API documentation or find breaking changes in your API."
+   ],
+   "pyzmq": [
+    "zmq",
+    "You are probably looking for pyzmq."
+   ],
+   "fastmcp-slim": [
+    "fastmcp",
+    "The fast, Pythonic way to build MCP servers and clients."
+   ],
+   "pydantic-ai-slim": [
+    "pydantic_ai",
+    "AI Agent Framework, the Pydantic way"
+   ],
+   "scikit-image": [
+    "skimage",
+    "Dummy package that points to scikit-image"
+   ],
+   "kafka-python": [
+    "kafka",
+    "Pure Python client for Apache Kafka"
+   ],
+   "nodejs-wheel-binaries": [
+    "nodejs_wheel",
+    "unoffical Node.js package"
+   ],
+   "poetry-core": [
+    "poetry",
+    "Python dependency management and packaging made easy."
+   ]
+  }
+ },
+ "34": {
+  "majority right %": {
+   "0.6": {
+    "1": 60.0,
+    "3": 64.8,
+    "5": 68.3,
+    "11": 75.3,
+    "21": 82.6
+   },
+   "0.7": {
+    "1": 70.0,
+    "3": 78.4,
+    "5": 83.7,
+    "11": 92.2,
+    "21": 97.4
+   },
+   "0.8": {
+    "1": 80.0,
+    "3": 89.6,
+    "5": 94.2,
+    "11": 98.8,
+    "21": 99.9
+   },
+   "0.9": {
+    "1": 90.0,
+    "3": 97.2,
+    "5": 99.1,
+    "11": 100.0,
+    "21": 100.0
+   }
+  },
+  "runs for 95%": {
+   "0.6": 67,
+   "0.7": 17,
+   "0.8": 7,
+   "0.9": 3
+  },
+  "gate: 50 checks, 3 borderline at 90%, good system passes first time %": 72.9,
+  "same, within three tries %": 98.0,
+  "bad system, one check that wrongly passes 20% of the time, by tries %": {
+   "1": 20.0,
+   "2": 36.0,
+   "3": 48.8,
+   "5": 67.2,
+   "10": 89.3
+  },
+  "same, best of five on that check %": 5.8,
+  "two runs of one system differ by 3+ points %": 41.2,
+  "differ by 5+ points %": 13.4,
+  "exactly equal %": 12.7
  },
  "13": {
   "date": "2026-12-25",

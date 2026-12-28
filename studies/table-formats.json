@@ -1,0 +1,119 @@
+{
+ "rows": 100,
+ "short fields": {
+  "tokens": {
+   "JSON, indented": 6541,
+   "JSON, one line": 4437,
+   "YAML": 5321,
+   "XML": 7937,
+   "HTML table": 5978,
+   "Markdown table": 3354,
+   "CSV": 2949,
+   "Tab-separated": 2945
+  },
+  "times CSV": {
+   "JSON, indented": 2.22,
+   "JSON, one line": 1.5,
+   "YAML": 1.8,
+   "XML": 2.69,
+   "HTML table": 2.03,
+   "Markdown table": 1.14,
+   "CSV": 1,
+   "Tab-separated": 1
+  },
+  "older tokenizer, times CSV": {
+   "JSON, indented": 2.22,
+   "JSON, one line": 1.5,
+   "YAML": 1.8,
+   "XML": 2.69,
+   "HTML table": 2.02,
+   "Markdown table": 1.14,
+   "CSV": 1,
+   "Tab-separated": 1
+  }
+ },
+ "one long text field": {
+  "tokens": {
+   "JSON, indented": 18390,
+   "JSON, one line": 17173,
+   "YAML": 17572,
+   "XML": 19683,
+   "HTML table": 18704,
+   "Markdown table": 17015,
+   "CSV": 16581,
+   "Tab-separated": 16601
+  },
+  "times CSV": {
+   "JSON, indented": 1.11,
+   "JSON, one line": 1.04,
+   "YAML": 1.06,
+   "XML": 1.19,
+   "HTML table": 1.13,
+   "Markdown table": 1.03,
+   "CSV": 1,
+   "Tab-separated": 1
+  },
+  "older tokenizer, times CSV": {
+   "JSON, indented": 1.11,
+   "JSON, one line": 1.04,
+   "YAML": 1.06,
+   "XML": 1.19,
+   "HTML table": 1.13,
+   "Markdown table": 1.02,
+   "CSV": 1,
+   "Tab-separated": 1
+  }
+ },
+ "a list in each row": {
+  "tokens": {
+   "JSON, indented": 3544,
+   "JSON, one line": 2002,
+   "YAML": 2605,
+   "XML": 4936,
+   "HTML table": 2901,
+   "Markdown table": 1609,
+   "CSV": 1274,
+   "Tab-separated": 1265
+  },
+  "times CSV": {
+   "JSON, indented": 2.78,
+   "JSON, one line": 1.57,
+   "YAML": 2.04,
+   "XML": 3.87,
+   "HTML table": 2.28,
+   "Markdown table": 1.26,
+   "CSV": 1,
+   "Tab-separated": 0.99
+  },
+  "older tokenizer, times CSV": {
+   "JSON, indented": 2.78,
+   "JSON, one line": 1.62,
+   "YAML": 2.05,
+   "XML": 3.87,
+   "HTML table": 2.27,
+   "Markdown table": 1.26,
+   "CSV": 1,
+   "Tab-separated": 1
+  }
+ },
+ "renaming": {
+  "long": 4437,
+  "short": 4237
+ },
+ "dropping two unused columns": {
+  "JSON with hash and link": 17837,
+  "CSV with hash and link": 13132,
+  "JSON without": 6541,
+  "CSV without": 2949
+ },
+ "example": {
+  "JSON, indented": 69,
+  "JSON, one line": 48,
+  "YAML": 53,
+  "XML": 86,
+  "HTML table": 107,
+  "Markdown table": 62,
+  "CSV": 43,
+  "Tab-separated": 42
+ }
+}

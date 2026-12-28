@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "No change in the ranks, new costs and speeds",
+    "highlights": [
+      "No model changed rank. Every board score we could re-read matches our last update.",
+      "Costs and speeds re-read for all 29 models with full measurements. Gemini 4 Neon's cost per task rose from $7.54 to $10.81, and Qwen4 Max's fell from $3.65 to $2.38.",
+      "Three new research articles, on file formats, package names and AI judges."
+    ],
+    "items": [
+      "Epoch AI's index was re-read as of 27 December. Arena Text (24 December) and Arena WebDev (23 December) have not published a newer board that we could find. The agent index shows the same top 15.",
+      "The whole Artificial Analysis table loaded this time, so the 13 models we could not refresh on 27 December are now up to date.",
+      "GLM 5.4's cost per task rose from $6.57 to $9.25. ERNIE 5.5 Flash Preview fell from $1.15 to $0.79, and Mistral Large 4 from $2.77 to $1.79. Artificial Analysis gave no reason that we could find.",
+      "Muse Wonder now has the quickest first answer in our data, at about nine seconds. ERNIE 5.5 Flash Preview held that place before.",
+      "Token prices were not re-read. They are from 25 December.",
+      "xAI's Grok 4.8 had not been released as of 27 December, so it is not listed."
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "Fuller Arena results reshuffle the table",
     "highlights": [

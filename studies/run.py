@@ -169,6 +169,19 @@ R['30'] = {'ratios': tk, 'bill, all in the language': {}, 'bill, English instruc
 for l, v in tk.items(): R['30']['bill, all in the language'][l] = round(bill(1500, 100, 150, v['o200k_base'], v['o200k_base']), 2); R['30']['bill, English instructions'][l] = round(bill(1500, 100, 150, v['o200k_base'], 1), 2)
 # 31 warnings that sit together: see studies/risky_neighbours.py
 R['31'] = json.load(open('studies/risky-neighbours.json'))
+# 32 file formats: see studies/table_formats.mjs. 33 package names: see studies/package_names.py
+R['32'] = json.load(open('studies/table-formats.json')); R['33'] = json.load(open('studies/package-names.json'))
+# 34 what a judge that changes its mind does to a verdict, a release gate and a score
+from math import comb
+mj = lambda p, n: sum(comb(n, k) * p ** k * (1 - p) ** (n - k) for k in range(n // 2 + 1, n + 1))
+need = lambda p, t: next(n for n in range(1, 2001, 2) if mj(p, n) >= t)
+r34 = random.Random(34); gaps = []
+for _ in range(20000):  # 100 answers, 28 of them borderline (the share of questions that flipped often in the study), passed 80% of the time
+    a, b = (sum(r34.random() < .8 for _ in range(28)) for _ in range(2)); gaps.append(abs(a - b))
+R['34'] = {'majority right %': {str(p): {n: round(100 * mj(p, n), 1) for n in (1, 3, 5, 11, 21)} for p in (.6, .7, .8, .9)}, 'runs for 95%': {str(p): need(p, .95) for p in (.6, .7, .8, .9)},
+ 'gate: 50 checks, 3 borderline at 90%, good system passes first time %': round(100 * .9 ** 3, 1), 'same, within three tries %': round(100 * (1 - (1 - .9 ** 3) ** 3), 1),
+ 'bad system, one check that wrongly passes 20% of the time, by tries %': {n: round(100 * (1 - .8 ** n), 1) for n in (1, 2, 3, 5, 10)}, 'same, best of five on that check %': round(100 * (1 - mj(.8, 5)), 1),
+ 'two runs of one system differ by 3+ points %': round(100 * sum(g >= 3 for g in gaps) / len(gaps), 1), 'differ by 5+ points %': round(100 * sum(g >= 5 for g in gaps) / len(gaps), 1), 'exactly equal %': round(100 * sum(g == 0 for g in gaps) / len(gaps), 1)}
 if os.path.exists('studies/except-survey.json'): R['13'] = json.load(open('studies/except-survey.json'))
 json.dump(R, open('data/studies.json', 'w'), indent=1, ensure_ascii=False)
 if __name__ == '__main__':

@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Why is Claude Fable 5.2 so expensive per task? | It charges the same per token as GPT-6.3 Astra but uses far more of them. A task averaged $32.67 on Fable and $8.71 on Astra in the same test.
 faq: What is Claude Fable 5.2 best for? | Long, unattended work with tools, where failing halfway costs more than the model does. It leads Arena's agent index by 53 points.
 ---
@@ -7,7 +7,7 @@ faq: What is Claude Fable 5.2 best for? | Long, unattended work with tools, wher
 
 Fable 5.2 is the strongest agent we track and the most expensive model to run. The two are probably connected. It spends far more tokens and time on a job than anything else we list, and some of that effort turns into better results.
 
-You can see it in the figures. A task took nearly 52 minutes on average and cost $32.67. [Claude Opus 5.6](/models/claude-opus-5-6) scored higher on the same questions for about a third of the money, in half the time. On that evidence alone, nobody would buy Fable.
+You can see it in the figures. A task took about 51 minutes on average and cost $32.67. [Claude Opus 5.6](/models/claude-opus-5-6) scored higher on the same questions for about a third of the money, in half the time. On that evidence alone, nobody would buy Fable.
 
 ## Why people buy it anyway
 

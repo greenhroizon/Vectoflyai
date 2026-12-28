@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Is GPT-6.1 Terra better value than Claude Haiku 5.5? | In the Artificial Analysis run, yes. Haiku's tokens cost a tenth as much, but its tasks cost twice as much and it scored 13 points lower.
 faq: When should I choose GPT-6.2 Sol over Terra? | Almost whenever quality matters. Sol costs six cents more per task and scores seven points higher.
 ---
@@ -17,7 +17,7 @@ With tools it's weaker. It came 14th of 21 on the agent index, so long multi-ste
 
 ## Slow to start
 
-The first answer took about two and three-quarter minutes in the tested setup, which is slower than models many times its price. The whole job took 17 minutes, so most of the delay is up front. For overnight processing you won't care. For a chat box, turn the effort right down or look at Helium.
+The first answer took just over two and a half minutes in the tested setup, which is slower than models many times its price. The whole job took 15 minutes, so most of the delay is up front. For overnight processing you won't care. For a chat box, turn the effort right down or look at Helium.
 
 ## The awkward neighbour
 

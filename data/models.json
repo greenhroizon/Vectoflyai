@@ -33,8 +33,8 @@
   "out": 40,
   "ctx": 1050000,
   "task": 8.71,
-  "mins": 18.5,
-  "first": 175.69,
+  "mins": 16,
+  "first": 145.95,
   "open": "closed",
   "prev": "gpt-6-2-astra",
   "note": "First on both of Arena's public voting boards and level with Claude Opus 5.6 on Epoch's index, behind only GPT-Ada, which has no public price. Its tokens cost twice as much as Opus 5.6's, yet it finished the Artificial Analysis tasks for less."
@@ -53,8 +53,8 @@
   "out": 20,
   "ctx": 1000000,
   "task": 11.54,
-  "mins": 26.5,
-  "first": 146.21,
+  "mins": 27.5,
+  "first": 178.86,
   "open": "closed",
   "prev": "claude-opus-5-5",
   "note": "It leads the Intelligence Index, ties GPT-6.3 Astra on Epoch's index and sits second on Arena WebDev, all at the same token price as Opus 5.5. Its first Arena Text score, taken at Medium effort, moved it from second to third overall."
@@ -73,8 +73,8 @@
   "out": 40,
   "ctx": 1000000,
   "task": 32.67,
-  "mins": 51.6,
-  "first": 247.9,
+  "mins": 51.3,
+  "first": 234.73,
   "open": "closed",
   "prev": "claude-fable-5-1",
   "note": "Still first on Arena's agent index, and second on the Intelligence Index. The catch is the bill: it has the highest cost per task of any model we track."
@@ -92,9 +92,9 @@
   "in": 3,
   "out": 15,
   "ctx": 1048576,
-  "task": 7.54,
-  "mins": 20.8,
-  "first": 55.72,
+  "task": 10.81,
+  "mins": 22.1,
+  "first": 51.57,
   "open": "closed",
   "prev": null,
   "note": "The steadiest all-rounder in the table: near the top on all five boards, with a token price well under half that of GPT-6.3 Astra."
@@ -114,7 +114,7 @@
   "ctx": 1000000,
   "task": 7.96,
   "mins": 21.9,
-  "first": 127.9,
+  "first": 124.69,
   "open": "closed",
   "prev": "claude-sonnet-5-5",
   "note": "It matches Gemini 4 Neon on the Intelligence Index at a lower token price and sits just ahead of it on the agent index. Its Arena Text score was measured at Medium effort."
@@ -133,8 +133,8 @@
   "out": 20,
   "ctx": 1048576,
   "task": 8.75,
-  "mins": 28.6,
-  "first": 68.12,
+  "mins": 29.9,
+  "first": 64.01,
   "open": "closed",
   "prev": null,
   "note": "Second on Arena Text and close behind Neon elsewhere. Neon beats it on most boards for a lower token price, which makes Carbon harder to pick for new work."
@@ -173,11 +173,11 @@
   "out": 7.5,
   "ctx": 1048576,
   "task": 3.8,
-  "mins": 12.1,
-  "first": 28.05,
+  "mins": 12.7,
+  "first": 29.03,
   "open": "closed",
   "prev": null,
-  "note": "Now measured by all five boards. It gives its first answer in about 28 seconds in the Artificial Analysis run, the quickest of any model scoring above 50, at $1.50 in and $7.50 out."
+  "note": "Now measured by all five boards. It gives its first answer in about 29 seconds in the Artificial Analysis run, the quickest of any model scoring above 50, at $1.50 in and $7.50 out."
  },
  {
   "slug": "gpt-6-2-astra",
@@ -213,8 +213,8 @@
   "out": 10,
   "ctx": 1050000,
   "task": 1.14,
-  "mins": 11.5,
-  "first": 92.89,
+  "mins": 9.4,
+  "first": 77.55,
   "open": "closed",
   "prev": "gpt-6-1-sol",
   "note": "The best value result in our data. It reached 54 on the Intelligence Index for $1.14 per task, about a tenth of what the leader cost."
@@ -273,8 +273,8 @@
   "out": 7.5,
   "ctx": 1048576,
   "task": 3.74,
-  "mins": 14.1,
-  "first": 37.9,
+  "mins": 15.7,
+  "first": 48.39,
   "open": "closed",
   "prev": null,
   "note": "A mid-price Gemini with results on all five boards. Gemini Helium has the same token price and a higher Intelligence Index score."
@@ -373,8 +373,8 @@
   "out": 5,
   "ctx": 1000000,
   "task": 1.08,
-  "mins": 17,
-  "first": 165.45,
+  "mins": 14.8,
+  "first": 153.66,
   "open": "closed",
   "prev": null,
   "note": "The cheapest way we have found to pass 45 on the Intelligence Index, at $1 in and $5 out per million tokens."
@@ -393,8 +393,8 @@
   "out": 20,
   "ctx": 1000000,
   "task": 8.32,
-  "mins": 11.3,
-  "first": 15.14,
+  "mins": 7.8,
+  "first": 9.48,
   "open": "closed",
   "prev": null,
   "note": "A split result: fifth on Arena Text, but well down the Intelligence Index with 40. A good example of why one board is not enough."
@@ -413,11 +413,11 @@
   "out": 10,
   "ctx": 1000000,
   "task": 4.55,
-  "mins": 40.7,
-  "first": 163.84,
+  "mins": 38.2,
+  "first": 148.82,
   "open": "open",
   "prev": null,
-  "note": "The strongest model we track whose weights you can download today. It is very large, at about 1.56 terabytes, and slow: more than 40 minutes per task in the Artificial Analysis run."
+  "note": "The strongest model we track whose weights you can download today. It is very large, at about 1.56 terabytes, and slow: about 38 minutes per task in the Artificial Analysis run."
  },
  {
   "slug": "kimi-k3-2-flash",
@@ -453,8 +453,8 @@
   "out": 3.1,
   "ctx": 1048576,
   "task": 1.8,
-  "mins": 34.2,
-  "first": 118.95,
+  "mins": 38.3,
+  "first": 127.86,
   "open": "promised",
   "prev": null,
   "note": "A low-cost model scoring 43 on the Intelligence Index. MiniMax calls it open-weight and has promised the files, but we found no sign that they had been released when we last checked."
@@ -472,9 +472,9 @@
   "in": 1.43,
   "out": 4.28,
   "ctx": 984000,
-  "task": 3.65,
-  "mins": 24.5,
-  "first": 68.02,
+  "task": 2.38,
+  "mins": 24.1,
+  "first": 78.17,
   "open": "closed",
   "prev": null,
   "note": "Alibaba's flagship, available only through an API. It sits in a crowded group between 37 and 44 on the Intelligence Index, where price matters more than the score gap."
@@ -493,8 +493,8 @@
   "out": 0.6,
   "ctx": 1048576,
   "task": 1.17,
-  "mins": 22.9,
-  "first": 31.29,
+  "mins": 22.2,
+  "first": 29.47,
   "open": "open",
   "prev": "deepseek-v4-1-flash-1017",
   "note": "Strong value for a model you can download. It scores 40 on the Intelligence Index, has a permissive MIT licence, and costs $0.15 in and $0.60 out per million tokens on DeepSeek's own API. That price doubles at peak hours, and some resellers charge much less."
@@ -533,8 +533,8 @@
   "out": 0.35,
   "ctx": 1048576,
   "task": 0.0932,
-  "mins": 6.8,
-  "first": 13.84,
+  "mins": 6.7,
+  "first": 12.05,
   "open": "closed",
   "prev": null,
   "note": "Finished the Artificial Analysis tasks for about nine cents each, the lowest cost per task in our data by a wide margin. It also has the lowest list price per token of any model we track."
@@ -553,8 +553,8 @@
   "out": 0.6,
   "ctx": 1048576,
   "task": 0.97,
-  "mins": 14.9,
-  "first": 51.38,
+  "mins": 13.8,
+  "first": 44.28,
   "open": "open",
   "prev": null,
   "note": "A cheap open-weight option with a one-million-token window, scoring 37 on the Intelligence Index for about a dollar per task."
@@ -573,8 +573,8 @@
   "out": 0.5,
   "ctx": 4000000,
   "task": 0.92,
-  "mins": 31.3,
-  "first": 69.41,
+  "mins": 33.8,
+  "first": 67.17,
   "open": "closed",
   "prev": null,
   "note": "The context outlier. Its listed window is four million tokens, four times what most rivals offer. The list price is $0.10 in and $0.50 out per million tokens."
@@ -592,12 +592,12 @@
   "in": 1.4,
   "out": 4.4,
   "ctx": 1048576,
-  "task": 6.57,
-  "mins": 16.3,
-  "first": 37.79,
+  "task": 9.25,
+  "mins": 14.1,
+  "first": 30.19,
   "open": "open",
   "prev": null,
-  "note": "Z.ai published the weights on 23 December, about three weeks after the API opened. It is fairly quick to finish at about 16 minutes per task, but costly for its score: $6.57 per task for 37 points."
+  "note": "Z.ai published the weights on 23 December, about three weeks after the API opened. It is fairly quick to finish at about 14 minutes per task, but costly for its score: $9.25 per task for 37 points."
  },
  {
   "slug": "step-5",
@@ -613,11 +613,11 @@
   "out": 2.7,
   "ctx": 1000000,
   "task": 1.9,
-  "mins": 6.4,
-  "first": 25.82,
+  "mins": 6.3,
+  "first": 24.54,
   "open": "check",
   "prev": null,
-  "note": "The quickest finisher in our data, at 6.4 minutes per task for a score of 37. StepFun released the weights of the earlier Step 5 Preview in October under its own licence. We have not confirmed the terms for this version."
+  "note": "The quickest finisher in our data, at 6.3 minutes per task for a score of 37. StepFun released the weights of the earlier Step 5 Preview in October under its own licence. We have not confirmed the terms for this version."
  },
  {
   "slug": "amazon-ergo",
@@ -633,8 +633,8 @@
   "out": 3,
   "ctx": 1048576,
   "task": 2.15,
-  "mins": 9.8,
-  "first": 17.41,
+  "mins": 10.1,
+  "first": 16.49,
   "open": "open",
   "prev": null,
   "note": "An open-weight model from Amazon, ranked for the first time now that three boards have measured it. It scores 35 on the Intelligence Index and finishes a task in about ten minutes."
@@ -653,8 +653,8 @@
   "out": 0.5,
   "ctx": 1000000,
   "task": 2.28,
-  "mins": 18.3,
-  "first": 178.31,
+  "mins": 18.5,
+  "first": 181.37,
   "open": "closed",
   "prev": null,
   "note": "Anthropic's small model, and a reminder to check task cost: tokens are cheap, but a task still came to $2.28 in the Artificial Analysis run."
@@ -673,8 +673,8 @@
   "out": 6,
   "ctx": 500000,
   "task": 16.07,
-  "mins": 32.7,
-  "first": 77,
+  "mins": 32.4,
+  "first": 54.76,
   "open": "closed",
   "prev": null,
   "note": "Lists at $2 in and $6 out per million tokens, but uses a great many of them. At $16.07 per task it is the second most expensive model to run in our data, for a score of 34."
@@ -694,7 +694,7 @@
   "ctx": 1048576,
   "task": 0.57,
   "mins": 7.9,
-  "first": 28.09,
+  "first": 27.07,
   "open": "open",
   "prev": null,
   "note": "Mistral's smallest current model, with open weights. It scores 34 on the Intelligence Index for well under a dollar per task."
@@ -713,8 +713,8 @@
   "out": 1.25,
   "ctx": 1000000,
   "task": 1.19,
-  "mins": 15.2,
-  "first": 65.26,
+  "mins": 15.7,
+  "first": 63.91,
   "open": "open",
   "prev": null,
   "note": "A low-priced open-weight model. It scores 32 on the Intelligence Index for about $1.19 per task."
@@ -733,11 +733,11 @@
   "out": 1.2,
   "ctx": 1048576,
   "task": 2.77,
-  "mins": 10.9,
-  "first": 95.69,
+  "mins": 6.7,
+  "first": 40.89,
   "open": "open",
   "prev": null,
-  "note": "An open-weight model from Meta under the Apache 2.0 licence. It scores 31 on the Intelligence Index and takes about eleven minutes per task."
+  "note": "An open-weight model from Meta under the Apache 2.0 licence. It scores 31 on the Intelligence Index and takes about seven minutes per task."
  },
  {
   "slug": "ernie-5-5-flash-preview",
@@ -752,12 +752,12 @@
   "in": 0.28,
   "out": 1.13,
   "ctx": 1000000,
-  "task": 1.15,
-  "mins": 11.1,
-  "first": 11.73,
+  "task": 0.79,
+  "mins": 11.2,
+  "first": 12.75,
   "open": "open",
   "prev": null,
-  "note": "Baidu's small model, with weights released on 25 November under the Apache 2.0 licence. It gives its first answer in about 12 seconds, the quickest we track, but scores 29 on the Intelligence Index."
+  "note": "Baidu's small model, with weights released on 25 November under the Apache 2.0 licence. It gives its first answer in about 13 seconds, one of the quickest we track, but scores 29 on the Intelligence Index."
  },
  {
   "slug": "mistral-large-4",
@@ -772,9 +772,9 @@
   "in": 0.7,
   "out": 2.1,
   "ctx": 1000000,
-  "task": 2.77,
-  "mins": 16.1,
-  "first": 36.23,
+  "task": 1.79,
+  "mins": 15.3,
+  "first": 28.76,
   "open": "open",
   "prev": null,
   "note": "Now measured by four boards, and last or close to last on each of them."
@@ -793,8 +793,8 @@
   "out": 0.5,
   "ctx": 1000000,
   "task": 0.27,
-  "mins": 10.9,
-  "first": 52.88,
+  "mins": 11.2,
+  "first": 55.71,
   "open": "closed",
   "prev": null,
   "note": "OpenAI's smallest current model. A task cost 27 cents in the Artificial Analysis run, second only to Muse Ember 1.1, for a score of 24."

@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: What licence does Mistral 5 Flash use? | Mistral's own licence for its Mistral 5 models, not a standard open-source one. Read its terms before you use the model commercially.
 faq: Is Mistral 5 Flash finished? | It was released as a preview on 17 December 2026, so its behaviour and scores may still change.
 ---
@@ -11,7 +11,7 @@ For European organisations there's a further attraction that no benchmark record
 
 ## Against its obvious rival
 
-[DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) is the comparison most people will make. DeepSeek scores three points higher on the Intelligence Index and 44 points higher for web apps, and its MIT licence asks almost nothing of you. Mistral finishes sooner, at 15 minutes to DeepSeek's 23, and its tasks were 20 cents cheaper.
+[DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) is the comparison most people will make. DeepSeek scores three points higher on the Intelligence Index and 44 points higher for web apps, and its MIT licence asks almost nothing of you. Mistral finishes sooner, at 14 minutes to DeepSeek's 22, and its tasks were 20 cents cheaper.
 
 If quality decides it, choose DeepSeek. If time or origin decides it, Mistral has a case.
 

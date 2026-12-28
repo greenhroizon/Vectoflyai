@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Is Claude Sonnet 5.6 cheaper than GPT-6.2 Sol? | Not in practice. Their token prices are the same, but Sonnet averaged $7.96 per task and Sol $1.14 in the Artificial Analysis run. Sonnet scored five points higher.
 faq: How close is Sonnet 5.6 to Opus 5.6? | Six points behind on the Intelligence Index and 23 on Arena's agent index, at half the token price.
 ---
@@ -11,7 +11,7 @@ It ranks seventh in our table, with results from four boards. It was fourth unti
 
 ## The rival that matters
 
-[Gemini 4 Neon](/models/gemini-4-neon) has the same Intelligence Index score, and choosing between them is harder than either company would like. Sonnet's tokens cost a third less. Neon finished its tasks for slightly less anyway, at $7.54 against $7.96, and began answering in under a minute where Sonnet took more than two. Sonnet is a shade better with tools.
+[Gemini 4 Neon](/models/gemini-4-neon) has the same Intelligence Index score, and choosing between them is harder than either company would like. Sonnet's tokens cost a third less. In the latest reading it also finished tasks for less, at $7.96 against Neon's $10.81. A few days earlier Neon was the cheaper of the two, so we wouldn't lean on that gap. Neon began answering in under a minute where Sonnet took more than two. Sonnet is a shade better with tools.
 
 They differ most in temperament. On hard factual questions Sonnet got 72 in a hundred right and ten wrong. Neon got 60 right and six wrong, and declined to answer far more. Sonnet suits people who want an answer and will check it. Neon suits systems where nobody is checking.
 

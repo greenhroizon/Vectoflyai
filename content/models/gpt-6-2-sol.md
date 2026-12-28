@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Why is GPT-6.2 Sol so cheap to run? | It uses few tokens. Its rates match Claude Sonnet 5.6, but a task averaged $1.14 against $7.96, for a score five points lower.
 faq: What should I not use GPT-6.2 Sol for? | Unchecked factual answers. It gave about 21 wrong answers per 100 on a hard knowledge test and rarely admitted doubt.
 ---
@@ -7,9 +7,9 @@ faq: What should I not use GPT-6.2 Sol for? | Unchecked factual answers. It gave
 
 Look at a price list and Sol seems ordinary. Two dollars in, ten out, the same as several others. Look at what a finished job costs and it's in a class of its own: $1.14 per task, with a score of 54 on the Intelligence Index.
 
-To put that in context, [Gemini Helium](/models/gemini-helium) scores one point more and costs over three times as much per task. The cheapest model that beats 55 costs more than six times as much. The rates are ordinary, so the saving has to come from using fewer tokens to reach an answer.
+To put that in context, [Gemini Helium](/models/gemini-helium) scores one point more and costs over three times as much per task. The cheapest model that beats 55 costs about seven times as much. The rates are ordinary, so the saving has to come from using fewer tokens to reach an answer.
 
-It's quick to finish too, at about 12 minutes a task, although the first answer took 93 seconds to appear.
+It's quick to finish too, at about 9 minutes a task, although the first answer took 78 seconds to appear.
 
 ## The catch
 

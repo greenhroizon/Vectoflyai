@@ -1,0 +1,123 @@
+{
+ "packages looked at": 1000,
+ "with a readable wheel": 959,
+ "share a namespace, left out": 108,
+ "import name differs": 88,
+ "installing the import name gives": {
+  "nothing there": 32,
+  "another project for a similar job": 21,
+  "same project or a signpost": 14,
+  "no usable description": 8,
+  "a project for a different job": 13
+ },
+ "examples": {
+  "pytest-xdist": [
+   "xdist",
+   "Python library of pairwise distance computation"
+  ],
+  "pycryptodome": [
+   "Crypto",
+   "Simple symmetric GPG file encryption and decryption"
+  ],
+  "boolean-py": [
+   "boolean",
+   "Converts string to their equivalent boolean value"
+  ],
+  "strands-agents": [
+   "strands",
+   "\"Strands - Standing waves approximations for the n-dimensional Schr\u00f6dinger problem (with n = 2).\""
+  ],
+  "agent-client-protocol": [
+   "acp",
+   "anywhere copy'n paste"
+  ],
+  "delta-spark": [
+   "delta",
+   "Human friendly context aware duration parsing library"
+  ],
+  "factory-boy": [
+   "factory",
+   "Object Oriented Currying"
+  ],
+  "universal-pathlib": [
+   "upath",
+   " C extension to fetch an item from a nested structure made out of dictionaries and/or lists. Can reduce the time spent retrieving items from nested structures resulted after de-serializing JSON content or other nested structures."
+  ],
+  "openai-agents": [
+   "agents",
+   "Efficient TensorFlow implementation of reinforcement learning algorithms."
+  ],
+  "google-pasta": [
+   "pasta",
+   "The Yangcong Data Requirement ToolKit"
+  ],
+  "hydra-core": [
+   "hydra",
+   "A high performance persistent bloom filter"
+  ],
+  "pyserial": [
+   "serial",
+   "A framework for serializing/deserializing JSON/YAML/XML into python class instances and vice versa"
+  ],
+  "mkdocs-material-extensions": [
+   "materialx",
+   null
+  ],
+  "grpcio": [
+   "grpc",
+   "Please install the official package with: pip install grpcio"
+  ],
+  "grpcio-status": [
+   "grpc_status",
+   "Please install the official package with: pip install grpcio-status"
+  ],
+  "grpcio-tools": [
+   "grpc_tools",
+   "Please install the official package with: pip install grpcio-tools"
+  ],
+  "beautifulsoup4": [
+   "bs4",
+   "Dummy package for Beautiful Soup (beautifulsoup4)"
+  ],
+  "psycopg2-binary": [
+   "psycopg2",
+   "psycopg2 - Python-PostgreSQL Database Adapter"
+  ],
+  "scikit-learn": [
+   "sklearn",
+   "deprecated sklearn package, use scikit-learn instead"
+  ],
+  "griffelib": [
+   "griffe",
+   "Signatures for entire Python programs. Extract the structure, the frame, the skeleton of your project, to generate API documentation or find breaking changes in your API."
+  ],
+  "pyzmq": [
+   "zmq",
+   "You are probably looking for pyzmq."
+  ],
+  "fastmcp-slim": [
+   "fastmcp",
+   "The fast, Pythonic way to build MCP servers and clients."
+  ],
+  "pydantic-ai-slim": [
+   "pydantic_ai",
+   "AI Agent Framework, the Pydantic way"
+  ],
+  "scikit-image": [
+   "skimage",
+   "Dummy package that points to scikit-image"
+  ],
+  "kafka-python": [
+   "kafka",
+   "Pure Python client for Apache Kafka"
+  ],
+  "nodejs-wheel-binaries": [
+   "nodejs_wheel",
+   "unoffical Node.js package"
+  ],
+  "poetry-core": [
+   "poetry",
+   "Python dependency management and packaging made easy."
+  ]
+ }
+}

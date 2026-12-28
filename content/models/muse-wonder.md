@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-27
+updated: 2026-12-28
 faq: Why does Muse Wonder rank low if people like it? | Our score counts every board. Muse Wonder is fifth on Arena Text but 18th on the Intelligence Index and 20th on Epoch's.
 faq: What is the difference between Muse Wonder and Muse Wonder Full? | Full scores 46 on the Intelligence Index to Muse Wonder's 40. It is offered inside Meta's Muse Code, and we have not found a public token price for it.
 ---
@@ -13,7 +13,7 @@ Neither result is wrong. Arena measures whether people enjoyed a reply. The Inte
 
 Quite a few people. Marketing copy, social posts, friendly customer messages, a companion app, help with a difficult email. In those jobs nobody is going to ask it to prove a theorem, and tone is most of the product.
 
-It's also prompt. The first answer arrived in 15 seconds, third fastest of the 29 models with that measurement, and a task took about 11 minutes.
+It's also prompt. The first answer arrived in about nine seconds, the fastest of the 29 models with that measurement, and a task took about 8 minutes.
 
 ## The price is hard to defend
 

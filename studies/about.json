@@ -1,5 +1,29 @@
 [
  {
+  "n": "32",
+  "slug": "best-file-format-for-ai-tokens",
+  "q": "Which file format is cheapest to send to an AI?",
+  "kind": "Measurement",
+  "how": "We wrote the same facts about 100 Python packages in eight formats and counted the tokens with OpenAI's public tokenizers.",
+  "result": "Indented JSON needed 2.2 times the tokens of CSV. Deleting two unused columns saved 63%, more than any change of format."
+ },
+ {
+  "n": "33",
+  "slug": "ai-invented-package-names",
+  "q": "What do you get if you install the wrong name?",
+  "kind": "Code survey",
+  "how": "We compared the install name and the import name of 1,000 popular Python packages, then looked up what the import name leads to. Nothing was installed. We sorted the results by hand from short descriptions.",
+  "result": "The names differ for 88 packages. In 42 of those cases the import name belongs to a different package."
+ },
+ {
+  "n": "34",
+  "slug": "ai-judge-changes-its-mind",
+  "q": "How often must you ask an AI judge?",
+  "kind": "Calculation",
+  "how": "We worked out how often a majority vote is right for judges of different reliability, and simulated marking the same 100 answers twice, 20,000 times.",
+  "result": "A judge that is right 80% of the time needs seven runs to reach 95%. Two markings of the same answers differed by three points or more 41% of the time."
+ },
+ {
   "n": "29",
   "slug": "data-report-27-december",
   "q": "Why did the ranking change?",
